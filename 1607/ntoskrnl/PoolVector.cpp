@@ -1,2 +1,0 @@
-// RVA 0x3AA518, ALMOSTRO
-__int64 PoolVector = 0x0000000000000000; // 0

@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwCreateTransactionManager)(PHANDLE TmHandle, ACCESS_MASK DesiredAccess, POBJECT_ATTRIBUTES ObjectAttributes, PUNICODE_STRING LogFileName, ULONG CreateOptions, ULONG CommitStrength) = reinterpret_cast<decltype(pXdvZwCreateTransactionManager)>(0x0000000140151D60); // 5370092896

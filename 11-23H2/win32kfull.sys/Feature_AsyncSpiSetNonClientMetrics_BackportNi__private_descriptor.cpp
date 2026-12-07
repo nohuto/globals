@@ -1,0 +1,1 @@
+int *Feature_AsyncSpiSetNonClientMetrics_BackportNi__private_descriptor = reinterpret_cast<decltype(Feature_AsyncSpiSetNonClientMetrics_BackportNi__private_descriptor)>(0x00000001C03643F8); // 7519749112

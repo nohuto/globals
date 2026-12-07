@@ -1,0 +1,1 @@
+int *Feature_SchedulerFavoredCoreRotation__private_descriptor = reinterpret_cast<decltype(Feature_SchedulerFavoredCoreRotation__private_descriptor)>(0x0000000140CDB5B8); // 5382190520

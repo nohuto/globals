@@ -1,0 +1,1 @@
+int *Feature_ForceConnectionDetectionOnDcToAc__private_descriptor = reinterpret_cast<decltype(Feature_ForceConnectionDetectionOnDcToAc__private_descriptor)>(0x000000014016DA40); // 5370206784

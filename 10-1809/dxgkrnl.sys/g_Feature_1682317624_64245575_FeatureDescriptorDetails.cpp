@@ -1,0 +1,1 @@
+const struct reg_FeatureDescriptor g_Feature_1682317624_64245575_FeatureDescriptorDetails = 0x00000001C008FBC4; // 7516781508

@@ -1,2 +1,0 @@
-// RVA 0x804DC0, PAGEVRFD
-__int64 pXdvIoCancelIrp = 0x0000000000000000; // 0

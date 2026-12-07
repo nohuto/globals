@@ -1,2 +1,0 @@
-// RVA 0xD71888, PAGEVRFD
-__int64 pXdvSeAssignSecurityEx = 0x0000000000000000; // 0

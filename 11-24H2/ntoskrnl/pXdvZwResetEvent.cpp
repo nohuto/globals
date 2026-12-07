@@ -1,2 +1,0 @@
-// RVA 0xFFE3B0, PAGEVRFD
-__int64 pXdvZwResetEvent = 0x0000000000000000; // 0

@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvFsRtlValidateReparsePointBuffer)(ULONG BufferLength, PREPARSE_DATA_BUFFER ReparseBuffer) = reinterpret_cast<decltype(pXdvFsRtlValidateReparsePointBuffer)>(0x000000014012BAC8); // 5369936584

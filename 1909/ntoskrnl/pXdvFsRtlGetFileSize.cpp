@@ -1,2 +1,0 @@
-// RVA 0x9C8C78, PAGEVRFD
-__int64 pXdvFsRtlGetFileSize = 0x0000000000000000; // 0

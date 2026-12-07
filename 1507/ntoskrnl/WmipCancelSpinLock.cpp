@@ -1,2 +1,0 @@
-// RVA 0x328A00, .data
-KSPIN_LOCK WmipCancelSpinLock = 0x0000000000000000; // 0

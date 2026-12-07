@@ -1,0 +1,1 @@
+int *Feature_ForceMonitorDetectionOnUsbTunnelStateChange__private_descriptor = reinterpret_cast<decltype(Feature_ForceMonitorDetectionOnUsbTunnelStateChange__private_descriptor)>(0x000000014016B9C0); // 5370198464

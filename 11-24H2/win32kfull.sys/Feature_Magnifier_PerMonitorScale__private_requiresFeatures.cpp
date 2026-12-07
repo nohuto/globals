@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_Magnifier_PerMonitorScale__private_requiresFeatures = reinterpret_cast<decltype(Feature_Magnifier_PerMonitorScale__private_requiresFeatures)>(0x00000001403B6E90); // 5372604048

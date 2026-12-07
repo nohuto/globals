@@ -1,0 +1,1 @@
+__int64 (__fastcall *g_wil_details_pfnFeatureLoggingHook)(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _DWORD, _QWORD) = reinterpret_cast<decltype(g_wil_details_pfnFeatureLoggingHook)>(0x0000000000000000); // 0

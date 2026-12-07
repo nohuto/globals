@@ -1,2 +1,0 @@
-// RVA 0x6FBC80, PAGEDATA
-__int64 SeAliasPrintOpsSid = 0x0000000000000000; // 0

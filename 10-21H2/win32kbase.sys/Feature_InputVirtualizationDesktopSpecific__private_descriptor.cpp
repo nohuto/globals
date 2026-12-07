@@ -1,0 +1,1 @@
+int *Feature_InputVirtualizationDesktopSpecific__private_descriptor = reinterpret_cast<decltype(Feature_InputVirtualizationDesktopSpecific__private_descriptor)>(0x00000001C02514B0); // 7518622896

@@ -1,2 +1,0 @@
-// RVA 0x10076B4, INITDATA
-int CmNtGlobalFlag = 0x00000000; // 0

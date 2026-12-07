@@ -1,2 +1,0 @@
-// RVA 0x417780, .data
-ULONGLONG PopTriggerDiagHandle = 0x0000000000000000; // 0

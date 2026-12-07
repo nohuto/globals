@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_RecalculateQueueInfoUpdate__private_requiresFeatures = reinterpret_cast<decltype(Feature_RecalculateQueueInfoUpdate__private_requiresFeatures)>(0x00000001400E5C48); // 5369650248

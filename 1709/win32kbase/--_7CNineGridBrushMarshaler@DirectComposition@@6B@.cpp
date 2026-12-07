@@ -1,3 +1,0 @@
-// RVA 0x1578B8, .rdata
-// Symbol: ??_7CNineGridBrushMarshaler@DirectComposition@@6B@
-void *___7CNineGridBrushMarshaler_DirectComposition__6B_ = reinterpret_cast<decltype(___7CNineGridBrushMarshaler_DirectComposition__6B_)>(0x00000001C0001AE0); // 7516199648

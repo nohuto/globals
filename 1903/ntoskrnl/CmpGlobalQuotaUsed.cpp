@@ -1,2 +1,0 @@
-// RVA 0x9AE860, PAGEDATA
-__int64 CmpGlobalQuotaUsed = 0x0000000000000000; // 0

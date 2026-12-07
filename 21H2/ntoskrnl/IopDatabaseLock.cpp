@@ -1,2 +1,0 @@
-// RVA 0xD23740, CACHEALI
-__int64 IopDatabaseLock = 0x0000000000000000; // 0

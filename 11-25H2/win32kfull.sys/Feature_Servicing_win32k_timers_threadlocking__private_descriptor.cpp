@@ -1,0 +1,1 @@
+int *Feature_Servicing_win32k_timers_threadlocking__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_win32k_timers_threadlocking__private_descriptor)>(0x00000001403C0DE0); // 5372644832

@@ -1,0 +1,1 @@
+int *Feature_UpdateContentResOnAllPathsShrink__private_descriptor = reinterpret_cast<decltype(Feature_UpdateContentResOnAllPathsShrink__private_descriptor)>(0x000000014016CD60); // 5370203488

@@ -1,2 +1,0 @@
-// RVA 0xC3FB88, .data
-ULONG_PTR ObpStackTraceLock = 0x0000000000000000; // 0

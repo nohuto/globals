@@ -1,0 +1,1 @@
+int **Feature_SFS_CD_BugFixes_2410__private_requiresFeatures = reinterpret_cast<decltype(Feature_SFS_CD_BugFixes_2410__private_requiresFeatures)>(0x00000001400E3210); // 5369639440

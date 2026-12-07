@@ -1,2 +1,0 @@
-// RVA 0x541070, ALMOSTRO
-int KeXStateLength = 0x00000200; // 512

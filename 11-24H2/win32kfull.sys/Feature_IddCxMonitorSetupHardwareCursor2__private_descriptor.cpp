@@ -1,0 +1,1 @@
+int *Feature_IddCxMonitorSetupHardwareCursor2__private_descriptor = reinterpret_cast<decltype(Feature_IddCxMonitorSetupHardwareCursor2__private_descriptor)>(0x00000001403BFCC8); // 5372640456

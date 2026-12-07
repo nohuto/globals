@@ -1,2 +1,0 @@
-// RVA 0xD47880, PAGEVRFD
-__int64 pXdvZwDeleteValueKey = 0x0000000000000000; // 0

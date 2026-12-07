@@ -1,3 +1,0 @@
-// RVA 0x32CF90, .data
-// Symbol: ?gComposeEventCompiledSd@@3PAKA
-unsigned char _gComposeEventCompiledSd__3PAKA = 0x01; // 1

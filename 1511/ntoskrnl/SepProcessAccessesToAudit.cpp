@@ -1,2 +1,0 @@
-// RVA 0x6FB13C, PAGEDATA
-ACCESS_MASK SepProcessAccessesToAudit = 0x00000000; // 0

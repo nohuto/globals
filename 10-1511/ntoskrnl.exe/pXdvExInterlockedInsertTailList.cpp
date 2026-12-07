@@ -1,0 +1,1 @@
+PLIST_ENTRY (__stdcall *pXdvExInterlockedInsertTailList)(PLIST_ENTRY ListHead, PLIST_ENTRY ListEntry, PKSPIN_LOCK Lock) = reinterpret_cast<decltype(pXdvExInterlockedInsertTailList)>(0x00000001400E23E0); // 5369635808

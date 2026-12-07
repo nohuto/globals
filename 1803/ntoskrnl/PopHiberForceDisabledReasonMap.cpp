@@ -1,5 +1,0 @@
-// RVA 0x7F93D8, PAGE
-// Type: __int64[2]
-unsigned char PopHiberForceDisabledReasonMap[0x10] = {
-    0x04, 0x00, 0x00, 0x00, 0x05
-};

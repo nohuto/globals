@@ -1,0 +1,1 @@
+int *Feature_EnableNonCriticalAsserts__private_descriptor = reinterpret_cast<decltype(Feature_EnableNonCriticalAsserts__private_descriptor)>(0x000000014008CD40); // 5369285952

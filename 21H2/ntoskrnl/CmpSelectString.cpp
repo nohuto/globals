@@ -1,2 +1,0 @@
-// RVA 0x983F70, PAGE
-__int64 CmpSelectString = 0x00000000000E000C; // 917516

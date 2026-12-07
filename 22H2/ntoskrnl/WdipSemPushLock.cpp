@@ -1,2 +1,0 @@
-// RVA 0xC1A980, .data
-ULONG_PTR WdipSemPushLock = 0x0000000000000000; // 0

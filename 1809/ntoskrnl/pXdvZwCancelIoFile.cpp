@@ -1,2 +1,0 @@
-// RVA 0x9872F8, PAGEVRFD
-__int64 pXdvZwCancelIoFile = 0x0000000000000000; // 0

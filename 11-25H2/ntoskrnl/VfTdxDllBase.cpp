@@ -1,2 +1,0 @@
-// RVA 0xFFCB48, PAGEVRFD
-__int64 VfTdxDllBase = 0x0000000000000000; // 0

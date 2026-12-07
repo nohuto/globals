@@ -1,0 +1,1 @@
+unsigned char HV_EVENTLOG_PROCESSOR_STARTUP_FAILED = 0x60; // 96

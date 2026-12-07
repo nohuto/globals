@@ -1,2 +1,0 @@
-// RVA 0xCF4AC4, .data
-unsigned char Kd_DEFAULT_Mask = 0x00; // 0

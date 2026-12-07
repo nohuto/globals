@@ -1,0 +1,1 @@
+void (__stdcall *pXdvIoInitializeRemoveLockEx)(PIO_REMOVE_LOCK Lock, ULONG AllocateTag, ULONG MaxLockedMinutes, ULONG HighWatermark, ULONG RemlockSize) = reinterpret_cast<decltype(pXdvIoInitializeRemoveLockEx)>(0x00000001400F19F0); // 5369698800

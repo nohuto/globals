@@ -1,2 +1,0 @@
-// RVA 0xB9EF48, INIT
-__int64 CmpResetString = 0x00000000000C000A; // 786442

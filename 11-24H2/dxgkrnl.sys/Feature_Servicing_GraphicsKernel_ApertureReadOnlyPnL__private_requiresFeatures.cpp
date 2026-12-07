@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_Servicing_GraphicsKernel_ApertureReadOnlyPnL__private_requiresFeatures = reinterpret_cast<decltype(Feature_Servicing_GraphicsKernel_ApertureReadOnlyPnL__private_requiresFeatures)>(0x0000000140166990); // 5370177936

@@ -1,2 +1,0 @@
-// RVA 0x3D14D8, ALMOSTRO
-__int64 pIofCompleteRequest = 0x0000000000000000; // 0

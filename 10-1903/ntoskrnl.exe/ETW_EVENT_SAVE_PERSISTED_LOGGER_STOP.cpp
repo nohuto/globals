@@ -1,0 +1,1 @@
+unsigned char ETW_EVENT_SAVE_PERSISTED_LOGGER_STOP = 0x16; // 22

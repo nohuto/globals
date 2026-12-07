@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvExCreateCallback)(PCALLBACK_OBJECT *CallbackObject, POBJECT_ATTRIBUTES ObjectAttributes, BOOLEAN Create, BOOLEAN AllowMultipleCallbacks) = reinterpret_cast<decltype(pXdvExCreateCallback)>(0x00000001405544CC); // 5374297292

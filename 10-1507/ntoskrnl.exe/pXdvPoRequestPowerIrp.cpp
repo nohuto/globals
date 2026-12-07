@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvPoRequestPowerIrp)(PDEVICE_OBJECT DeviceObject, UCHAR MinorFunction, POWER_STATE PowerState, PREQUEST_POWER_COMPLETE CompletionFunction, PVOID Context, PIRP *Irp) = reinterpret_cast<decltype(pXdvPoRequestPowerIrp)>(0x0000000140136E4C); // 5369982540

@@ -1,0 +1,1 @@
+int **Feature_PpmDynamicHintAdjust__private_requiresFeatures = reinterpret_cast<decltype(Feature_PpmDynamicHintAdjust__private_requiresFeatures)>(0x00000001400DD0C8); // 5369614536

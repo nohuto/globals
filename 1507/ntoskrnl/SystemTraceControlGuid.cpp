@@ -1,2 +1,0 @@
-// RVA 0x290018, .rdata
-__int64 SystemTraceControlGuid = 0x11D232049E814AAD; // 1284143839174544045

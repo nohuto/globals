@@ -1,0 +1,1 @@
+unsigned long long CmpRegistryMachineSystemCurrentControlSetHardwareProfilesCurrentString = 0x000000014098C0B0; // 5378719920

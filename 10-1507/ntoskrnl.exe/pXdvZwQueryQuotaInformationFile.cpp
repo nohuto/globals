@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwQueryQuotaInformationFile)(HANDLE FileHandle, PIO_STATUS_BLOCK IoStatusBlock, PVOID Buffer, ULONG Length, BOOLEAN ReturnSingleEntry, PVOID SidList, ULONG SidListLength, PSID StartSid, BOOLEAN RestartScan) = reinterpret_cast<decltype(pXdvZwQueryQuotaInformationFile)>(0x00000001401817F0); // 5370288112

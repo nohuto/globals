@@ -1,0 +1,1 @@
+int *Feature_DmaReservedRegionsPdoReference__private_descriptor = reinterpret_cast<decltype(Feature_DmaReservedRegionsPdoReference__private_descriptor)>(0x0000000140FBEF38); // 5385219896

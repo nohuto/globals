@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_TouchpadSingleFingerPanning__private_requiresFeatures = reinterpret_cast<decltype(Feature_TouchpadSingleFingerPanning__private_requiresFeatures)>(0x00000001402A91B0); // 5371498928

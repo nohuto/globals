@@ -1,0 +1,1 @@
+int *Feature_Servicing_vkrnlintTimeOfUseAccessorMissing__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_vkrnlintTimeOfUseAccessorMissing__private_descriptor)>(0x0000000140FBF568); // 5385221480

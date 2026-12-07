@@ -1,0 +1,1 @@
+char KdEventLoggingPresent = 0x00; // 0

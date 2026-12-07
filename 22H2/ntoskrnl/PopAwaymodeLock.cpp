@@ -1,2 +1,0 @@
-// RVA 0xC23068, .data
-ULONG_PTR PopAwaymodeLock = 0x0000000000000000; // 0

@@ -1,2 +1,0 @@
-// RVA 0x32CA20, .data
-HANDLE ghConsoleShadowThinwireChannel = reinterpret_cast<decltype(ghConsoleShadowThinwireChannel)>(0x0000000000000000); // 0

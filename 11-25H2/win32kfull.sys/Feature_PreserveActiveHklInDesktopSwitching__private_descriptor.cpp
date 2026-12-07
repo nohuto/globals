@@ -1,0 +1,1 @@
+int *Feature_PreserveActiveHklInDesktopSwitching__private_descriptor = reinterpret_cast<decltype(Feature_PreserveActiveHklInDesktopSwitching__private_descriptor)>(0x00000001403C0E28); // 5372644904

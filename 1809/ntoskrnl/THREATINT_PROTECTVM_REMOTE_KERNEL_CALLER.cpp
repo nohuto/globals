@@ -1,2 +1,0 @@
-// RVA 0x3761B0, .rdata
-unsigned char THREATINT_PROTECTVM_REMOTE_KERNEL_CALLER = 0x16; // 22

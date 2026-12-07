@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_Arm64VcRedistRedirect__private_requiresFeatures = reinterpret_cast<decltype(Feature_Arm64VcRedistRedirect__private_requiresFeatures)>(0x00000001801AD7F0); // 6444210160

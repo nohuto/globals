@@ -1,0 +1,1 @@
+int *Feature_MonDescParserParsingFixes__private_descriptor = reinterpret_cast<decltype(Feature_MonDescParserParsingFixes__private_descriptor)>(0x000000014016B998); // 5370198424

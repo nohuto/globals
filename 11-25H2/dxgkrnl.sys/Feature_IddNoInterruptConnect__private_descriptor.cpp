@@ -1,0 +1,1 @@
+int *Feature_IddNoInterruptConnect__private_descriptor = reinterpret_cast<decltype(Feature_IddNoInterruptConnect__private_descriptor)>(0x000000014016DA98); // 5370206872

@@ -1,2 +1,0 @@
-// RVA 0xC16020, .data
-ULONG_PTR WheaDrsDpc = 0x0000000000000000; // 0

@@ -1,0 +1,1 @@
+int *Feature_Servicing_HighSharedCommitSectionObjectLeak__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_HighSharedCommitSectionObjectLeak__private_descriptor)>(0x000000014016CE28); // 5370203688

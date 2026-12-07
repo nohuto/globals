@@ -1,0 +1,1 @@
+_UNKNOWN *Feature_TouchpadCoordinateTransformations__private_descriptor = reinterpret_cast<decltype(Feature_TouchpadCoordinateTransformations__private_descriptor)>(0x00000001402AFCD0); // 5371526352

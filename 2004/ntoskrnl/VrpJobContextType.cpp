@@ -1,2 +1,0 @@
-// RVA 0xCF41E8, .data
-ULONG_PTR VrpJobContextType = 0x0000000000000000; // 0

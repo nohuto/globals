@@ -1,0 +1,2 @@
+// Symbol: ??_7VIDMM_RECYCLE_HEAP_MGR@@6B@
+void *___7VIDMM_RECYCLE_HEAP_MGR__6B_ = reinterpret_cast<decltype(___7VIDMM_RECYCLE_HEAP_MGR__6B_)>(0x0000000140028270); // 5368873584

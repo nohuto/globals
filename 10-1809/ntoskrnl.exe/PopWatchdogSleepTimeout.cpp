@@ -1,0 +1,1 @@
+ULONG_PTR PopWatchdogSleepTimeout = 0x0000000100000258; // 4294967896

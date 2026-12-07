@@ -1,0 +1,1 @@
+__int64 KiMtrrMaskMask = 0x0000000FFFFFF000; // 68719472640

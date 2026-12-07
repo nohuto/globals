@@ -1,0 +1,1 @@
+int *Feature_CompositionMagnifier_Iter2__private_descriptor = reinterpret_cast<decltype(Feature_CompositionMagnifier_Iter2__private_descriptor)>(0x00000001403B1860); // 5372581984

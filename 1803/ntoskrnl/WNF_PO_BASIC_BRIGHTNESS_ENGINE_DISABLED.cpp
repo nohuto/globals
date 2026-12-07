@@ -1,2 +1,0 @@
-// RVA 0x2F7678, .rdata
-unsigned char WNF_PO_BASIC_BRIGHTNESS_ENGINE_DISABLED = 0x75; // 117

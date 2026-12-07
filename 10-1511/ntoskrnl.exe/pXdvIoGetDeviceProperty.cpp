@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoGetDeviceProperty)(PDEVICE_OBJECT DeviceObject, DEVICE_REGISTRY_PROPERTY DeviceProperty, ULONG BufferLength, PVOID PropertyBuffer, PULONG ResultLength) = reinterpret_cast<decltype(pXdvIoGetDeviceProperty)>(0x00000001404596E0); // 5373269728

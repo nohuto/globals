@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvKeWaitForMultipleObjects)(ULONG Count, PVOID Object[], WAIT_TYPE WaitType, KWAIT_REASON WaitReason, KPROCESSOR_MODE WaitMode, BOOLEAN Alertable, PLARGE_INTEGER Timeout, PKWAIT_BLOCK WaitBlockArray) = reinterpret_cast<decltype(pXdvKeWaitForMultipleObjects)>(0x000000014009F320); // 5369361184

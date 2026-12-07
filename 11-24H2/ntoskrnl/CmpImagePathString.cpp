@@ -1,2 +1,0 @@
-// RVA 0xC73D70, INIT
-__int64 CmpImagePathString = 0x0000000000140012; // 1310738

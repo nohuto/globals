@@ -1,2 +1,0 @@
-// RVA 0x9C8740, PAGEVRFD
-__int64 pXdvZwNotifyChangeKey = 0x0000000000000000; // 0

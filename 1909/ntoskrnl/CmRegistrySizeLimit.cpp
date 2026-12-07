@@ -1,2 +1,0 @@
-// RVA 0x9AD1C8, PAGEDATA
-__int64 CmRegistrySizeLimit = 0x0000000000000000; // 0

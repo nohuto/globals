@@ -1,0 +1,1 @@
+int *Feature_RemoveDeferredRotation__private_descriptor = reinterpret_cast<decltype(Feature_RemoveDeferredRotation__private_descriptor)>(0x00000001403B1808); // 5372581896

@@ -1,2 +1,0 @@
-// RVA 0x804DE8, PAGEVRFD
-__int64 pXdvIoCreateFile = 0x0000000000000000; // 0

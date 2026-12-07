@@ -1,0 +1,1 @@
+int **Feature_CompatPreallocatedVelocity64251949__private_requiresFeatures = reinterpret_cast<decltype(Feature_CompatPreallocatedVelocity64251949__private_requiresFeatures)>(0x00000001400E0A88); // 5369629320

@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwQuerySecurityObject)(HANDLE Handle, SECURITY_INFORMATION SecurityInformation, PSECURITY_DESCRIPTOR SecurityDescriptor, ULONG Length, PULONG LengthNeeded) = reinterpret_cast<decltype(pXdvZwQuerySecurityObject)>(0x0000000140181830); // 5370288176

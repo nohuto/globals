@@ -1,0 +1,2 @@
+// Symbol: ??_7DMMVIDPNSOURCEMODESET@@6BSetElement@@@
+void *___7DMMVIDPNSOURCEMODESET__6BSetElement___ = reinterpret_cast<decltype(___7DMMVIDPNSOURCEMODESET__6BSetElement___)>(0x0000000140036C40); // 5368933440

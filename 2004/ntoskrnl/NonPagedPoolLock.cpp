@@ -1,2 +1,0 @@
-// RVA 0xD237C0, CACHEALI
-__int64 NonPagedPoolLock = 0x0000000000000000; // 0

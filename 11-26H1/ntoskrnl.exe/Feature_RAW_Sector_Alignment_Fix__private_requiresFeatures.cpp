@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_RAW_Sector_Alignment_Fix__private_requiresFeatures = reinterpret_cast<decltype(Feature_RAW_Sector_Alignment_Fix__private_requiresFeatures)>(0x00000001400E47F0); // 5369645040

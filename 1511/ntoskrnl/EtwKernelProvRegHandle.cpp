@@ -1,2 +1,0 @@
-// RVA 0x2D7D50, .data
-REGHANDLE EtwKernelProvRegHandle = 0x0000000000000000; // 0

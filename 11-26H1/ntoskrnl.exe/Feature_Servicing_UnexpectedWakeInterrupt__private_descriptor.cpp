@@ -1,0 +1,1 @@
+int *Feature_Servicing_UnexpectedWakeInterrupt__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_UnexpectedWakeInterrupt__private_descriptor)>(0x0000000140FBF1F0); // 5385220592

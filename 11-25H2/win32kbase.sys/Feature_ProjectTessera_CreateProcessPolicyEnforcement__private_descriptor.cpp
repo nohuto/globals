@@ -1,0 +1,1 @@
+_UNKNOWN *Feature_ProjectTessera_CreateProcessPolicyEnforcement__private_descriptor = reinterpret_cast<decltype(Feature_ProjectTessera_CreateProcessPolicyEnforcement__private_descriptor)>(0x00000001402B1A38); // 5371533880

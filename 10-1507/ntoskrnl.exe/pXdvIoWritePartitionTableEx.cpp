@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoWritePartitionTableEx)(PDEVICE_OBJECT DeviceObject, struct _DRIVE_LAYOUT_INFORMATION_EX *DriveLayout) = reinterpret_cast<decltype(pXdvIoWritePartitionTableEx)>(0x000000014067024C); // 5375459916

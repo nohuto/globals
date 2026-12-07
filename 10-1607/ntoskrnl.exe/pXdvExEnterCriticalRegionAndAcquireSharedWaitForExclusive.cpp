@@ -1,0 +1,1 @@
+__int64 (__fastcall *pXdvExEnterCriticalRegionAndAcquireSharedWaitForExclusive)() = reinterpret_cast<decltype(pXdvExEnterCriticalRegionAndAcquireSharedWaitForExclusive)>(0x000000014070B3E0); // 5376095200

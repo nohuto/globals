@@ -1,0 +1,1 @@
+int *Feature_LearningModeViolationLogWithSids__private_descriptor = reinterpret_cast<decltype(Feature_LearningModeViolationLogWithSids__private_descriptor)>(0x0000000140FC4D58); // 5385243992

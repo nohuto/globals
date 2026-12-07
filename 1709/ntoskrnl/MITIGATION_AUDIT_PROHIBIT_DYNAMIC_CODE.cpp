@@ -1,2 +1,0 @@
-// RVA 0x2BDA90, .rdata
-unsigned char MITIGATION_AUDIT_PROHIBIT_DYNAMIC_CODE = 0x01; // 1

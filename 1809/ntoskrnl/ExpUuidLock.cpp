@@ -1,2 +1,0 @@
-// RVA 0x4DB150, .data
-ULONG_PTR ExpUuidLock = 0x0000000000000000; // 0

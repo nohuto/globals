@@ -1,2 +1,0 @@
-// RVA 0x7DC0F4, INIT
-int __ps_10 = 0xFFFFF970; // -1680

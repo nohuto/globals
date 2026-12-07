@@ -1,0 +1,1 @@
+struct _DMA_ADAPTER *(__stdcall *pXdvIoGetDmaAdapter)(PDEVICE_OBJECT PhysicalDeviceObject, struct _DEVICE_DESCRIPTION *DeviceDescription, PULONG NumberOfMapRegisters) = reinterpret_cast<decltype(pXdvIoGetDmaAdapter)>(0x000000014054204C); // 5374222412

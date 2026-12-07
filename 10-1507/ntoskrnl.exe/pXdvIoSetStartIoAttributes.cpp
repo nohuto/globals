@@ -1,0 +1,1 @@
+void (__stdcall *pXdvIoSetStartIoAttributes)(PDEVICE_OBJECT DeviceObject, BOOLEAN DeferredStartIo, BOOLEAN NonCancelable) = reinterpret_cast<decltype(pXdvIoSetStartIoAttributes)>(0x0000000140171678); // 5370222200

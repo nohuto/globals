@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvFsRtlRemoveDotsFromPath)(PWSTR OriginalString, USHORT PathLength, USHORT *NewLength) = reinterpret_cast<decltype(pXdvFsRtlRemoveDotsFromPath)>(0x0000000140584690); // 5374494352

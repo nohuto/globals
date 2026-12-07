@@ -1,2 +1,0 @@
-// RVA 0xFFD158, PAGEVRFD
-__int64 pXdvIoVolumeDeviceToDosName = 0x0000000000000000; // 0

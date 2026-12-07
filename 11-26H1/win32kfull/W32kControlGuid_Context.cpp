@@ -1,2 +1,0 @@
-// RVA 0x3A28E0, .data
-REGHANDLE W32kControlGuid_Context = 0x0000000000000000; // 0

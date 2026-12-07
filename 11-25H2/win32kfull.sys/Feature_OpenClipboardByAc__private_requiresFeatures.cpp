@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_OpenClipboardByAc__private_requiresFeatures = reinterpret_cast<decltype(Feature_OpenClipboardByAc__private_requiresFeatures)>(0x00000001403B8038); // 5372608568

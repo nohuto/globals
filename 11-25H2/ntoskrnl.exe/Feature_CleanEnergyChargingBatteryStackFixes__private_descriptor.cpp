@@ -1,0 +1,1 @@
+int *Feature_CleanEnergyChargingBatteryStackFixes__private_descriptor = reinterpret_cast<decltype(Feature_CleanEnergyChargingBatteryStackFixes__private_descriptor)>(0x0000000140FC4B38); // 5385243448

@@ -1,0 +1,1 @@
+BOOLEAN (__stdcall *pXdvFsRtlIsNameInExpression)(PUNICODE_STRING Expression, PUNICODE_STRING Name, BOOLEAN IgnoreCase, PWCH UpcaseTable) = reinterpret_cast<decltype(pXdvFsRtlIsNameInExpression)>(0x00000001400C2CC0); // 5369507008

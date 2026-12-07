@@ -1,0 +1,1 @@
+int *Feature_ForegroundBoost_ApiRemoval__private_descriptor = reinterpret_cast<decltype(Feature_ForegroundBoost_ApiRemoval__private_descriptor)>(0x0000000140FBEE90); // 5385219728

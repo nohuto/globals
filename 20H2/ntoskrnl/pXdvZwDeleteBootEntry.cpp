@@ -1,2 +1,0 @@
-// RVA 0xD4A878, PAGEVRFD
-__int64 pXdvZwDeleteBootEntry = 0x0000000000000000; // 0

@@ -1,2 +1,0 @@
-// RVA 0x9841D8, PAGE
-__int64 PspLargePageDLLKeyName = 0x00000000001C001A; // 1835034

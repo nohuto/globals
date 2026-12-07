@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoReportDetectedDevice)(PDRIVER_OBJECT DriverObject, INTERFACE_TYPE LegacyBusType, ULONG BusNumber, ULONG SlotNumber, PCM_RESOURCE_LIST ResourceList, PIO_RESOURCE_REQUIREMENTS_LIST ResourceRequirements, BOOLEAN ResourceAssigned, PDEVICE_OBJECT *DeviceObject) = reinterpret_cast<decltype(pXdvIoReportDetectedDevice)>(0x0000000140528D34); // 5374119220

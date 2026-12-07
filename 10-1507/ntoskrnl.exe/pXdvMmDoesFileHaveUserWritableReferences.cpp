@@ -1,0 +1,1 @@
+ULONG (__stdcall *pXdvMmDoesFileHaveUserWritableReferences)(PSECTION_OBJECT_POINTERS SectionPointer) = reinterpret_cast<decltype(pXdvMmDoesFileHaveUserWritableReferences)>(0x000000014010B680); // 5369804416

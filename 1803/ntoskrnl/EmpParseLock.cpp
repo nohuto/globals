@@ -1,2 +1,0 @@
-// RVA 0x3C9EE0, .data
-ULONG_PTR EmpParseLock = 0x0000000000000000; // 0

@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwSetTimer)(HANDLE TimerHandle, PLARGE_INTEGER DueTime, PTIMER_APC_ROUTINE TimerApcRoutine, PVOID TimerContext, BOOLEAN ResumeTimer, LONG Period, PBOOLEAN PreviousState) = reinterpret_cast<decltype(pXdvZwSetTimer)>(0x0000000140151260); // 5370090080

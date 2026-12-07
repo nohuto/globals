@@ -1,2 +1,0 @@
-// RVA 0x5724C8, ALMOSTRO
-__int64 KiCpuSetSequence = 0x0000000000000000; // 0

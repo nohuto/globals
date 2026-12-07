@@ -1,2 +1,0 @@
-// RVA 0xD4A920, PAGEVRFD
-__int64 pXdvZwOpenProcess = 0x0000000000000000; // 0

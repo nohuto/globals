@@ -1,0 +1,1 @@
+int *Feature_TickAccumulationFromAccountingPeriods__private_descriptor = reinterpret_cast<decltype(Feature_TickAccumulationFromAccountingPeriods__private_descriptor)>(0x0000000140FC4A50); // 5385243216

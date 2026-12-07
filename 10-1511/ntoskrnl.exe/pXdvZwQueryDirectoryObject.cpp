@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwQueryDirectoryObject)(HANDLE DirectoryHandle, PVOID Buffer, ULONG BufferLength, BOOLEAN ReturnSingleEntry, BOOLEAN RestartScan, PULONG Context, PULONG ReturnLength) = reinterpret_cast<decltype(pXdvZwQueryDirectoryObject)>(0x0000000140152BE0); // 5370096608

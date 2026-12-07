@@ -1,2 +1,0 @@
-// RVA 0x8421D0, PAGEVRFB
-__int64 ViFaultTraces = 0x0000000000000000; // 0

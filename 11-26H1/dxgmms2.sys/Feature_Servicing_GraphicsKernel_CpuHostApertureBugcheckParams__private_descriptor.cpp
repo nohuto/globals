@@ -1,0 +1,1 @@
+int *Feature_Servicing_GraphicsKernel_CpuHostApertureBugcheckParams__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_GraphicsKernel_CpuHostApertureBugcheckParams__private_descriptor)>(0x000000014008CDF0); // 5369286128

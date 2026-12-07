@@ -1,0 +1,1 @@
+unsigned long long funcs_1800A4F03 = 0x00000001800A6400; // 6443131904

@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_AffinityLogSkipEmptyAffinity__private_requiresFeatures = reinterpret_cast<decltype(Feature_AffinityLogSkipEmptyAffinity__private_requiresFeatures)>(0x00000001400DD010); // 5369614352

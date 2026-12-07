@@ -1,2 +1,0 @@
-// RVA 0xCFC590, ALMOSTRO
-int KiTLBCOverride = 0x00000000; // 0

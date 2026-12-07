@@ -1,0 +1,1 @@
+NTSTATUS (*pXdvZwAlpcCreatePortSection)(HANDLE PortHandle, ULONG Flags, HANDLE SectionHandle, SIZE_T SectionSize, PALPC_HANDLE AlpcSectionHandle, PSIZE_T ActualSectionSize) = reinterpret_cast<decltype(pXdvZwAlpcCreatePortSection)>(0x000000014017FEF0); // 5370281712

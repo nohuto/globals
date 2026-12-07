@@ -1,0 +1,2 @@
+// Symbol: ?s_hashTableLock@InputObjectMap@@0U_EX_PUSH_LOCK@@A
+unsigned long long _s_hashTableLock_InputObjectMap__0U_EX_PUSH_LOCK__A = 0x0000000000000000; // 0

@@ -1,0 +1,1 @@
+unsigned char g_Feature_Servicing_DxgkCreateAllocationConcurrentDestroyFix_63798665_cachedstate = 0x00; // 0

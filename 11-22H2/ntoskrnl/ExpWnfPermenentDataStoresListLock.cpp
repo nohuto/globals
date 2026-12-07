@@ -1,2 +1,0 @@
-// RVA 0xD54C00, PAGEDATA
-ULONG_PTR ExpWnfPermenentDataStoresListLock = 0x0000000000000000; // 0

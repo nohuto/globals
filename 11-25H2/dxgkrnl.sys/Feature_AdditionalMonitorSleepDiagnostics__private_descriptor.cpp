@@ -1,0 +1,1 @@
+int *Feature_AdditionalMonitorSleepDiagnostics__private_descriptor = reinterpret_cast<decltype(Feature_AdditionalMonitorSleepDiagnostics__private_descriptor)>(0x000000014016DCC8); // 5370207432

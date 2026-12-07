@@ -1,2 +1,0 @@
-// RVA 0xD16AE0, .data
-KSPIN_LOCK KdpDataSpinLock = 0x0000000000000000; // 0

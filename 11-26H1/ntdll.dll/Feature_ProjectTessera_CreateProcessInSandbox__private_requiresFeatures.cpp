@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_ProjectTessera_CreateProcessInSandbox__private_requiresFeatures = reinterpret_cast<decltype(Feature_ProjectTessera_CreateProcessInSandbox__private_requiresFeatures)>(0x00000001801AD438); // 6444209208

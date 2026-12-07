@@ -1,0 +1,1 @@
+int *Feature_PeriodicTrimImprovements__private_descriptor = reinterpret_cast<decltype(Feature_PeriodicTrimImprovements__private_descriptor)>(0x000000014016BA10); // 5370198544

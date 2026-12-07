@@ -1,2 +1,0 @@
-// RVA 0xD490C0, CACHEALI
-LONG ExpResourceSpinLock = 0x00000000; // 0

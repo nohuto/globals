@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwOpenFile)(PHANDLE FileHandle, ACCESS_MASK DesiredAccess, POBJECT_ATTRIBUTES ObjectAttributes, PIO_STATUS_BLOCK IoStatusBlock, ULONG ShareAccess, ULONG OpenOptions) = reinterpret_cast<decltype(pXdvZwOpenFile)>(0x000000014017F650); // 5370279504

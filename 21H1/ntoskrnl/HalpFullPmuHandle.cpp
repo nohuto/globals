@@ -1,2 +1,0 @@
-// RVA 0xC122E0, .data
-__int64 HalpFullPmuHandle = 0x0000000080000000; // 2147483648

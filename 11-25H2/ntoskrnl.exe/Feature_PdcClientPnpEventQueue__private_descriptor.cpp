@@ -1,0 +1,1 @@
+int *Feature_PdcClientPnpEventQueue__private_descriptor = reinterpret_cast<decltype(Feature_PdcClientPnpEventQueue__private_descriptor)>(0x0000000140FC4C30); // 5385243696

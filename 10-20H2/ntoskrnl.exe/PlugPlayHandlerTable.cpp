@@ -1,0 +1,4 @@
+// Type: __int64[3]
+unsigned char PlugPlayHandlerTable[0x18] = {
+    0x00, 0x00, 0x00, 0x00, 0x18
+};

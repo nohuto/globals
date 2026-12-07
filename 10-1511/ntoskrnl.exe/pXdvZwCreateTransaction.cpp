@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwCreateTransaction)(PHANDLE TransactionHandle, ACCESS_MASK DesiredAccess, POBJECT_ATTRIBUTES ObjectAttributes, LPGUID Uow, HANDLE TmHandle, ULONG CreateOptions, ULONG IsolationLevel, ULONG IsolationFlags, PLARGE_INTEGER Timeout, PUNICODE_STRING Description) = reinterpret_cast<decltype(pXdvZwCreateTransaction)>(0x0000000140151D40); // 5370092864

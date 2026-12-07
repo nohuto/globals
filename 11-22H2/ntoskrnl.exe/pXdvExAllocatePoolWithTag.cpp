@@ -1,0 +1,1 @@
+__int64 (__fastcall *pXdvExAllocatePoolWithTag)(_DWORD, _DWORD, _DWORD, _DWORD, _DWORD, __int64, _DWORD, __int64, __int64) = reinterpret_cast<decltype(pXdvExAllocatePoolWithTag)>(0x0000000140AD1810); // 5380053008

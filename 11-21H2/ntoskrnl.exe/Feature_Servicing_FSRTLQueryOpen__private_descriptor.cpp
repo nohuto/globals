@@ -1,0 +1,1 @@
+_UNKNOWN *Feature_Servicing_FSRTLQueryOpen__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_FSRTLQueryOpen__private_descriptor)>(0x0000000140CE1FD0); // 5382217680

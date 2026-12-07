@@ -1,2 +1,0 @@
-// RVA 0x758498, PAGEVRFD
-__int64 pXdvMmAllocatePagesForMdl = 0x0000000000000000; // 0

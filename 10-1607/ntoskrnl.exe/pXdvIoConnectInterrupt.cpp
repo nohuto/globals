@@ -1,0 +1,1 @@
+__int64 (__fastcall *pXdvIoConnectInterrupt)(_QWORD, _QWORD, _QWORD, _QWORD, _DWORD, _DWORD, _DWORD, _DWORD, _DWORD, _QWORD, _DWORD) = reinterpret_cast<decltype(pXdvIoConnectInterrupt)>(0x0000000000000000); // 0

@@ -1,0 +1,1 @@
+int *Feature_Servicing_MonitorATMAPIsAndBackDoorEvents__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_MonitorATMAPIsAndBackDoorEvents__private_descriptor)>(0x00000001C0364658); // 7519749720

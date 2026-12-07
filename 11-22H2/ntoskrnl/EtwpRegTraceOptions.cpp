@@ -1,2 +1,0 @@
-// RVA 0xD530B0, PAGEDATA
-__int64 EtwpRegTraceOptions = 0x0000000000000000; // 0

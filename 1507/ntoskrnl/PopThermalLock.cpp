@@ -1,2 +1,0 @@
-// RVA 0x32E090, .data
-ULONG_PTR PopThermalLock = 0x0000000000000000; // 0

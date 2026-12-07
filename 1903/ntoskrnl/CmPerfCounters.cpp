@@ -1,2 +1,0 @@
-// RVA 0x9AEF30, PAGEDATA
-__int64 CmPerfCounters = 0x0000000000000000; // 0

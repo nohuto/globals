@@ -1,2 +1,0 @@
-// RVA 0x747C40, PAGEDATA
-__int64 NlsUnicodeToMbOemData = 0x0000000000000000; // 0

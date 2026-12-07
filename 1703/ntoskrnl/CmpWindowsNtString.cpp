@@ -1,2 +1,0 @@
-// RVA 0x74AE08, PAGE
-__int64 CmpWindowsNtString = 0x0000000000160014; // 1441812

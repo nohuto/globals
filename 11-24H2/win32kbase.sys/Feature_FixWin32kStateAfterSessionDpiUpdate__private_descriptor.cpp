@@ -1,0 +1,1 @@
+int *Feature_FixWin32kStateAfterSessionDpiUpdate__private_descriptor = reinterpret_cast<decltype(Feature_FixWin32kStateAfterSessionDpiUpdate__private_descriptor)>(0x00000001402B08D8); // 5371529432

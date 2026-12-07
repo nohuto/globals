@@ -1,2 +1,0 @@
-// RVA 0xA42DD0, INIT
-__int64 CmpCodePageString = 0x0000000000120010; // 1179664

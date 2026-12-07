@@ -1,2 +1,0 @@
-// RVA 0x96E1C8, PAGEDATA
-__int64 CmpGlobalQuotaWarning = 0x00000000FFFFFFFF; // 4294967295

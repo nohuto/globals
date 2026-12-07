@@ -1,2 +1,0 @@
-// RVA 0x379220, .rdata
-unsigned char WNF_SEB_LOW_LATENCY_POWER_REQUEST = 0x75; // 117

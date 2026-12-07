@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvCmRegisterCallbackEx)(PEX_CALLBACK_FUNCTION Function, PCUNICODE_STRING Altitude, PVOID Driver, PVOID Context, PLARGE_INTEGER Cookie, PVOID Reserved) = reinterpret_cast<decltype(pXdvCmRegisterCallbackEx)>(0x0000000140652630); // 5375338032

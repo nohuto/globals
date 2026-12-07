@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoRegisterLastChanceShutdownNotification)(PDEVICE_OBJECT DeviceObject) = reinterpret_cast<decltype(pXdvIoRegisterLastChanceShutdownNotification)>(0x0000000140523304); // 5374096132

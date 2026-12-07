@@ -1,2 +1,0 @@
-// RVA 0xFBF19C, ALMOSTRO
-int KiIdealDpcRate = 0x00000014; // 20

@@ -1,0 +1,1 @@
+int *Feature_ProjectTessera_CreateProcessInSandbox__private_descriptor = reinterpret_cast<decltype(Feature_ProjectTessera_CreateProcessInSandbox__private_descriptor)>(0x00000001402B1A40); // 5371533888

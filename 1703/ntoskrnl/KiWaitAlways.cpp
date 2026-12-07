@@ -1,2 +1,0 @@
-// RVA 0x3E4428, ALMOSTRO
-__int64 KiWaitAlways = 0x0000000000000000; // 0

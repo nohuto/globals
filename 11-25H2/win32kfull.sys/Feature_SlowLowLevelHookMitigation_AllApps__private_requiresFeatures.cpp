@@ -1,0 +1,1 @@
+int **Feature_SlowLowLevelHookMitigation_AllApps__private_requiresFeatures = reinterpret_cast<decltype(Feature_SlowLowLevelHookMitigation_AllApps__private_requiresFeatures)>(0x00000001403B91B8); // 5372613048

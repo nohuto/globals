@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwCreateKey)(PHANDLE KeyHandle, ACCESS_MASK DesiredAccess, POBJECT_ATTRIBUTES ObjectAttributes, ULONG TitleIndex, PUNICODE_STRING Class, ULONG CreateOptions, PULONG Disposition) = reinterpret_cast<decltype(pXdvZwCreateKey)>(0x00000001401509C0); // 5370087872

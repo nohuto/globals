@@ -1,0 +1,1 @@
+int WheapPolicyMemPfaPageCount = 0x00000040; // 64

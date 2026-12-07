@@ -1,2 +1,0 @@
-// RVA 0xAA78, .rdata
-__int64 DEVPKEY_DeviceId_DriverInfNames = 0x4F7A142C8163EB04; // 5726912057536932612

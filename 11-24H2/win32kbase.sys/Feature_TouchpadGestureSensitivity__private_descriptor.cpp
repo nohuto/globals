@@ -1,0 +1,1 @@
+int *Feature_TouchpadGestureSensitivity__private_descriptor = reinterpret_cast<decltype(Feature_TouchpadGestureSensitivity__private_descriptor)>(0x00000001402B0958); // 5371529560

@@ -1,0 +1,1 @@
+unsigned long long CmpRegistryMachineSoftwareMicrosoftWindowsNtCurrentVersionString = 0x000000014098C510; // 5378721040

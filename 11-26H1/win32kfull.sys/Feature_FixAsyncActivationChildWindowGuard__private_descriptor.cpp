@@ -1,0 +1,1 @@
+int *Feature_FixAsyncActivationChildWindowGuard__private_descriptor = reinterpret_cast<decltype(Feature_FixAsyncActivationChildWindowGuard__private_descriptor)>(0x00000001403B17E0); // 5372581856

@@ -1,2 +1,0 @@
-// RVA 0xC61A28, INIT
-__int64 CmpVerifierOptions = 0x000000000020001E; // 2097182

@@ -1,2 +1,0 @@
-// RVA 0xFFDF20, PAGEVRFD
-__int64 pXdvKeCancelTimer = 0x0000000000000000; // 0

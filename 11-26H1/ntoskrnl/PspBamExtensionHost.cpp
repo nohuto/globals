@@ -1,2 +1,0 @@
-// RVA 0xFC0E58, ALMOSTRO
-__int64 PspBamExtensionHost = 0x0000000000000000; // 0

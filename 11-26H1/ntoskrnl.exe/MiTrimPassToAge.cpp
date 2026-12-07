@@ -1,0 +1,4 @@
+// Type: __int64[2]
+unsigned char MiTrimPassToAge[0x10] = {
+    0x06, 0x04, 0x02, 0x01
+};

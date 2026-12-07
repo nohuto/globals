@@ -1,2 +1,0 @@
-// RVA 0x34B810, .data
-ULONG_PTR PpmIdlePolicyLock = 0x0000000000000000; // 0

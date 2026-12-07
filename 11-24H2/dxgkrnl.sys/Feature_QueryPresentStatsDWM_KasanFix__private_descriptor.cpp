@@ -1,0 +1,1 @@
+int *Feature_QueryPresentStatsDWM_KasanFix__private_descriptor = reinterpret_cast<decltype(Feature_QueryPresentStatsDWM_KasanFix__private_descriptor)>(0x000000014016CDA8); // 5370203560

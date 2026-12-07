@@ -1,2 +1,0 @@
-// RVA 0x30F8E0, .rdata
-unsigned char WNF_PS_WAKE_CHARGE_RESOURCE_POLICY = 0x75; // 117

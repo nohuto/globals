@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_IdSwapChainUserModeSync__private_requiresFeatures = reinterpret_cast<decltype(Feature_IdSwapChainUserModeSync__private_requiresFeatures)>(0x0000000140166760); // 5370177376

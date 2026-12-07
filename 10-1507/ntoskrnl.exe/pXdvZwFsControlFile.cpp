@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwFsControlFile)(HANDLE FileHandle, HANDLE Event, PIO_APC_ROUTINE ApcRoutine, PVOID ApcContext, PIO_STATUS_BLOCK IoStatusBlock, ULONG FsControlCode, PVOID InputBuffer, ULONG InputBufferLength, PVOID OutputBuffer, ULONG OutputBufferLength) = reinterpret_cast<decltype(pXdvZwFsControlFile)>(0x000000014017F710); // 5370279696

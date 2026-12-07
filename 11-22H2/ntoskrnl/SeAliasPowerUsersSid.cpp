@@ -1,2 +1,0 @@
-// RVA 0xD54C40, PAGEDATA
-__int64 SeAliasPowerUsersSid = 0x0000000000000000; // 0

@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_CheckPdevActiveBeforeNotifyCdd__private_requiresFeatures = reinterpret_cast<decltype(Feature_CheckPdevActiveBeforeNotifyCdd__private_requiresFeatures)>(0x00000001402AC1E0); // 5371511264

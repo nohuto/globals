@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwCreateJobObject)(PHANDLE JobHandle, ACCESS_MASK DesiredAccess, POBJECT_ATTRIBUTES ObjectAttributes) = reinterpret_cast<decltype(pXdvZwCreateJobObject)>(0x0000000140151A60); // 5370092128

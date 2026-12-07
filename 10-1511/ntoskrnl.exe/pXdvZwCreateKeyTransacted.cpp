@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwCreateKeyTransacted)(PHANDLE KeyHandle, ACCESS_MASK DesiredAccess, POBJECT_ATTRIBUTES ObjectAttributes, ULONG TitleIndex, PUNICODE_STRING Class, ULONG CreateOptions, HANDLE TransactionHandle, PULONG Disposition) = reinterpret_cast<decltype(pXdvZwCreateKeyTransacted)>(0x0000000140151AA0); // 5370092192

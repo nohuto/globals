@@ -1,0 +1,1 @@
+__int64 (__usercall *IopSysEnvFunctionTableTrEE)@<rax>(int@<ecx>, int@<edx>, void *Src@<r8>, void *, __int64, __int64) = reinterpret_cast<decltype(IopSysEnvFunctionTableTrEE)>(0x00000001407BDC20); // 5376826400

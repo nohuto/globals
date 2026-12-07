@@ -1,0 +1,1 @@
+_UNKNOWN *Feature_ScrollMenuLifetimeFix__private_descriptor = reinterpret_cast<decltype(Feature_ScrollMenuLifetimeFix__private_descriptor)>(0x00000001402B0960); // 5371529568

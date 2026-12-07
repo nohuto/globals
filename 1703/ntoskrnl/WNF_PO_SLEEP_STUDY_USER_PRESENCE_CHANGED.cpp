@@ -1,2 +1,0 @@
-// RVA 0x2905D0, .rdata
-unsigned char WNF_PO_SLEEP_STUDY_USER_PRESENCE_CHANGED = 0x75; // 117

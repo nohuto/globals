@@ -1,2 +1,0 @@
-// RVA 0xFD8B38, PAGEDATA
-__int64 SeRelabelPrivilege = 0x0000000000000000; // 0

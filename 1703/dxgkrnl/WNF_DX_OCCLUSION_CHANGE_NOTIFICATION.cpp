@@ -1,2 +1,0 @@
-// RVA 0x4BB10, .rdata
-unsigned char WNF_DX_OCCLUSION_CHANGE_NOTIFICATION = 0x35; // 53

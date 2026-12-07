@@ -1,2 +1,0 @@
-// RVA 0xC38B20, .data
-REGHANDLE SshpTraceHandle = 0x0000000000000000; // 0

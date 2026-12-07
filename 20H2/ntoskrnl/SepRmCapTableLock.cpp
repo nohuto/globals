@@ -1,2 +1,0 @@
-// RVA 0xC1D3A8, .data
-ULONG_PTR SepRmCapTableLock = 0x0000000000000000; // 0

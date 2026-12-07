@@ -1,2 +1,0 @@
-// RVA 0x3E6540, ALMOSTRO
-__int64 KiGroupBlock = 0x0000000000000000; // 0

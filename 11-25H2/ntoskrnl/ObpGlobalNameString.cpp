@@ -1,2 +1,0 @@
-// RVA 0xB2CE48, PAGE
-__int64 ObpGlobalNameString = 0x00000000000E000C; // 917516

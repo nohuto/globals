@@ -1,2 +1,0 @@
-// RVA 0xC22AD0, .data
-REGHANDLE PopBatteryEtwHandle = 0x0000000000000000; // 0

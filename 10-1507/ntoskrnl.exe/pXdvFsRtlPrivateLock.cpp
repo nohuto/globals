@@ -1,0 +1,1 @@
+BOOLEAN (__stdcall *pXdvFsRtlPrivateLock)(PFILE_LOCK FileLock, PFILE_OBJECT FileObject, PLARGE_INTEGER FileOffset, PLARGE_INTEGER Length, PEPROCESS ProcessId, ULONG Key, BOOLEAN FailImmediately, BOOLEAN ExclusiveLock, PIO_STATUS_BLOCK Iosb, PIRP Irp, PVOID Context, BOOLEAN AlreadySynchronized) = reinterpret_cast<decltype(pXdvFsRtlPrivateLock)>(0x000000014010499C); // 5369776540

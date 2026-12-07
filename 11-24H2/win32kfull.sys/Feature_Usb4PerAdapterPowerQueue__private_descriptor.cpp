@@ -1,0 +1,1 @@
+_UNKNOWN *Feature_Usb4PerAdapterPowerQueue__private_descriptor = reinterpret_cast<decltype(Feature_Usb4PerAdapterPowerQueue__private_descriptor)>(0x00000001403BFC40); // 5372640320

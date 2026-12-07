@@ -1,0 +1,1 @@
+int **Feature_Servicing_HwAccel_SdxiCryptoUpdates__private_requiresFeatures = reinterpret_cast<decltype(Feature_Servicing_HwAccel_SdxiCryptoUpdates__private_requiresFeatures)>(0x00000001400E6EA8); // 5369654952

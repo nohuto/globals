@@ -1,0 +1,1 @@
+int **Feature_DesktopDWMCursor_DiagnosticHotkey__private_requiresFeatures = reinterpret_cast<decltype(Feature_DesktopDWMCursor_DiagnosticHotkey__private_requiresFeatures)>(0x00000001403AA718); // 5372552984

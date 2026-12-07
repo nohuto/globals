@@ -1,0 +1,1 @@
+int *Feature_RestrictKernelAddressLeaks__private_descriptor = reinterpret_cast<decltype(Feature_RestrictKernelAddressLeaks__private_descriptor)>(0x0000000140FBEE40); // 5385219648

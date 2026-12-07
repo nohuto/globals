@@ -1,2 +1,0 @@
-// RVA 0xFC6238, ALMOSTRO
-__int64 ExpPoolQuotaCookie = 0x0000000000000000; // 0

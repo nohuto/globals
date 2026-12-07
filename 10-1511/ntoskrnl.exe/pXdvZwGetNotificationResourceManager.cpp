@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwGetNotificationResourceManager)(HANDLE ResourceManagerHandle, PTRANSACTION_NOTIFICATION TransactionNotification, ULONG NotificationLength, PLARGE_INTEGER Timeout, PULONG ReturnLength, ULONG Asynchronous, ULONG_PTR AsynchronousContext) = reinterpret_cast<decltype(pXdvZwGetNotificationResourceManager)>(0x00000001401523A0); // 5370094496

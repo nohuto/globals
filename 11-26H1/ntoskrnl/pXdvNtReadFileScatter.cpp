@@ -1,2 +1,0 @@
-// RVA 0xFF24F8, PAGEVRFD
-__int64 pXdvNtReadFileScatter = 0x0000000000000000; // 0

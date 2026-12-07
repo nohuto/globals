@@ -1,2 +1,0 @@
-// RVA 0xD713E8, PAGEVRFD
-__int64 pXdvIoGetDeviceNumaNode = 0x0000000000000000; // 0

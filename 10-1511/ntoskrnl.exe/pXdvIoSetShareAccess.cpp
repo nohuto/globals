@@ -1,0 +1,1 @@
+void (__stdcall *pXdvIoSetShareAccess)(ACCESS_MASK DesiredAccess, ULONG DesiredShareAccess, PFILE_OBJECT FileObject, PSHARE_ACCESS ShareAccess) = reinterpret_cast<decltype(pXdvIoSetShareAccess)>(0x000000014049384C); // 5373507660

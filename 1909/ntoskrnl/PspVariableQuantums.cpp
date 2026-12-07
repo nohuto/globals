@@ -1,2 +1,0 @@
-// RVA 0x946DB8, PAGE
-__int64 PspVariableQuantums = 0x000024180C120C06; // 39685700324358

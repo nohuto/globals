@@ -1,0 +1,627 @@
+name	rva	section	file
+??_7?$AutoBuffer@I@DMM@@6BNonReferenceCounted@@@	0x48000	.rdata	DMM.AutoBuffer_unsigned int_.`vftable'{for `NonReferenceCounted'}.cpp
+??_7?$AutoBuffer@U_D3DDDI_MULTISAMPLINGMETHOD@@@DMM@@6BSetElement@@@	0x48008	.rdata	DMM.AutoBuffer__D3DDDI_MULTISAMPLINGMETHOD_.`vftable'{for `SetElement'}.cpp
+??_7?$DoublyLinkedList@VDMMVIDPN@@@@6B@	0x48010	.rdata	DoublyLinkedList_DMMVIDPN_.`vftable'.cpp
+??_7?$DoublyLinkedList@UCOMMITVIDPNREQUEST@VIDPN_MGR@@@@6B@	0x48028	.rdata	DoublyLinkedList_VIDPN_MGR.COMMITVIDPNREQUEST_.`vftable'.cpp
+??_7?$Queue@UCOMMITVIDPNREQUEST@VIDPN_MGR@@@@6B@	0x48040	.rdata	Queue_VIDPN_MGR.COMMITVIDPNREQUEST_.`vftable'.cpp
+??_7?$Set@VDMMVIDPN@@@@6B@	0x48060	.rdata	Set_DMMVIDPN_.`vftable'.cpp
+??_7VIDPN_MGR@@6BFallibleConstruction@@@	0x48080	.rdata	VIDPN_MGR.`vftable'{for `FallibleConstruction'}.cpp
+??_7VIDPN_MGR@@6BLockable@@@	0x48090	.rdata	VIDPN_MGR.`vftable'{for `Lockable'}.cpp
+??_7VIDPN_MGR@@6B?$ContainedBy@VADAPTER_DISPLAY@@@@@	0x480A0	.rdata	VIDPN_MGR.`vftable'{for `ContainedBy_ADAPTER_DISPLAY_'}.cpp
+??_7?$ContainedBy@VDMMVIDPNSOURCEMODESET@@@@6B@	0x480A8	.rdata	ContainedBy_DMMVIDPNSOURCEMODESET_.`vftable'.cpp
+SDDL_DEVOBJ_SYS_ALL_ADM_ALL	0x480B0	.rdata	SDDL_DEVOBJ_SYS_ALL_ADM_ALL.cpp
+SDDL_DEVOBJ_KERNEL_ONLY	0x480C0	.rdata	SDDL_DEVOBJ_KERNEL_ONLY.cpp
+??_7DMMVIDPNSOURCE@@6BFallibleConstruction@@@	0x480D0	.rdata	DMMVIDPNSOURCE.`vftable'{for `FallibleConstruction'}.cpp
+??_7DMMVIDPNSOURCE@@6BNonReferenceCounted@@@	0x480E0	.rdata	DMMVIDPNSOURCE.`vftable'{for `NonReferenceCounted'}.cpp
+??_7DMMVIDPNSOURCE@@6B?$SignedWithClassSignature@VDMMVIDPNSOURCE@@@@@	0x480E8	.rdata	DMMVIDPNSOURCE.`vftable'{for `SignedWithClassSignature_DMMVIDPNSOURCE_'}.cpp
+??_7DMMVIDPNSOURCE@@6B?$IndexedSetElement@I@@@	0x480F0	.rdata	DMMVIDPNSOURCE.`vftable'{for `IndexedSetElement_unsigned int_'}.cpp
+??_7DMMVIDPNSOURCE@@6B?$ContainedBy@VDMMVIDPNSOURCESET@@@@@	0x480F8	.rdata	DMMVIDPNSOURCE.`vftable'{for `ContainedBy_DMMVIDPNSOURCESET_'}.cpp
+??_7?$SignedWithClassSignature@VDMMVIDPNSOURCESET@@@@6B@	0x48100	.rdata	SignedWithClassSignature_DMMVIDPNSOURCESET_.`vftable'.cpp
+??_7DMMVIDPN@@6BFallibleConstruction@@@	0x48108	.rdata	DMMVIDPN.`vftable'{for `FallibleConstruction'}.cpp
+??_7DMMVIDPN@@6BSetElement@@@	0x48118	.rdata	DMMVIDPN.`vftable'{for `SetElement'}.cpp
+??_7DMMVIDPN@@6BReferenceCounted@@@	0x48120	.rdata	DMMVIDPN.`vftable'{for `ReferenceCounted'}.cpp
+??_7DMMVIDPN@@6B?$SignedWithClassSignature@VDMMVIDPN@@@@@	0x48128	.rdata	DMMVIDPN.`vftable'{for `SignedWithClassSignature_DMMVIDPN_'}.cpp
+??_7DMMVIDPN@@6B?$AggregatedBy@VVIDPN_MGR@@@@@	0x48130	.rdata	DMMVIDPN.`vftable'{for `AggregatedBy_VIDPN_MGR_'}.cpp
+??_7DMMVIDPNTOPOLOGY@@6B?$Set@VDMMVIDPNPRESENTPATH@@@@@	0x48138	.rdata	DMMVIDPNTOPOLOGY.`vftable'{for `Set_DMMVIDPNPRESENTPATH_'}.cpp
+??_7ProtectableFromChange@@6B@	0x48158	.rdata	ProtectableFromChange.`vftable'.cpp
+??_7DMMVIDPNTOPOLOGY@@6BProtectableFromChange@@@	0x48170	.rdata	DMMVIDPNTOPOLOGY.`vftable'{for `ProtectableFromChange'}.cpp
+??_7DMMVIDPNTOPOLOGY@@6B?$SignedWithClassSignature@VDMMVIDPNTOPOLOGY@@@@@	0x48188	.rdata	DMMVIDPNTOPOLOGY.`vftable'{for `SignedWithClassSignature_DMMVIDPNTOPOLOGY_'}.cpp
+??_7DMMVIDPNTOPOLOGY@@6B?$ContainedBy@VDMMVIDPN@@@@@	0x48190	.rdata	DMMVIDPNTOPOLOGY.`vftable'{for `ContainedBy_DMMVIDPN_'}.cpp
+??_7?$DoublyLinkedList@VDMMVIDPNPRESENTPATH@@@@6B@	0x48198	.rdata	DoublyLinkedList_DMMVIDPNPRESENTPATH_.`vftable'.cpp
+??_7?$Set@VDMMVIDPNPRESENTPATH@@@@6B@	0x481B0	.rdata	Set_DMMVIDPNPRESENTPATH_.`vftable'.cpp
+??_7?$DoublyLinkedList@VDMMVIDPNSOURCEMODESET@@@@6B@	0x481D0	.rdata	DoublyLinkedList_DMMVIDPNSOURCEMODESET_.`vftable'.cpp
+??_7?$Vector@_K@@6B@	0x481E8	.rdata	Vector_unsigned __int64_.`vftable'.cpp
+??_7DISPMODECHANGEREQUEST@VIDPN_MGR@@6B?$SignedWithClassSignature@UDISPMODECHANGEREQUEST@VIDPN_MGR@@@@@	0x481F8	.rdata	VIDPN_MGR.DISPMODECHANGEREQUEST.`vftable'{for `SignedWithClassSignature_VIDPN_M_208056d3c4c23a5d.cpp
+??_7DISPMODECHANGEREQUEST@VIDPN_MGR@@6BNonReferenceCounted@@@	0x48200	.rdata	VIDPN_MGR.DISPMODECHANGEREQUEST.`vftable'{for `NonReferenceCounted'}.cpp
+??_7DISPMODECHANGEREQUEST@VIDPN_MGR@@6BQueueElement@@@	0x48208	.rdata	VIDPN_MGR.DISPMODECHANGEREQUEST.`vftable'{for `QueueElement'}.cpp
+??_7COMMITVIDPNREQUEST@VIDPN_MGR@@6B?$SignedWithClassSignature@UCOMMITVIDPNREQUEST@VIDPN_MGR@@@@@	0x48210	.rdata	VIDPN_MGR.COMMITVIDPNREQUEST.`vftable'{for `SignedWithClassSignature_VIDPN_MGR._7d85a8d7c3ce665a.cpp
+??_7COMMITVIDPNREQUEST@VIDPN_MGR@@6BNonReferenceCounted@@@	0x48218	.rdata	VIDPN_MGR.COMMITVIDPNREQUEST.`vftable'{for `NonReferenceCounted'}.cpp
+??_7COMMITVIDPNREQUEST@VIDPN_MGR@@6BQueueElement@@@	0x48220	.rdata	VIDPN_MGR.COMMITVIDPNREQUEST.`vftable'{for `QueueElement'}.cpp
+??_7?$AutoBuffer@G@DMM@@6BNonReferenceCounted@@@	0x48228	.rdata	DMM.AutoBuffer_unsigned short_.`vftable'{for `NonReferenceCounted'}.cpp
+??_7?$AutoBuffer@G@DMM@@6BSetElement@@@	0x48230	.rdata	DMM.AutoBuffer_unsigned short_.`vftable'{for `SetElement'}.cpp
+??_7DoublyLinkedListElement@@6B@	0x48238	.rdata	DoublyLinkedListElement.`vftable'.cpp
+??_7DMMVIDPNSOURCEMODE@@6BNonReferenceCounted@@@	0x48240	.rdata	DMMVIDPNSOURCEMODE.`vftable'{for `NonReferenceCounted'}.cpp
+??_7DMMVIDPNTARGETMODE@@6B?$SignedWithClassSignature@VDMMVIDPNTARGETMODE@@@@@	0x48248	.rdata	DMMVIDPNTARGETMODE.`vftable'{for `SignedWithClassSignature_DMMVIDPNTARGETMODE_'}.cpp
+??_7DMMVIDPNSOURCEMODE@@6B?$ContainedBy@VDMMVIDPNSOURCEMODESET@@@@@	0x48250	.rdata	DMMVIDPNSOURCEMODE.`vftable'{for `ContainedBy_DMMVIDPNSOURCEMODESET_'}.cpp
+??_7DMMVIDPNTARGETMODE@@6B?$IndexedSetElement@I@@@	0x48258	.rdata	DMMVIDPNTARGETMODE.`vftable'{for `IndexedSetElement_unsigned int_'}.cpp
+??_7SetElement@@6B@	0x48260	.rdata	SetElement.`vftable'.cpp
+??_7DMMVIDPNTARGET@@6BNonReferenceCounted@@@	0x48268	.rdata	DMMVIDPNTARGET.`vftable'{for `NonReferenceCounted'}.cpp
+??_7DMMVIDPNTARGET@@6B?$SignedWithClassSignature@VDMMVIDPNTARGET@@@@@	0x48270	.rdata	DMMVIDPNTARGET.`vftable'{for `SignedWithClassSignature_DMMVIDPNTARGET_'}.cpp
+??_7DMMVIDPNTARGET@@6B?$ContainedBy@VDMMVIDPNTARGETSET@@@@@	0x48278	.rdata	DMMVIDPNTARGET.`vftable'{for `ContainedBy_DMMVIDPNTARGETSET_'}.cpp
+??_7DMMVIDPNTARGET@@6B?$IndexedSetElement@I@@@	0x48280	.rdata	DMMVIDPNTARGET.`vftable'{for `IndexedSetElement_unsigned int_'}.cpp
+??_7?$DoublyLinkedList@VDMMVIDPNSOURCEMODE@@@@6B@	0x48288	.rdata	DoublyLinkedList_DMMVIDPNSOURCEMODE_.`vftable'.cpp
+??_7?$Set@VDMMVIDEOPRESENTSOURCE@@@@6B@	0x482A0	.rdata	Set_DMMVIDEOPRESENTSOURCE_.`vftable'.cpp
+??_7ReferenceCounted@@6B@	0x482C0	.rdata	ReferenceCounted.`vftable'.cpp
+??_7DMMVIDPNTARGETMODESET@@6B?$SignedWithClassSignature@VDMMVIDPNTARGETMODESET@@@@@	0x482C8	.rdata	DMMVIDPNTARGETMODESET.`vftable'{for `SignedWithClassSignature_DMMVIDPNTARGETMODESET_'}.cpp
+??_7DMMVIDPNTARGETMODESET@@6B?$AggregatedBy@VDMMVIDPNTARGET@@@@@	0x482D0	.rdata	DMMVIDPNTARGETMODESET.`vftable'{for `AggregatedBy_DMMVIDPNTARGET_'}.cpp
+??_7DMMVIDPNTARGETMODESET@@6BReferenceCounted@@@	0x482D8	.rdata	DMMVIDPNTARGETMODESET.`vftable'{for `ReferenceCounted'}.cpp
+??_7DMMVIDPNTARGETMODESET@@6B?$IndexedSet@VDMMVIDPNTARGETMODE@@@@@	0x482E0	.rdata	DMMVIDPNTARGETMODESET.`vftable'{for `IndexedSet_DMMVIDPNTARGETMODE_'}.cpp
+??_7DMMVIDPNTARGETMODESET@@6BSetElement@@@	0x48300	.rdata	DMMVIDPNTARGETMODESET.`vftable'{for `SetElement'}.cpp
+??_7?$IndexedSet@VDMMVIDPNTARGETMODE@@@@6B@	0x48308	.rdata	IndexedSet_DMMVIDPNTARGETMODE_.`vftable'.cpp
+??_7DMMVIDPNPRESENTPATH@@6BNonReferenceCounted@@@	0x48328	.rdata	DMMVIDPNPRESENTPATH.`vftable'{for `NonReferenceCounted'}.cpp
+??_7DMMVIDPNPRESENTPATH@@6B?$ContainedBy@VDMMVIDPNTOPOLOGY@@@@@	0x48330	.rdata	DMMVIDPNPRESENTPATH.`vftable'{for `ContainedBy_DMMVIDPNTOPOLOGY_'}.cpp
+??_7DMMVIDPNPRESENTPATH@@6B?$SignedWithClassSignature@VDMMVIDPNPRESENTPATH@@@@@	0x48338	.rdata	DMMVIDPNPRESENTPATH.`vftable'{for `SignedWithClassSignature_DMMVIDPNPRESENTPATH_'}.cpp
+??_7DMMVIDPNPRESENTPATH@@6BSetElement@@@	0x48340	.rdata	DMMVIDPNPRESENTPATH.`vftable'{for `SetElement'}.cpp
+??_7DMMVIDPNSOURCEMODESET@@6B?$SignedWithClassSignature@VDMMVIDPNSOURCEMODESET@@@@@	0x48348	.rdata	DMMVIDPNSOURCEMODESET.`vftable'{for `SignedWithClassSignature_DMMVIDPNSOURCEMODESET_'}.cpp
+??_7DMMVIDPNSOURCEMODESET@@6B?$AggregatedBy@VDMMVIDPNSOURCE@@@@@	0x48350	.rdata	DMMVIDPNSOURCEMODESET.`vftable'{for `AggregatedBy_DMMVIDPNSOURCE_'}.cpp
+??_7DMMVIDPNSOURCEMODESET@@6BReferenceCounted@@@	0x48358	.rdata	DMMVIDPNSOURCEMODESET.`vftable'{for `ReferenceCounted'}.cpp
+??_7DMMVIDPNSOURCEMODESET@@6B?$IndexedSet@VDMMVIDPNSOURCEMODE@@@@@	0x48360	.rdata	DMMVIDPNSOURCEMODESET.`vftable'{for `IndexedSet_DMMVIDPNSOURCEMODE_'}.cpp
+??_7DMMVIDPNSOURCEMODESET@@6BSetElement@@@	0x48380	.rdata	DMMVIDPNSOURCEMODESET.`vftable'{for `SetElement'}.cpp
+??_7?$IndexedSet@VDMMVIDPNSOURCE@@@@6B@	0x48388	.rdata	IndexedSet_DMMVIDPNSOURCE_.`vftable'.cpp
+??_7?$IndexedSet@VDMMVIDPNTARGET@@@@6B@	0x483A8	.rdata	IndexedSet_DMMVIDPNTARGET_.`vftable'.cpp
+??_7DMMVIDPNTARGETSET@@6B?$SignedWithClassSignature@VDMMVIDPNTARGETSET@@@@@	0x483C8	.rdata	DMMVIDPNTARGETSET.`vftable'{for `SignedWithClassSignature_DMMVIDPNTARGETSET_'}.cpp
+??_7DMMVIDPNTARGETSET@@6B?$ContainedBy@VDMMVIDPN@@@@@	0x483D0	.rdata	DMMVIDPNTARGETSET.`vftable'{for `ContainedBy_DMMVIDPN_'}.cpp
+??_7DMMVIDPNTARGETSET@@6B?$IndexedSet@VDMMVIDPNTARGET@@@@@	0x483D8	.rdata	DMMVIDPNTARGETSET.`vftable'{for `IndexedSet_DMMVIDPNTARGET_'}.cpp
+??_7?$DoublyLinkedList@VDMMVIDPNTARGET@@@@6B@	0x483F8	.rdata	DoublyLinkedList_DMMVIDPNTARGET_.`vftable'.cpp
+??_7?$Set@VDMMVIDPNTARGET@@@@6B@	0x48410	.rdata	Set_DMMVIDPNTARGET_.`vftable'.cpp
+??_7DMMVIDPNSOURCESET@@6B?$SignedWithClassSignature@VDMMVIDPNSOURCESET@@@@@	0x48430	.rdata	DMMVIDPNSOURCESET.`vftable'{for `SignedWithClassSignature_DMMVIDPNSOURCESET_'}.cpp
+??_7DMMVIDPNSOURCESET@@6B?$ContainedBy@VDMMVIDPN@@@@@	0x48438	.rdata	DMMVIDPNSOURCESET.`vftable'{for `ContainedBy_DMMVIDPN_'}.cpp
+??_7DMMVIDPNSOURCESET@@6B?$IndexedSet@VDMMVIDPNSOURCE@@@@@	0x48440	.rdata	DMMVIDPNSOURCESET.`vftable'{for `IndexedSet_DMMVIDPNSOURCE_'}.cpp
+??_7?$DoublyLinkedList@VDMMVIDPNSOURCE@@@@6B@	0x48460	.rdata	DoublyLinkedList_DMMVIDPNSOURCE_.`vftable'.cpp
+??_7?$Set@VDMMVIDPNSOURCE@@@@6B@	0x48478	.rdata	Set_DMMVIDPNSOURCE_.`vftable'.cpp
+??_7DXGSHAREDRESOURCE@@6B@	0x48498	.rdata	DXGSHAREDRESOURCE.`vftable'.cpp
+??_7DMMVIDEOPRESENTTARGET@@6BReferenceCounted@@@	0x484A0	.rdata	DMMVIDEOPRESENTTARGET.`vftable'{for `ReferenceCounted'}.cpp
+??_7DMMVIDEOPRESENTTARGET@@6B?$SignedWithClassSignature@VDMMVIDEOPRESENTTARGET@@@@@	0x484A8	.rdata	DMMVIDEOPRESENTTARGET.`vftable'{for `SignedWithClassSignature_DMMVIDEOPRESENTTARGET_'}.cpp
+??_7DMMVIDEOPRESENTTARGET@@6B?$ContainedBy@VDMMVIDEOPRESENTTARGETSET@@@@@	0x484B0	.rdata	DMMVIDEOPRESENTTARGET.`vftable'{for `ContainedBy_DMMVIDEOPRESENTTARGETSET_'}.cpp
+??_7DMMVIDEOPRESENTTARGET@@6B?$IndexedSetElement@I@@@	0x484B8	.rdata	DMMVIDEOPRESENTTARGET.`vftable'{for `IndexedSetElement_unsigned int_'}.cpp
+??_7DMMVIDEOPRESENTSOURCE@@6BNonReferenceCounted@@@	0x484C0	.rdata	DMMVIDEOPRESENTSOURCE.`vftable'{for `NonReferenceCounted'}.cpp
+??_7DMMVIDEOPRESENTSOURCE@@6B?$SignedWithClassSignature@VDMMVIDEOPRESENTSOURCE@@@@@	0x484C8	.rdata	DMMVIDEOPRESENTSOURCE.`vftable'{for `SignedWithClassSignature_DMMVIDEOPRESENTSOURCE_'}.cpp
+??_7DMMVIDEOPRESENTSOURCE@@6B?$ContainedBy@VDMMVIDEOPRESENTSOURCESET@@@@@	0x484D0	.rdata	DMMVIDEOPRESENTSOURCE.`vftable'{for `ContainedBy_DMMVIDEOPRESENTSOURCESET_'}.cpp
+??_7DMMVIDEOPRESENTSOURCE@@6B?$IndexedSetElement@I@@@	0x484D8	.rdata	DMMVIDEOPRESENTSOURCE.`vftable'{for `IndexedSetElement_unsigned int_'}.cpp
+??_7?$DoublyLinkedList@VCONTEXT_DATA@ContextDataAssignee@@@@6B@	0x484E0	.rdata	DoublyLinkedList_ContextDataAssignee.CONTEXT_DATA_.`vftable'.cpp
+??_7?$Set@VCONTEXT_DATA@ContextDataAssignee@@@@6B@	0x484F8	.rdata	Set_ContextDataAssignee.CONTEXT_DATA_.`vftable'.cpp
+??_7?$DoublyLinkedList@VDMMVIDEOPRESENTTARGET@@@@6B@	0x48518	.rdata	DoublyLinkedList_DMMVIDEOPRESENTTARGET_.`vftable'.cpp
+??_7?$Set@VDMMVIDEOPRESENTTARGET@@@@6B@	0x48530	.rdata	Set_DMMVIDEOPRESENTTARGET_.`vftable'.cpp
+??_7DMMVIDEOPRESENTSOURCESET@@6B?$SignedWithClassSignature@VDMMVIDEOPRESENTSOURCESET@@@@@	0x48550	.rdata	DMMVIDEOPRESENTSOURCESET.`vftable'{for `SignedWithClassSignature_DMMVIDEOPRESENTSOURCESET_'}.cpp
+??_7DMMVIDEOPRESENTSOURCESET@@6B?$AggregatedBy@VVIDPN_MGR@@@@@	0x48558	.rdata	DMMVIDEOPRESENTSOURCESET.`vftable'{for `AggregatedBy_VIDPN_MGR_'}.cpp
+??_7DMMVIDEOPRESENTSOURCESET@@6BReferenceCounted@@@	0x48560	.rdata	DMMVIDEOPRESENTSOURCESET.`vftable'{for `ReferenceCounted'}.cpp
+??_7DMMVIDEOPRESENTSOURCESET@@6B?$IndexedSet@VDMMVIDEOPRESENTSOURCE@@@@@	0x48568	.rdata	DMMVIDEOPRESENTSOURCESET.`vftable'{for `IndexedSet_DMMVIDEOPRESENTSOURCE_'}.cpp
+??_7DMMVIDEOPRESENTTARGETSET@@6B?$SignedWithClassSignature@VDMMVIDEOPRESENTTARGETSET@@@@@	0x48588	.rdata	DMMVIDEOPRESENTTARGETSET.`vftable'{for `SignedWithClassSignature_DMMVIDEOPRESENTTARGETSET_'}.cpp
+??_7DMMVIDEOPRESENTTARGETSET@@6B?$AggregatedBy@VVIDPN_MGR@@@@@	0x48590	.rdata	DMMVIDEOPRESENTTARGETSET.`vftable'{for `AggregatedBy_VIDPN_MGR_'}.cpp
+??_7DMMVIDEOPRESENTTARGETSET@@6BReferenceCounted@@@	0x48598	.rdata	DMMVIDEOPRESENTTARGETSET.`vftable'{for `ReferenceCounted'}.cpp
+??_7DMMVIDEOPRESENTTARGETSET@@6B?$IndexedSet@VDMMVIDEOPRESENTTARGET@@@@@	0x485A0	.rdata	DMMVIDEOPRESENTTARGETSET.`vftable'{for `IndexedSet_DMMVIDEOPRESENTTARGET_'}.cpp
+??_7?$IndexedSet@VDMMVIDEOPRESENTTARGET@@@@6B@	0x485C0	.rdata	IndexedSet_DMMVIDEOPRESENTTARGET_.`vftable'.cpp
+??_7CTDR_SUBMIT_REPORT_THREAD@@6B@	0x485E0	.rdata	CTDR_SUBMIT_REPORT_THREAD.`vftable'.cpp
+DxgCoreInterface	0x485F0	.rdata	DxgCoreInterface.cpp
+_load_config_used	0x487E0	.rdata	_load_config_used.cpp
+??_7DXGSHAREDRESOURCECA@@6B@	0x488E0	.rdata	DXGSHAREDRESOURCECA.`vftable'.cpp
+??_7CTDR_GDI_RESET_THREAD@@6B@	0x488E8	.rdata	CTDR_GDI_RESET_THREAD.`vftable'.cpp
+??_7CVP_SYSTEM_THREAD@@6B@	0x488F8	.rdata	CVP_SYSTEM_THREAD.`vftable'.cpp
+??_7?$AutoBuffer@U_DMM_DISPMODECHANGEREQUESTSET_SERIALIZATION@@@DMM@@6BNonReferenceCounted@@@	0x48908	.rdata	DMM.AutoBuffer__DMM_DISPMODECHANGEREQUESTSET_SERIALIZATION_.`vftable'{for `NonReferenceCounted'}.cpp
+??_7?$AutoBuffer@U_DMM_MONITORPRESENCEEVENTSET_SERIALIZATION@@@DMM@@6BSetElement@@@	0x48910	.rdata	DMM.AutoBuffer__DMM_MONITORPRESENCEEVENTSET_SERIALIZATION_.`vftable'{for `SetElement'}.cpp
+??_7?$AutoBuffer@U_DMM_VIDPNPATHANDTARGETMODESET_SERIALIZATION@@@DMM@@6BNonReferenceCounted@@@	0x48918	.rdata	DMM.AutoBuffer__DMM_VIDPNPATHANDTARGETMODESET_SERIALIZATION_.`vftable'{for `Non_01e89c28f0bcd961.cpp
+??_7?$AutoBuffer@U_DMM_MONITOR_SERIALIZATION@@@DMM@@6BSetElement@@@	0x48920	.rdata	DMM.AutoBuffer__DMM_MONITOR_SERIALIZATION_.`vftable'{for `SetElement'}.cpp
+??_7?$Queue@V?$AutoBuffer@U_DMM_COMMITVIDPNREQUEST_SERIALIZATION@@@DMM@@@@6B@	0x48928	.rdata	Queue_DMM.AutoBuffer__DMM_COMMITVIDPNREQUEST_SERIALIZATION__.`vftable'.cpp
+__guard_iat_table	0x48F40	.rdata	__guard_iat_table.cpp
+GUID_DEVINTERFACE_MONITOR	0x48FA8	.rdata	GUID_DEVINTERFACE_MONITOR.cpp
+GUID_DISPLAY_CONTAINER_ID_NAMESPACE	0x48FB8	.rdata	GUID_DISPLAY_CONTAINER_ID_NAMESPACE.cpp
+GUID_DEVINTERFACE_BRIGHTNESS	0x49728	.rdata	GUID_DEVINTERFACE_BRIGHTNESS.cpp
+GUID_DEVINTERFACE_BRIGHTNESS_2	0x49738	.rdata	GUID_DEVINTERFACE_BRIGHTNESS_2.cpp
+GUID_DEVINTERFACE_I2C	0x49748	.rdata	GUID_DEVINTERFACE_I2C.cpp
+GUID_PCI_EXPRESS_ROOT_PORT_INTERFACE	0x49758	.rdata	GUID_PCI_EXPRESS_ROOT_PORT_INTERFACE.cpp
+GUID_PCI_EXPRESS_LINK_QUIESCENT_INTERFACE	0x49768	.rdata	GUID_PCI_EXPRESS_LINK_QUIESCENT_INTERFACE.cpp
+GUID_DISPLAY_DEVICE_ARRIVAL	0x49778	.rdata	GUID_DISPLAY_DEVICE_ARRIVAL.cpp
+DEVPKEY_Device_DriverRank	0x49788	.rdata	DEVPKEY_Device_DriverRank.cpp
+DEVPKEY_Device_DriverDate	0x497A0	.rdata	DEVPKEY_Device_DriverDate.cpp
+DEVPKEY_Device_DriverVersion	0x497B8	.rdata	DEVPKEY_Device_DriverVersion.cpp
+GUID_DXGKDDI_GPU_PARTITION_INTERFACE	0x49810	.rdata	GUID_DXGKDDI_GPU_PARTITION_INTERFACE.cpp
+GUID_DEVINTERFACE_INDIRECT_DISP_KMD	0x49848	.rdata	GUID_DEVINTERFACE_INDIRECT_DISP_KMD.cpp
+GUID_DEVCLASS_MONITOR	0x49C28	.rdata	GUID_DEVCLASS_MONITOR.cpp
+GUID_DEVINTERFACE_DISPLAY_ADAPTER	0x49C38	.rdata	GUID_DEVINTERFACE_DISPLAY_ADAPTER.cpp
+GUID_SD_GDO	0x49C70	.rdata	GUID_SD_GDO.cpp
+aMonitor	0x4A088	.rdata	aMonitor.cpp
+aPnp09ff	0x4A0A0	.rdata	aPnp09ff.cpp
+aUid	0x4A0B8	.rdata	aUid.cpp
+GUID_SD_DXGKRNL_DRIVER_OBJECT	0x4A0C0	.rdata	GUID_SD_DXGKRNL_DRIVER_OBJECT.cpp
+aDeviceDxgkrnl_0	0x4A0D0	.rdata	aDeviceDxgkrnl_0.cpp
+Dxgk_WDI_NotifyUser	0x4A0F0	.rdata	Dxgk_WDI_NotifyUser.cpp
+DxgkControlGuid	0x4A100	.rdata	DxgkControlGuid.cpp
+aIsinternalrele	0x4A110	.rdata	aIsinternalrele.cpp
+GUID_BUS_TYPE_ACPI	0x4A140	.rdata	GUID_BUS_TYPE_ACPI.cpp
+GUID_BUS_VMBUS	0x4A150	.rdata	GUID_BUS_VMBUS.cpp
+aRegistryMachin_16	0x4A160	.rdata	aRegistryMachin_16.cpp
+GUID_DEVICE_INTERFACE_ARRIVAL	0x4A360	.rdata	GUID_DEVICE_INTERFACE_ARRIVAL.cpp
+GUID_DEVINTERFACE_MONITOR_DRIVER	0x4A370	.rdata	GUID_DEVINTERFACE_MONITOR_DRIVER.cpp
+GUID_DEVINTERFACE_UMDF_MIRACAST_DIVICE_ARRIVAL	0x4A3C0	.rdata	GUID_DEVINTERFACE_UMDF_MIRACAST_DIVICE_ARRIVAL.cpp
+GUID_AGP_BUS_INTERFACE_STANDARD	0x4A748	.rdata	GUID_AGP_BUS_INTERFACE_STANDARD.cpp
+GUID_BUS_TYPE_PCI	0x4A908	.rdata	GUID_BUS_TYPE_PCI.cpp
+GUID_ACPI_INTERFACE_STANDARD	0x4A918	.rdata	GUID_ACPI_INTERFACE_STANDARD.cpp
+GUID_DEVINTERFACE_OPM_2	0x4A978	.rdata	GUID_DEVINTERFACE_OPM_2.cpp
+GUID_DEVINTERFACE_MIRACAST_DISPLAY	0x4A988	.rdata	GUID_DEVINTERFACE_MIRACAST_DISPLAY.cpp
+GUID_PCI_DEVICE_PRESENT_INTERFACE	0x4ADE8	.rdata	GUID_PCI_DEVICE_PRESENT_INTERFACE.cpp
+GUID_DEVINTERFACE_OPM_2_JTP	0x4ADF8	.rdata	GUID_DEVINTERFACE_OPM_2_JTP.cpp
+GUID_DEVINTERFACE_OPM	0x4AE08	.rdata	GUID_DEVINTERFACE_OPM.cpp
+GUID_DEVINTERFACE_MSBDD_FALLBACK	0x4AE18	.rdata	GUID_DEVINTERFACE_MSBDD_FALLBACK.cpp
+GUID_BUS_INTERFACE_STANDARD	0x4AE28	.rdata	GUID_BUS_INTERFACE_STANDARD.cpp
+Dxgk_SetPowerComponentIdleCBEnd	0x4AE38	.rdata	Dxgk_SetPowerComponentIdleCBEnd.cpp
+Dxgk_SetPowerComponentIdleCB	0x4AE48	.rdata	Dxgk_SetPowerComponentIdleCB.cpp
+Dxgk_ProcessComponentIdleList	0x4AE58	.rdata	Dxgk_ProcessComponentIdleList.cpp
+Dxgk_PerfTrack_StatusChangeNotify	0x4AE78	.rdata	Dxgk_PerfTrack_StatusChangeNotify.cpp
+Dxgk_SetDevicePowerTransitionState	0x4AE88	.rdata	Dxgk_SetDevicePowerTransitionState.cpp
+DMM_SnapPerfCounters	0x4AE98	.rdata	DMM_SnapPerfCounters.cpp
+WNF_DX_INTERNAL_PANEL_DIMENSIONS	0x4B380	.rdata	WNF_DX_INTERNAL_PANEL_DIMENSIONS.cpp
+EventPowerRequestDuringD3	0x4B568	.rdata	EventPowerRequestDuringD3.cpp
+Dxgk_DpiRequestDevicePowerState	0x4B578	.rdata	Dxgk_DpiRequestDevicePowerState.cpp
+Dxgk_PowerRuntimeComponentActiveCallback	0x4B588	.rdata	Dxgk_PowerRuntimeComponentActiveCallback.cpp
+Dxgk_PowerRuntimeDevicePowerRequiredCallback	0x4B598	.rdata	Dxgk_PowerRuntimeDevicePowerRequiredCallback.cpp
+EventEnterDdiGetChildContainerId	0x4B5A8	.rdata	EventEnterDdiGetChildContainerId.cpp
+EventEnterDpiDispatchClose	0x4B5B8	.rdata	EventEnterDpiDispatchClose.cpp
+EventExtendedProfilerInfo	0x4B5C8	.rdata	EventExtendedProfilerInfo.cpp
+EventStartRebuildModeCache	0x4B5D8	.rdata	EventStartRebuildModeCache.cpp
+EventEnterDdiStopDeviceAndReleasePostDisplayOwnership	0x4B5E8	.rdata	EventEnterDdiStopDeviceAndReleasePostDisplayOwnership.cpp
+Dxgk_PerfTrack_DMM_Hotplug_Monitor_Set_VideoMode_Cancel	0x4B5F8	.rdata	Dxgk_PerfTrack_DMM_Hotplug_Monitor_Set_VideoMode_Cancel.cpp
+EventEnterDdiQueryChildStatus	0x4B608	.rdata	EventEnterDdiQueryChildStatus.cpp
+HardwareContentProtectionTeardown	0x4B618	.rdata	HardwareContentProtectionTeardown.cpp
+EventFlip	0x4B628	.rdata	EventFlip.cpp
+EventDWMVsyncCountWait	0x4B638	.rdata	EventDWMVsyncCountWait.cpp
+EventExitDdiDisplayDetectControl	0x4B648	.rdata	EventExitDdiDisplayDetectControl.cpp
+EventRender	0x4B658	.rdata	EventRender.cpp
+EventEnterDpiDispatchSystemControl	0x4B668	.rdata	EventEnterDpiDispatchSystemControl.cpp
+EventEnterDdiQueryDeviceDescriptor	0x4B678	.rdata	EventEnterDdiQueryDeviceDescriptor.cpp
+EventReportSyncObject	0x4B688	.rdata	EventReportSyncObject.cpp
+EventDpiFdoThermalActiveCooling	0x4B698	.rdata	EventDpiFdoThermalActiveCooling.cpp
+EventEnterDpiDispatchPnp	0x4B6A8	.rdata	EventEnterDpiDispatchPnp.cpp
+EventExitDdiQueryInterface	0x4B6B8	.rdata	EventExitDdiQueryInterface.cpp
+EventProfilerExit	0x4B6C8	.rdata	EventProfilerExit.cpp
+EventCheckMultiPlaneOverlaySuccess	0x4B6D8	.rdata	EventCheckMultiPlaneOverlaySuccess.cpp
+EventExitDpiDispatchInternalIoctl	0x4B6E8	.rdata	EventExitDpiDispatchInternalIoctl.cpp
+EventEtwVersion	0x4B6F8	.rdata	EventEtwVersion.cpp
+EventEnterDdiQueryChildRelations	0x4B708	.rdata	EventEnterDdiQueryChildRelations.cpp
+EventPostAcquireAdapterLock	0x4B718	.rdata	EventPostAcquireAdapterLock.cpp
+EventExitDdiUnload	0x4B728	.rdata	EventExitDdiUnload.cpp
+EventExitDdiRemoveDevice	0x4B738	.rdata	EventExitDdiRemoveDevice.cpp
+EventCreateContext	0x4B748	.rdata	EventCreateContext.cpp
+EventExitDpiDispatchCreate	0x4B758	.rdata	EventExitDpiDispatchCreate.cpp
+EventEnterDdiDisplayDetectControl	0x4B768	.rdata	EventEnterDdiDisplayDetectControl.cpp
+EventEnterDdiNotifyAcpiEvent	0x4B778	.rdata	EventEnterDdiNotifyAcpiEvent.cpp
+EventEnterDpiDriverUnload	0x4B788	.rdata	EventEnterDpiDriverUnload.cpp
+EventExitDpiDispatchPower	0x4B798	.rdata	EventExitDpiDispatchPower.cpp
+EventSetDisplayMode	0x4B7A8	.rdata	EventSetDisplayMode.cpp
+DevicePresentStateEvent	0x4B7B8	.rdata	DevicePresentStateEvent.cpp
+EventBlit	0x4B7C8	.rdata	EventBlit.cpp
+EventEnterDpiDispatchIoctl	0x4B7D8	.rdata	EventEnterDpiDispatchIoctl.cpp
+EventEnterDdiProtectedCallback	0x4B7E8	.rdata	EventEnterDdiProtectedCallback.cpp
+EventDxgkCbIndicateChildStatus	0x4B7F8	.rdata	EventDxgkCbIndicateChildStatus.cpp
+EventSignalSynchronizationObjectFromCpu	0x4B808	.rdata	EventSignalSynchronizationObjectFromCpu.cpp
+EventEnterDdiRemoveDevice	0x4B818	.rdata	EventEnterDdiRemoveDevice.cpp
+EventDxgkSetPresenterViewMode	0x4B828	.rdata	EventDxgkSetPresenterViewMode.cpp
+EventExitDdiQueryConnectionChange	0x4B838	.rdata	EventExitDdiQueryConnectionChange.cpp
+EventExitDdiAddDevice	0x4B848	.rdata	EventExitDdiAddDevice.cpp
+EventProfilerEnter	0x4B858	.rdata	EventProfilerEnter.cpp
+EventPreAcquireAdapterLock	0x4B868	.rdata	EventPreAcquireAdapterLock.cpp
+EventEnterDdiExchangePreStartInfo	0x4B878	.rdata	EventEnterDdiExchangePreStartInfo.cpp
+SetVidPnSourceVisibility	0x4B888	.rdata	SetVidPnSourceVisibility.cpp
+EventRetirePresentHistory	0x4B898	.rdata	EventRetirePresentHistory.cpp
+EventSetPointerPosition	0x4B8A8	.rdata	EventSetPointerPosition.cpp
+EventDestroyDevice	0x4B8B8	.rdata	EventDestroyDevice.cpp
+EventExitDpiDispatchPnp	0x4B8C8	.rdata	EventExitDpiDispatchPnp.cpp
+EventSignalSynchronizationObjectFromGpu	0x4B8D8	.rdata	EventSignalSynchronizationObjectFromGpu.cpp
+EventExtendedProfilerExit	0x4B8E8	.rdata	EventExtendedProfilerExit.cpp
+EventEnterDdiSetPowerState	0x4B8F8	.rdata	EventEnterDdiSetPowerState.cpp
+EventExtendedProfilerEnter	0x4B908	.rdata	EventExtendedProfilerEnter.cpp
+EventPerformanceWarning	0x4B918	.rdata	EventPerformanceWarning.cpp
+EventRenderKm	0x4B928	.rdata	EventRenderKm.cpp
+WNF_DX_MODE_CHANGE_NOTIFICATION	0x4B938	.rdata	WNF_DX_MODE_CHANGE_NOTIFICATION.cpp
+DeviceStateEvent	0x4B940	.rdata	DeviceStateEvent.cpp
+EventReportDevice	0x4B950	.rdata	EventReportDevice.cpp
+EventPropagatePresentHistory	0x4B960	.rdata	EventPropagatePresentHistory.cpp
+MultiPlaneOverlayDisable	0x4B970	.rdata	MultiPlaneOverlayDisable.cpp
+EventExitDdiStartDevice	0x4B980	.rdata	EventExitDdiStartDevice.cpp
+Present	0x4B990	.rdata	Present.cpp
+EventExitDdiExchangePreStartInfo	0x4B9A0	.rdata	EventExitDdiExchangePreStartInfo.cpp
+EventCheckMultiPlaneOverlaySupportPlane	0x4B9B0	.rdata	EventCheckMultiPlaneOverlaySupportPlane.cpp
+EventEndRebuildModeCache	0x4B9C0	.rdata	EventEndRebuildModeCache.cpp
+EventCheckMultiPlaneOverlayFail	0x4B9D0	.rdata	EventCheckMultiPlaneOverlayFail.cpp
+EventEnterDpiDispatchPower	0x4B9E0	.rdata	EventEnterDpiDispatchPower.cpp
+EventEnterDpiDispatchCreate	0x4B9F0	.rdata	EventEnterDpiDispatchCreate.cpp
+EventEnterDdiAddDevice	0x4BA00	.rdata	EventEnterDdiAddDevice.cpp
+Dxgk_PerfTrack_DMM_Hotplug_Monitor_Set_VideoMode_Start	0x4BA10	.rdata	Dxgk_PerfTrack_DMM_Hotplug_Monitor_Set_VideoMode_Start.cpp
+EventInvalidateModeCache	0x4BA20	.rdata	EventInvalidateModeCache.cpp
+EventBlockThread	0x4BA30	.rdata	EventBlockThread.cpp
+EventExitDpiDispatchSystemControl	0x4BA40	.rdata	EventExitDpiDispatchSystemControl.cpp
+EventExitDdiStopDeviceAndReleasePostDisplayOwnership	0x4BA50	.rdata	EventExitDdiStopDeviceAndReleasePostDisplayOwnership.cpp
+EventProfilerInfo	0x4BA60	.rdata	EventProfilerInfo.cpp
+EventACPIEvent	0x4BA70	.rdata	EventACPIEvent.cpp
+EventEnterDdiSetTargetAdjustedColorimetry	0x4BA80	.rdata	EventEnterDdiSetTargetAdjustedColorimetry.cpp
+EventExitDdiQueryDeviceDescriptor	0x4BA90	.rdata	EventExitDdiQueryDeviceDescriptor.cpp
+EventEnterDdiNotifySurpriseRemoval	0x4BAA0	.rdata	EventEnterDdiNotifySurpriseRemoval.cpp
+EventCheckMultiPlaneOverlaySupportPostComposition	0x4BAB0	.rdata	EventCheckMultiPlaneOverlaySupportPostComposition.cpp
+EventEnterDdiStopDevice	0x4BAC0	.rdata	EventEnterDdiStopDevice.cpp
+Dxgk_ReportPowerComponentState	0x4BAD0	.rdata	Dxgk_ReportPowerComponentState.cpp
+EventOpenSyncObject	0x4BAE0	.rdata	EventOpenSyncObject.cpp
+EventExitDdiSetPowerState	0x4BAF0	.rdata	EventExitDdiSetPowerState.cpp
+EventExitDdiSetTargetAdjustedColorimetry	0x4BB00	.rdata	EventExitDdiSetTargetAdjustedColorimetry.cpp
+WNF_DX_OCCLUSION_CHANGE_NOTIFICATION	0x4BB10	.rdata	WNF_DX_OCCLUSION_CHANGE_NOTIFICATION.cpp
+EventExitDdiLinkDevice	0x4BB18	.rdata	EventExitDdiLinkDevice.cpp
+EventEnterDdiQueryConnectionChange	0x4BB28	.rdata	EventEnterDdiQueryConnectionChange.cpp
+EventEnterDpiDispatchInternalIoctl	0x4BB38	.rdata	EventEnterDpiDispatchInternalIoctl.cpp
+EventMakeResidentBegin	0x4BB48	.rdata	EventMakeResidentBegin.cpp
+EventWaitForSynchronizationObject2	0x4BB58	.rdata	EventWaitForSynchronizationObject2.cpp
+EventBlitRect	0x4BB68	.rdata	EventBlitRect.cpp
+EventMakeResidentEnd	0x4BB78	.rdata	EventMakeResidentEnd.cpp
+EventExitDdiQueryChildStatus	0x4BB88	.rdata	EventExitDdiQueryChildStatus.cpp
+EventExitDdiNotifySurpriseRemoval	0x4BB98	.rdata	EventExitDdiNotifySurpriseRemoval.cpp
+EventEnterDdiUnload	0x4BBA8	.rdata	EventEnterDdiUnload.cpp
+EventWaitForSynchronizationObjectFromGpu	0x4BBB8	.rdata	EventWaitForSynchronizationObjectFromGpu.cpp
+EventReportContext	0x4BBC8	.rdata	EventReportContext.cpp
+EventExitDdiQueryChildRelations	0x4BBD8	.rdata	EventExitDdiQueryChildRelations.cpp
+EventExitDdiProtectedCallback	0x4BBE8	.rdata	EventExitDdiProtectedCallback.cpp
+EventExitDpiDispatchIoctl	0x4BBF8	.rdata	EventExitDpiDispatchIoctl.cpp
+EventEnterDpiAddDevice	0x4BC08	.rdata	EventEnterDpiAddDevice.cpp
+EventExitDdiStopDevice	0x4BC18	.rdata	EventExitDdiStopDevice.cpp
+EventEnterDdiStartDevice	0x4BC28	.rdata	EventEnterDdiStartDevice.cpp
+EventEnterDdiLinkDevice	0x4BC38	.rdata	EventEnterDdiLinkDevice.cpp
+EventReleaseAdapterLock	0x4BC48	.rdata	EventReleaseAdapterLock.cpp
+EventExitDpiAddDevice	0x4BC58	.rdata	EventExitDpiAddDevice.cpp
+EventEnterDdiQueryInterface	0x4BC68	.rdata	EventEnterDdiQueryInterface.cpp
+EventSignalSynchronizationObject2	0x4BC78	.rdata	EventSignalSynchronizationObject2.cpp
+EventDpiFdoThermalPassiveCooling	0x4BC88	.rdata	EventDpiFdoThermalPassiveCooling.cpp
+EventDpiReportAdapter	0x4BC98	.rdata	EventDpiReportAdapter.cpp
+EventCreateDevice	0x4BCA8	.rdata	EventCreateDevice.cpp
+FlipMultiPlaneOverlay	0x4BCB8	.rdata	FlipMultiPlaneOverlay.cpp
+EventWaitForSynchronizationObjectFromCpu	0x4BCC8	.rdata	EventWaitForSynchronizationObjectFromCpu.cpp
+EventDestroyContext	0x4BCD8	.rdata	EventDestroyContext.cpp
+EventExitDdiGetChildContainerId	0x4BCE8	.rdata	EventExitDdiGetChildContainerId.cpp
+EventExitDpiDispatchClose	0x4BCF8	.rdata	EventExitDpiDispatchClose.cpp
+EventExitDdiNotifyAcpiEvent	0x4BD08	.rdata	EventExitDdiNotifyAcpiEvent.cpp
+__real@3f800000	0x4C160	.rdata	__real@3f800000.cpp
+__xmm@00000021000000200000001600000015	0x4C170	.rdata	__xmm@00000021000000200000001600000015.cpp
+?DestroyFlagsDefault@DXGDEVICE@@0U_D3DDDICB_DESTROYALLOCATION2FLAGS@@B	0x4C194	.rdata	DXGDEVICE.DestroyFlagsDefault.cpp
+?ByteToWCharArray@@3PAGA	0x4C4A8	.rdata	ByteToWCharArray.cpp
+__real@3fe0000000000000	0x4C4D0	.rdata	__real@3fe0000000000000.cpp
+__real@40c3880000000000	0x4C4D8	.rdata	__real@40c3880000000000.cpp
+Microsoft_Windows_DxgKrnlLevels	0x4C4E0	.rdata	Microsoft_Windows_DxgKrnlLevels.cpp
+Microsoft_Windows_DxgKrnlKeywords	0x4C500	.rdata	Microsoft_Windows_DxgKrnlKeywords.cpp
+__real@3ff0000000000000	0x4C5E0	.rdata	__real@3ff0000000000000.cpp
+__real@412e848000000000	0x4C5E8	.rdata	__real@412e848000000000.cpp
+__real@408f400000000000	0x4C5F0	.rdata	__real@408f400000000000.cpp
+__real@4030000000000000	0x4C5F8	.rdata	__real@4030000000000000.cpp
+__real@3fb0000000000000	0x4C600	.rdata	__real@3fb0000000000000.cpp
+__real@4059000000000000	0x4C608	.rdata	__real@4059000000000000.cpp
+__real@4008000000000000	0x4C610	.rdata	__real@4008000000000000.cpp
+__real@4081300000000000	0x4C618	.rdata	__real@4081300000000000.cpp
+__real@3f4205bc01a36e2f	0x4C620	.rdata	__real@3f4205bc01a36e2f.cpp
+__real@4020000000000000	0x4C628	.rdata	__real@4020000000000000.cpp
+__real@3fc0000000000000	0x4C630	.rdata	__real@3fc0000000000000.cpp
+__real@3fb70a3d80000000	0x4CA20	.rdata	__real@3fb70a3d80000000.cpp
+__real@3fe4ccccc0000000	0x4CA28	.rdata	__real@3fe4ccccc0000000.cpp
+__real@3fceb851e0000000	0x4CA30	.rdata	__real@3fceb851e0000000.cpp
+__real@3fc6666660000000	0x4CA38	.rdata	__real@3fc6666660000000.cpp
+__real@3fb3333340000000	0x4CA40	.rdata	__real@3fb3333340000000.cpp
+__real@3fb1eb8520000000	0x4CA48	.rdata	__real@3fb1eb8520000000.cpp
+__real@3faeb851e0000000	0x4CA50	.rdata	__real@3faeb851e0000000.cpp
+__real@3fe3333340000000	0x4CA58	.rdata	__real@3fe3333340000000.cpp
+__real@3fd3333340000000	0x4CA60	.rdata	__real@3fd3333340000000.cpp
+__real@3ff051eb80000000	0x4CA68	.rdata	__real@3ff051eb80000000.cpp
+__real@3fd51eb860000000	0x4CA70	.rdata	__real@3fd51eb860000000.cpp
+__real@3fe47ae140000000	0x4CA78	.rdata	__real@3fe47ae140000000.cpp
+__real@3fc3333340000000	0x4CA80	.rdata	__real@3fc3333340000000.cpp
+__real@3a800000	0x4CA88	.rdata	__real@3a800000.cpp
+__real@3a03126f	0x4CA8C	.rdata	__real@3a03126f.cpp
+__real@3e7ad7f29abcaf48	0x4CA90	.rdata	__real@3e7ad7f29abcaf48.cpp
+WdDxgkSecondaryDataGUID	0x4CCA8	.rdata	WdDxgkSecondaryDataGUID.cpp
+GUID_BUS_TYPE_INVALID	0x4CCB8	.rdata	GUID_BUS_TYPE_INVALID.cpp
+GUID_BUS_TYPE_DISPLAY	0x4CD48	.rdata	GUID_BUS_TYPE_DISPLAY.cpp
+SDDL_DEVOBJ_KERNEL_ONLY_buffer	0x4CD58	.rdata	SDDL_DEVOBJ_KERNEL_ONLY_buffer.cpp
+SDDL_DEVOBJ_SYS_ALL_ADM_ALL_buffer	0x4CD60	.rdata	SDDL_DEVOBJ_SYS_ALL_ADM_ALL_buffer.cpp
+WNF_PO_MODERN_STANDBY_EXIT_INITIATED	0x4CD98	.rdata	WNF_PO_MODERN_STANDBY_EXIT_INITIATED.cpp
+GUID_THERMAL_COOLING_INTERFACE	0x4CDA0	.rdata	GUID_THERMAL_COOLING_INTERFACE.cpp
+GUID_FLEXIBLE_IOV_INTERFACE	0x4CE00	.rdata	GUID_FLEXIBLE_IOV_INTERFACE.cpp
+GUID_SRIOV_DEVICE_INTERFACE_STANDARD	0x4CE10	.rdata	GUID_SRIOV_DEVICE_INTERFACE_STANDARD.cpp
+GUID_DEVINTERFACE_GPU_PARTITIONING_DEVICE	0x4CE20	.rdata	GUID_DEVINTERFACE_GPU_PARTITIONING_DEVICE.cpp
+_TraceLoggingMetadata	0x4CF60	.rdata	_TraceLoggingMetadata.cpp
+_TraceLoggingMetadataEnd	0x525AA	.rdata	_TraceLoggingMetadataEnd.cpp
+GUID_SD_PDO	0x525B0	.rdata	GUID_SD_PDO.cpp
+EventIndirectSwapChainDestroy	0x525C0	.rdata	EventIndirectSwapChainDestroy.cpp
+EventBrightness	0x525D0	.rdata	EventBrightness.cpp
+EventReportSynchronizationMutex	0x525E0	.rdata	EventReportSynchronizationMutex.cpp
+Dxgk_PowerRuntimeControlRequestCB	0x525F0	.rdata	Dxgk_PowerRuntimeControlRequestCB.cpp
+EventReportSemaphore	0x52600	.rdata	EventReportSemaphore.cpp
+Dxgk_Diag_OutputDupl_Get_Meta_Data_Move	0x52610	.rdata	Dxgk_Diag_OutputDupl_Get_Meta_Data_Move.cpp
+EventReportCPUNotification	0x52620	.rdata	EventReportCPUNotification.cpp
+EventExternalEvent	0x52630	.rdata	EventExternalEvent.cpp
+WNF_DX_STEREO_CONFIG	0x52640	.rdata	WNF_DX_STEREO_CONFIG.cpp
+EventMiracastPerfTrackStartMiracastSessionFailed	0x52648	.rdata	EventMiracastPerfTrackStartMiracastSessionFailed.cpp
+GUID_DXGKDDI_SRIOV_INTERFACE	0x52658	.rdata	GUID_DXGKDDI_SRIOV_INTERFACE.cpp
+EventMiracastPerfTrackStartMiracastSession	0x52668	.rdata	EventMiracastPerfTrackStartMiracastSession.cpp
+EventVmBusSendCommandAsync	0x52678	.rdata	EventVmBusSendCommandAsync.cpp
+Dxgk_Diag_OutputDupl_Connect	0x52688	.rdata	Dxgk_Diag_OutputDupl_Connect.cpp
+EventMiracastStartMiracastSessionStage	0x52698	.rdata	EventMiracastStartMiracastSessionStage.cpp
+Dxgk_Diag_OutputDupl_Process_Pointer_Shape	0x526A8	.rdata	Dxgk_Diag_OutputDupl_Process_Pointer_Shape.cpp
+EventDWMVsyncSignal	0x526B8	.rdata	EventDWMVsyncSignal.cpp
+EventSubmitPresentHistory	0x526C8	.rdata	EventSubmitPresentHistory.cpp
+EventMiracastInterrupt	0x526D8	.rdata	EventMiracastInterrupt.cpp
+Dxgk_Diag_OutputDupl_Get_Meta_Data_Dirty	0x526E8	.rdata	Dxgk_Diag_OutputDupl_Get_Meta_Data_Dirty.cpp
+GUID_MONITOR_POWER_ON	0x526F8	.rdata	GUID_MONITOR_POWER_ON.cpp
+EventBacklightOptimizationLevel	0x52708	.rdata	EventBacklightOptimizationLevel.cpp
+EventIndirectSwapChainCloseHandle	0x52718	.rdata	EventIndirectSwapChainCloseHandle.cpp
+EventLeaveDxgkDdiMiracastIoControl	0x52728	.rdata	EventLeaveDxgkDdiMiracastIoControl.cpp
+EventEnterDxgkDdiMiracastIoControl	0x52738	.rdata	EventEnterDxgkDdiMiracastIoControl.cpp
+EventBltQueueUpdateVSyncState	0x52748	.rdata	EventBltQueueUpdateVSyncState.cpp
+Dxgk_DevicePowerRequiredTimer	0x52758	.rdata	Dxgk_DevicePowerRequiredTimer.cpp
+Dxgk_PowerRuntimeControlRequest	0x52768	.rdata	Dxgk_PowerRuntimeControlRequest.cpp
+EventOPMDestroyProtectedOutput	0x52778	.rdata	EventOPMDestroyProtectedOutput.cpp
+EventVGPUGuestStart	0x52788	.rdata	EventVGPUGuestStart.cpp
+EventLeaveMiracastSendUserModeRequest	0x52798	.rdata	EventLeaveMiracastSendUserModeRequest.cpp
+Dxgk_CompleteFStateTransitionCB	0x527A8	.rdata	Dxgk_CompleteFStateTransitionCB.cpp
+EventPatchLocationList	0x527B8	.rdata	EventPatchLocationList.cpp
+EventOutputDuplicationDestroy	0x527C8	.rdata	EventOutputDuplicationDestroy.cpp
+EventReportPeriodicMonitoredFence	0x527D8	.rdata	EventReportPeriodicMonitoredFence.cpp
+WNF_DX_NETWORK_DISPLAY_STATE_CHANGE_NOTIFICATION	0x527E8	.rdata	WNF_DX_NETWORK_DISPLAY_STATE_CHANGE_NOTIFICATION.cpp
+Dxgk_LatencyToleranceTimerEnd	0x527F0	.rdata	Dxgk_LatencyToleranceTimerEnd.cpp
+Dxgk_SetPowerComponentActiveCBEnd	0x52800	.rdata	Dxgk_SetPowerComponentActiveCBEnd.cpp
+DXGKMDT_OPM_GET_SUPPORTED_PROTECTION_TYPES	0x52810	.rdata	DXGKMDT_OPM_GET_SUPPORTED_PROTECTION_TYPES.cpp
+EventOPMSetProtectionLevel	0x52820	.rdata	EventOPMSetProtectionLevel.cpp
+EventIndirectSwapChainSurfaceList	0x52830	.rdata	EventIndirectSwapChainSurfaceList.cpp
+Dxgk_Diag_OutputDupl_Process_Present	0x52840	.rdata	Dxgk_Diag_OutputDupl_Process_Present.cpp
+GUID_TARGET_DEVICE_QUERY_REMOVE	0x52850	.rdata	GUID_TARGET_DEVICE_QUERY_REMOVE.cpp
+EventCompleteMiracastSendUserModeRequest	0x52860	.rdata	EventCompleteMiracastSendUserModeRequest.cpp
+EventLeaveDxgkCbSendUserModeMessage	0x52870	.rdata	EventLeaveDxgkCbSendUserModeMessage.cpp
+Dxgk_Diag_OutputDupl_Get_Pointer_Shape_Data	0x52880	.rdata	Dxgk_Diag_OutputDupl_Get_Pointer_Shape_Data.cpp
+EventCalibrateGpuClock	0x52890	.rdata	EventCalibrateGpuClock.cpp
+EventOutputDuplicationReleaseFrame	0x528A0	.rdata	EventOutputDuplicationReleaseFrame.cpp
+EventMiracastPerfTrackStartMiracastSessionDoneNoMonitor	0x528B0	.rdata	EventMiracastPerfTrackStartMiracastSessionDoneNoMonitor.cpp
+EventIndirectSwapChainGetMetaData	0x528C0	.rdata	EventIndirectSwapChainGetMetaData.cpp
+EventDxgkMiracastCbReportChunkInfo	0x528D0	.rdata	EventDxgkMiracastCbReportChunkInfo.cpp
+Dxgk_Diag_OutputDupl_Process_Pointer_Position	0x528E0	.rdata	Dxgk_Diag_OutputDupl_Process_Pointer_Position.cpp
+EventEnterDxgkDdiMiracastCreateContext	0x528F0	.rdata	EventEnterDxgkDdiMiracastCreateContext.cpp
+EventBltQueueRemoveEntry	0x52900	.rdata	EventBltQueueRemoveEntry.cpp
+EventIndirectSwapChainCreate	0x52910	.rdata	EventIndirectSwapChainCreate.cpp
+Dxgk_SetPowerComponentFState	0x52920	.rdata	Dxgk_SetPowerComponentFState.cpp
+Dxgk_PowerPStateCompleted	0x52930	.rdata	Dxgk_PowerPStateCompleted.cpp
+Dxgk_SetPowerComponentFStateEnd	0x52940	.rdata	Dxgk_SetPowerComponentFStateEnd.cpp
+WNF_DX_MODERN_OUTPUTDUPLICATION_CONTEXTS	0x52950	.rdata	WNF_DX_MODERN_OUTPUTDUPLICATION_CONTEXTS.cpp
+GUID_DXGKDDI_MITIGABLE_DEVICE_INTERFACE	0x52958	.rdata	GUID_DXGKDDI_MITIGABLE_DEVICE_INTERFACE.cpp
+EventMiracastStopMiracastSessionStage	0x52968	.rdata	EventMiracastStopMiracastSessionStage.cpp
+Dxgk_LatencyToleranceTimer	0x52978	.rdata	Dxgk_LatencyToleranceTimer.cpp
+Dxgk_Diag_OutputDupl_Release_Frame	0x52988	.rdata	Dxgk_Diag_OutputDupl_Release_Frame.cpp
+EventOPMGetRandomNumber	0x52998	.rdata	EventOPMGetRandomNumber.cpp
+EventIndirectSwapChainRelease	0x529A8	.rdata	EventIndirectSwapChainRelease.cpp
+EventMiracastStopMiracastSession	0x529B8	.rdata	EventMiracastStopMiracastSession.cpp
+Dxgk_SetPowerPState	0x529C8	.rdata	Dxgk_SetPowerPState.cpp
+EventMiracastPerfTrackStartMiracastSessionNoSend	0x529D8	.rdata	EventMiracastPerfTrackStartMiracastSessionNoSend.cpp
+GUID_DEVINTERFACE_GRAPHICSPOWER	0x529E8	.rdata	GUID_DEVINTERFACE_GRAPHICSPOWER.cpp
+EventEnterDxgkDdiMiracastDestroyContext	0x529F8	.rdata	EventEnterDxgkDdiMiracastDestroyContext.cpp
+EventOpmGetCertificateSize	0x52A08	.rdata	EventOpmGetCertificateSize.cpp
+EventIndirectDisableRenderD3	0x52A18	.rdata	EventIndirectDisableRenderD3.cpp
+PresentMultiPlaneOverlay	0x52A28	.rdata	PresentMultiPlaneOverlay.cpp
+Dxgk_Diag_OutputDupl_High_Level_Update_Start	0x52A38	.rdata	Dxgk_Diag_OutputDupl_High_Level_Update_Start.cpp
+EventOPMConfigureProtectedOutput	0x52A48	.rdata	EventOPMConfigureProtectedOutput.cpp
+EventOPMGetConnectorType	0x52A58	.rdata	EventOPMGetConnectorType.cpp
+EventOPMSetSigningKeyAndSequenceNumbers	0x52A68	.rdata	EventOPMSetSigningKeyAndSequenceNumbers.cpp
+DXGKMDT_OPM_SET_PROTECTION_LEVEL	0x52A78	.rdata	DXGKMDT_OPM_SET_PROTECTION_LEVEL.cpp
+EventCddStandardAllocationSharedPrimarySurface	0x52A88	.rdata	EventCddStandardAllocationSharedPrimarySurface.cpp
+EventOPMGetSupportedProtectionTypes	0x52A98	.rdata	EventOPMGetSupportedProtectionTypes.cpp
+EventVmBusProcessPacketDpcEnd	0x52AA8	.rdata	EventVmBusProcessPacketDpcEnd.cpp
+EventVmBusProcessPacketWorkerEnd	0x52AB8	.rdata	EventVmBusProcessPacketWorkerEnd.cpp
+EventLeaveDxgkDdiMiracastDestroyContext	0x52AC8	.rdata	EventLeaveDxgkDdiMiracastDestroyContext.cpp
+EventVGPUHostGenerateSessionId	0x52AD8	.rdata	EventVGPUHostGenerateSessionId.cpp
+EventMiracastStartMiracastSession	0x52AE8	.rdata	EventMiracastStartMiracastSession.cpp
+Dxgk_SetPowerComponentResidencyCB	0x52AF8	.rdata	Dxgk_SetPowerComponentResidencyCB.cpp
+EventOPMGetActualProtectionLevel	0x52B08	.rdata	EventOPMGetActualProtectionLevel.cpp
+EventOutputDuplicationProcessHighLevel	0x52B18	.rdata	EventOutputDuplicationProcessHighLevel.cpp
+EventDestroyAdapter	0x52B28	.rdata	EventDestroyAdapter.cpp
+Dxgk_PowerPState	0x52B38	.rdata	Dxgk_PowerPState.cpp
+WNF_SEB_FULL_SCREEN_VIDEO_PLAYBACK	0x52B48	.rdata	WNF_SEB_FULL_SCREEN_VIDEO_PLAYBACK.cpp
+EventGdiRenderDuringCS	0x52B50	.rdata	EventGdiRenderDuringCS.cpp
+EventBltQueueCompleteIndirectPresent	0x52B60	.rdata	EventBltQueueCompleteIndirectPresent.cpp
+EventVmBusProcessPacketWorkerBegin	0x52B70	.rdata	EventVmBusProcessPacketWorkerBegin.cpp
+EventIndirectSwapChainSetMetaData	0x52B80	.rdata	EventIndirectSwapChainSetMetaData.cpp
+EventNodeMetadata	0x52B90	.rdata	EventNodeMetadata.cpp
+ViewDistanceArray	0x52BA0	.rdata	ViewDistanceArray.cpp
+EventVSyncDPC	0x52BB0	.rdata	EventVSyncDPC.cpp
+EventCddStandardAllocationStagingSurface	0x52BC0	.rdata	EventCddStandardAllocationStagingSurface.cpp
+Dxgk_Diag_OutputDupl_High_Level_Update_Stop	0x52BD0	.rdata	Dxgk_Diag_OutputDupl_High_Level_Update_Stop.cpp
+Dxgk_SetPowerComponentActiveCB	0x52BE0	.rdata	Dxgk_SetPowerComponentActiveCB.cpp
+EventReportFence	0x52BF0	.rdata	EventReportFence.cpp
+EventOpmCreateProtectedOutput	0x52C00	.rdata	EventOpmCreateProtectedOutput.cpp
+EventVmBusProcessPacketDpcBegin	0x52C10	.rdata	EventVmBusProcessPacketDpcBegin.cpp
+GUID_DXGKDDI_POWER_MANAGEMENT_STARTED	0x52C20	.rdata	GUID_DXGKDDI_POWER_MANAGEMENT_STARTED.cpp
+EventOpmGetCertificate	0x52C30	.rdata	EventOpmGetCertificate.cpp
+DXGKMDT_OPM_GET_CONNECTOR_TYPE	0x52C40	.rdata	DXGKMDT_OPM_GET_CONNECTOR_TYPE.cpp
+EventOutputDuplicationGetFrameInfo	0x52C50	.rdata	EventOutputDuplicationGetFrameInfo.cpp
+EventEnterDxgkCbSendUserModeMessage	0x52C60	.rdata	EventEnterDxgkCbSendUserModeMessage.cpp
+EventMiracastDeviceStateChange	0x52C70	.rdata	EventMiracastDeviceStateChange.cpp
+EventVmBusSendCommandBegin	0x52C80	.rdata	EventVmBusSendCommandBegin.cpp
+EventOutputDuplicationCreate	0x52C90	.rdata	EventOutputDuplicationCreate.cpp
+GUID_TARGET_DEVICE_REMOVE_COMPLETE	0x52CA0	.rdata	GUID_TARGET_DEVICE_REMOVE_COMPLETE.cpp
+GUID_DXGKDDI_POWER_MANAGEMENT_STOPPED	0x52CB0	.rdata	GUID_DXGKDDI_POWER_MANAGEMENT_STOPPED.cpp
+Dxgk_PowerPStateComponent	0x52CC0	.rdata	Dxgk_PowerPStateComponent.cpp
+EventOutputDuplicationBlit	0x52CD0	.rdata	EventOutputDuplicationBlit.cpp
+EventLeaveDxgkDdiMiracastQueryCaps	0x52CE0	.rdata	EventLeaveDxgkDdiMiracastQueryCaps.cpp
+EventVmBusSendCommandEnd	0x52CF0	.rdata	EventVmBusSendCommandEnd.cpp
+EventBltQueueAddEntry	0x52D00	.rdata	EventBltQueueAddEntry.cpp
+EventCreateAdapter	0x52D10	.rdata	EventCreateAdapter.cpp
+EventOPMGetInformation	0x52D20	.rdata	EventOPMGetInformation.cpp
+Dxgk_FlushScheduler	0x52D30	.rdata	Dxgk_FlushScheduler.cpp
+Dxgk_SetPowerComponentLatencyCB	0x52D40	.rdata	Dxgk_SetPowerComponentLatencyCB.cpp
+EventMiracastStopMiracastSessionAbnormal	0x52D50	.rdata	EventMiracastStopMiracastSessionAbnormal.cpp
+Dxgk_DpiRequestDevicePowerIrp	0x52D60	.rdata	Dxgk_DpiRequestDevicePowerIrp.cpp
+WNF_DX_HARDWARE_CONTENT_PROTECTION_TILT_NOTIFICATION	0x52D70	.rdata	WNF_DX_HARDWARE_CONTENT_PROTECTION_TILT_NOTIFICATION.cpp
+EventReportMonitoredFence	0x52D78	.rdata	EventReportMonitoredFence.cpp
+Dxgk_Diag_OutputDupl_Destroy	0x52D88	.rdata	Dxgk_Diag_OutputDupl_Destroy.cpp
+EventReportAdapter	0x52D98	.rdata	EventReportAdapter.cpp
+EventLeaveDxgkDdiMiracastCreateContext	0x52DA8	.rdata	EventLeaveDxgkDdiMiracastCreateContext.cpp
+EventSubmitPresentHistoryDetailed	0x52DB8	.rdata	EventSubmitPresentHistoryDetailed.cpp
+EventCddStandardAllocationShadowSurface	0x52DC8	.rdata	EventCddStandardAllocationShadowSurface.cpp
+EventEnterMiracastSendUserModeRequest	0x52DD8	.rdata	EventEnterMiracastSendUserModeRequest.cpp
+Dxgk_PrimaryMonitorPowerChange	0x52DE8	.rdata	Dxgk_PrimaryMonitorPowerChange.cpp
+GUID_DXGKDDI_POWER_MANAGEMENT_PREPARE_TO_START	0x52DF8	.rdata	GUID_DXGKDDI_POWER_MANAGEMENT_PREPARE_TO_START.cpp
+EventVGPUGuestEnd	0x52E08	.rdata	EventVGPUGuestEnd.cpp
+SetProcessStatus	0x52E18	.rdata	SetProcessStatus.cpp
+Dxgk_PowerComponentIdleState	0x52E28	.rdata	Dxgk_PowerComponentIdleState.cpp
+WNF_SEB_FULL_SCREEN_HDR_VIDEO_PLAYBACK	0x52E38	.rdata	WNF_SEB_FULL_SCREEN_HDR_VIDEO_PLAYBACK.cpp
+DXGKMDT_OPM_GET_ACTUAL_PROTECTION_LEVEL	0x52E40	.rdata	DXGKMDT_OPM_GET_ACTUAL_PROTECTION_LEVEL.cpp
+EventCddStandardAllocationGdiSurface	0x52E50	.rdata	EventCddStandardAllocationGdiSurface.cpp
+DXGK_VRD_UMED_CLASID	0x52E60	.rdata	DXGK_VRD_UMED_CLASID.cpp
+Dxgk_Diag_OutputDupl_Get_Frame_Data	0x52E70	.rdata	Dxgk_Diag_OutputDupl_Get_Frame_Data.cpp
+WNF_SEB_SYSTEM_AC	0x52E80	.rdata	WNF_SEB_SYSTEM_AC.cpp
+GUID_DEVICE_INTERFACE_REMOVAL	0x52E88	.rdata	GUID_DEVICE_INTERFACE_REMOVAL.cpp
+EventIndirectSwapChainOpen	0x52E98	.rdata	EventIndirectSwapChainOpen.cpp
+EventIndirectSwapChainMarkAbandoned	0x52EA8	.rdata	EventIndirectSwapChainMarkAbandoned.cpp
+WNF_DX_DEVICE_REMOVAL	0x52EB8	.rdata	WNF_DX_DEVICE_REMOVAL.cpp
+GUID_DEVINTERFACE_MIRACAST_DISPLAY_ARRIVAL	0x52EC0	.rdata	GUID_DEVINTERFACE_MIRACAST_DISPLAY_ARRIVAL.cpp
+EventMiracastStartMiracastSessionFail	0x52ED0	.rdata	EventMiracastStartMiracastSessionFail.cpp
+GUID_TARGET_DEVICE_REMOVE_CANCELLED	0x52EE0	.rdata	GUID_TARGET_DEVICE_REMOVE_CANCELLED.cpp
+EventIndirectSwapChainAcquire	0x52EF0	.rdata	EventIndirectSwapChainAcquire.cpp
+Dxgk_PowerComponent	0x52F00	.rdata	Dxgk_PowerComponent.cpp
+EventBltQueueUpdatePresentStats	0x52F10	.rdata	EventBltQueueUpdatePresentStats.cpp
+EventEnterDxgkDdiMiracastQueryCaps	0x52F20	.rdata	EventEnterDxgkDdiMiracastQueryCaps.cpp
+DxgkPerVmVmBusChanelInstanceId	0x53D20	.rdata	DxgkPerVmVmBusChanelInstanceId.cpp
+DxgkPerVmVmBusChannelType	0x53D30	.rdata	DxgkPerVmVmBusChannelType.cpp
+DxgkPerVirtualGpuVmBusChannelType	0x53D40	.rdata	DxgkPerVirtualGpuVmBusChannelType.cpp
+GUID_DEVINTERFACE_NOKIA_PANEL_DRIVER	0x541E8	.rdata	GUID_DEVINTERFACE_NOKIA_PANEL_DRIVER.cpp
+GUID_VIDEO_PARAMETERS	0x544E0	.rdata	GUID_VIDEO_PARAMETERS.cpp
+PairedScaleFactorsArray_Win81	0x55050	.rdata	PairedScaleFactorsArray_Win81.cpp
+DEVPKEY_Device_InstanceId	0x55408	.rdata	DEVPKEY_Device_InstanceId.cpp
+GUID_MITIGABLE_DEVICE_INTERFACE	0x55420	.rdata	GUID_MITIGABLE_DEVICE_INTERFACE.cpp
+GUID_DEVINTERFACE_VIRTUALIZABLE_DEVICE	0x55430	.rdata	GUID_DEVINTERFACE_VIRTUALIZABLE_DEVICE.cpp
+DEVPKEY_Device_FriendlyName	0x55440	.rdata	DEVPKEY_Device_FriendlyName.cpp
+DEVPKEY_DeviceContainer_ModelNumber	0x55458	.rdata	DEVPKEY_DeviceContainer_ModelNumber.cpp
+DEVPKEY_DeviceContainer_ModelName	0x55470	.rdata	DEVPKEY_DeviceContainer_ModelName.cpp
+DEVPKEY_DeviceContainer_Manufacturer	0x55488	.rdata	DEVPKEY_DeviceContainer_Manufacturer.cpp
+GUID_LOW_POWER_EPOCH	0x554A0	.rdata	GUID_LOW_POWER_EPOCH.cpp
+__real@37810227	0x55BAC	.rdata	__real@37810227.cpp
+__real@3fc999999999999a	0x55BB0	.rdata	__real@3fc999999999999a.cpp
+__real@3fe3333333333333	0x55BB8	.rdata	__real@3fe3333333333333.cpp
+__real@3ff059b3e0000000	0x55BC0	.rdata	__real@3ff059b3e0000000.cpp
+__real@4049000000000000	0x55BC8	.rdata	__real@4049000000000000.cpp
+__real@40800000	0x55BD0	.rdata	__real@40800000.cpp
+__real@43800000	0x55BD4	.rdata	__real@43800000.cpp
+__real@477fff00	0x55BD8	.rdata	__real@477fff00.cpp
+__real@bfe3333333333333	0x55BE0	.rdata	__real@bfe3333333333333.cpp
+__xmm@0000000100000002000000040000000f	0x55BF0	.rdata	__xmm@0000000100000002000000040000000f.cpp
+__xmm@80000000000000008000000000000000	0x55C00	.rdata	__xmm@80000000000000008000000000000000.cpp
+DxgkControlGuid_Context	0x6E780	.data	DxgkControlGuid_Context.cpp
+?_MonitorConfigInfoTable@DXGMONITOR@@0PAU_MONTIOR_CONFIG_TABLE@1@A	0x6E920	.data	DXGMONITOR._MonitorConfigInfoTable.cpp
+?g_VmBusCommandTable@@3PAUDXG_VMBUS_COMMAND_TABLE@@A	0x6E950	.data	g_VmBusCommandTable.cpp
+?DmmMonitorSourceModeSetInterfaceV1@DXGDMM_MONITORSOURCEMODESET_INTERFACE_V1_IMPL@@0U_DXGDMM_MONITORSOURCEMODESET_INTERFACE@@A	0x6EE28	.data	DXGDMM_MONITORSOURCEMODESET_INTERFACE_V1_IMPL.DmmMonitorSourceModeSetInterfaceV1.cpp
+?DxgMonitorSourceModeSetInterfaceV1@DXGK_MONITORSOURCEMODESET_INTERFACE_V1_IMPL@@0U_DXGK_MONITORSOURCEMODESET_INTERFACE@@A	0x6EE38	.data	DXGK_MONITORSOURCEMODESET_INTERFACE_V1_IMPL.DxgMonitorSourceModeSetInterfaceV1.cpp
+?DxgMiniportMonitorInterfaceV2@DXGK_MONITOR_INTERFACE_V2_IMPL@@1U_DXGK_MONITOR_INTERFACE_V2@@A	0x6EE70	.data	DXGK_MONITOR_INTERFACE_V2_IMPL.DxgMiniportMonitorInterfaceV2.cpp
+?DxgMiniportMonitorInterfaceV1@DXGK_MONITOR_INTERFACE_V1_IMPL@@1U_DXGK_MONITOR_INTERFACE@@A	0x6EEA8	.data	DXGK_MONITOR_INTERFACE_V1_IMPL.DxgMiniportMonitorInterfaceV1.cpp
+?DxgMonitorDescriptorSetInterfaceV1@DXGK_MONITORDESCRIPTORSET_INTERFACE_V1_IMPL@@0U_DXGK_MONITORDESCRIPTORSET_INTERFACE@@A	0x6EED0	.data	DXGK_MONITORDESCRIPTORSET_INTERFACE_V1_IMPL.DxgMonitorDescriptorSetInterfaceV1.cpp
+?DxgMonitorFrequencyRangeSetInterfaceV1@DXGK_MONITORFREQUENCYRANGESET_INTERFACE_V1_IMPL@@0U_DXGK_MONITORFREQUENCYRANGESET_INTERFACE@@A	0x6EEF0	.data	DXGK_MONITORFREQUENCYRANGESET_INTERFACE_V1_IMPL.DxgMonitorFrequencyRangeSetInterfaceV1.cpp
+?g_HmgrTableSizeIncrement@@3IA	0x6F040	.data	g_HmgrTableSizeIncrement.cpp
+?g_TdrDebugMode@@3JC	0x6F048	.data	g_TdrDebugMode.cpp
+PiRegStateSysAllInherittedSecurityDescriptor	0x6F090	.data	PiRegStateSysAllInherittedSecurityDescriptor.cpp
+__security_cookie	0x6F0E0	.data	__security_cookie.cpp
+?g_DwmRenderDebugMode@@3JC	0x6F0F0	.data	g_DwmRenderDebugMode.cpp
+?_bShouldLogOn1277688@VIDPN_MGR@@0EA	0x6F25C	.data	VIDPN_MGR._bShouldLogOn1277688.cpp
+?CeaVideoFormatEntries@MonDescParser@@3PAUEDID_V1_CEA_VIDEO_FORMAT_ENTRY@1@A	0x6F260	.data	MonDescParser.CeaVideoFormatEntries.cpp
+__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUyzhvUzkknlwvoUpzkkcUoryUlyquivUznwGEUkxsOlyq@KAppxLib	0x6F944	.data	__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUyzhvUzkknlwvoUpzkkcUoryUlyquivUznwGEUkxsOlyq@KAppxLib.cpp
+?g_DxgkDestroyAllocationFailMemoryAlloc@@3HA	0x6F948	.data	g_DxgkDestroyAllocationFailMemoryAlloc.cpp
+?g_Win32kSupportsPathIndependentRotation@@3EA	0x6F94C	.data	g_Win32kSupportsPathIndependentRotation.cpp
+bTracingEnabled	0x6F980	.data	bTracingEnabled.cpp
+?g_DxgKrnlTelemetryProviderGlobal@@3UDXGKRNLTELEMETRY_GLOBAL@@A	0x6F988	.data	g_DxgKrnlTelemetryProviderGlobal.cpp
+?DpGlobals@@3U_DP_GLOBALS@@A	0x6F9C0	.data	DpGlobals.cpp
+?sTelemetrySeqId@DXGADAPTER@@0KC	0x6FE80	.data	DXGADAPTER.sTelemetrySeqId.cpp
+?Config@DXGADAPTER@@0UDXGADAPTER_CONFIG@@A	0x6FE84	.data	DXGADAPTER.Config.cpp
+?g_OldAnyKeywords@@3_KA	0x6FED8	.data	g_OldAnyKeywords.cpp
+?g_TdrConfig@@3U_TDR_CONFIG@@C	0x6FEE0	.data	g_TdrConfig.cpp
+?g_OSTestSigningEnabled@@3EA	0x6FF00	.data	g_OSTestSigningEnabled.cpp
+?g_IsInternalReleaseOrDbg@@3EA	0x6FF01	.data	g_IsInternalReleaseOrDbg.cpp
+?g_IsInternalRelease@@3EA	0x6FF02	.data	g_IsInternalRelease.cpp
+?g_pDriverObject@@3PEAU_DRIVER_OBJECT@@EA	0x6FF08	.data	g_pDriverObject.cpp
+?m_pDxgmmsExport@DXGGLOBAL@@0PAPEAVDXGMMS_EXPORT@@A	0x6FF10	.data	DXGGLOBAL.m_pDxgmmsExport.cpp
+?m_pGlobal@DXGGLOBAL@@0PEAV1@EA	0x6FF20	.data	DXGGLOBAL.m_pGlobal.cpp
+?g_bDMgrIsSetupRunning@@3EA	0x6FF28	.data	g_bDMgrIsSetupRunning.cpp
+?g_IsMobileCore@@3EA	0x6FF29	.data	g_IsMobileCore.cpp
+PfnIoCreateDeviceSecure	0x6FF48	.data	PfnIoCreateDeviceSecure.cpp
+WdmlibInitialized	0x6FF50	.data	WdmlibInitialized.cpp
+PiRegStateDiscriptor	0x6FF54	.data	PiRegStateDiscriptor.cpp
+?g_VgpuReplaceWarp@@3JC	0x6FF58	.data	g_VgpuReplaceWarp.cpp
+g_bCreateParavirtualizedGpu	0x6FF5C	.data	g_bCreateParavirtualizedGpu.cpp
+?_BadMonitorSourceModeDiagnosibility@VIDPN_MGR@@0W4BAD_MONITOR_SOURCE_MODE_DIAGNOSIBILITY@1@A	0x6FF60	.data	VIDPN_MGR._BadMonitorSourceModeDiagnosibility.cpp
+?m_pGlobalBtl@CCD_BTL@@0PEAV1@EA	0x6FF68	.data	CCD_BTL.m_pGlobalBtl.cpp
+?gDISeqId@@3IA	0x6FF74	.data	gDISeqId.cpp
+?g_DRTEnable@@3JA	0x6FF80	.data	g_DRTEnable.cpp
+?Feature_DisplayKernelAdvancedColorSupport__private_propertyCache@@3Twil_details_FeaturePropertyCache@@A	0x6FF84	.data	Feature_DisplayKernelAdvancedColorSupport__private_propertyCache.cpp
+?gDxgkrnlCounterAccumulated@@3UDXGKRNL_COUNTER@@A	0x6FF88	.data	gDxgkrnlCounterAccumulated.cpp
+?_NullModality@?A0x67a45246@@3U_D3DKMT_GETPATHSMODALITY@@A	0x6FF90	.data	`anonymous namespace'._NullModality.cpp
+Microsoft_Windows_DxgKrnlHandle	0x700E0	.data	Microsoft_Windows_DxgKrnlHandle.cpp
+?Feature_DxgkrnlPrereleaseDiagnostic__private_propertyCache@@3Twil_details_FeaturePropertyCache@@A	0x700E8	.data	Feature_DxgkrnlPrereleaseDiagnostic__private_propertyCache.cpp
+Feature_GPUParavirtualization__private_propertyCache	0x700F0	.data	Feature_GPUParavirtualization__private_propertyCache.cpp
+?g_TdrHistory@@3U_TDR_HISTORY@@A	0x70100	.data	g_TdrHistory.cpp
+?_MonitorPendingEventTraceHead@MONITOR_MGR@@2U_LIST_ENTRY@@A	0x70B18	.data	MONITOR_MGR._MonitorPendingEventTraceHead.cpp
+?_MonitorPendingEventTraceLock@MONITOR_MGR@@2_KA	0x70B28	.data	MONITOR_MGR._MonitorPendingEventTraceLock.cpp
+?_UniqueEntryList@DXGMONITOR@@0U_LIST_ENTRY@@A	0x70B30	.data	DXGMONITOR._UniqueEntryList.cpp
+?_UniqueTableLock@DXGMONITOR@@0U_FAST_MUTEX@@A	0x70B40	.data	DXGMONITOR._UniqueTableLock.cpp
+?g_pDeviceObject@@3PEAU_DEVICE_OBJECT@@EA	0x70B78	.data	g_pDeviceObject.cpp
+?g_ProductType@@3KA	0x70B80	.data	g_ProductType.cpp
+?g_pDxgkCurrentDxgProcessObjectType@@3PEAU_OBJECT_TYPE@@EA	0x70B88	.data	g_pDxgkCurrentDxgProcessObjectType.cpp
+g_pDxgkSharedAllocationObjectType	0x70B90	.data	g_pDxgkSharedAllocationObjectType.cpp
+g_pDxgkSharedSwapChainObjectType	0x70B98	.data	g_pDxgkSharedSwapChainObjectType.cpp
+g_pDxgkSharedSyncObjectType	0x70BA0	.data	g_pDxgkSharedSyncObjectType.cpp
+?g_DmmAssertOnDdiViolation@@3EA	0x70BA8	.data	g_DmmAssertOnDdiViolation.cpp
+?_pInterfaceNotificationHandle@MONITOR_MGR@@2PEAXEA	0x70BB0	.data	MONITOR_MGR._pInterfaceNotificationHandle.cpp
+Microsoft_Windows_DxgKrnlEnableBits	0x70BC0	.data	Microsoft_Windows_DxgKrnlEnableBits.cpp
+g_wil_details_stagingConfigForMachine	0x70BC8	.data	g_wil_details_stagingConfigForMachine.cpp
+?g_TdrForceDodVSyncTimeout@@3JC	0x70BD0	.data	g_TdrForceDodVSyncTimeout.cpp
+__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUwcpvimvoUwctpimoUxlivUdrmIUlyquivUznwGEUkivxlnkOlyq@dxgkrnl	0x70BE0	.data	__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUwcpvimvoUwctpimoUxlivU_b4759450b565fd0f.cpp
+g_wil_details_recordFeatureUsage	0x70BE8	.data	g_wil_details_recordFeatureUsage_9d227b0258a11dfe.cpp
+g_wil_details_preventOnDemandStagingConfigReads	0x70BF0	.data	g_wil_details_preventOnDemandStagingConfigReads.cpp
+g_wil_details_featurePropertyCacheChangeNotification	0x70BF8	.data	g_wil_details_featurePropertyCacheChangeNotification.cpp
+g_wil_details_pfnFeatureLoggingHook	0x70C00	.data	g_wil_details_pfnFeatureLoggingHook_45cb11d209ae5b0b.cpp
+?g_VgpuDisableCreateDevice@@3JC	0x70C10	.data	g_VgpuDisableCreateDevice.cpp
+?g_VgpuDisableSubmitCommand@@3JC	0x70C14	.data	g_VgpuDisableSubmitCommand.cpp
+?g_VgpuNumWorkItemProcessed@@3JC	0x70C18	.data	g_VgpuNumWorkItemProcessed.cpp
+?g_VgpuNumWorkItemQueued@@3JC	0x70C1C	.data	g_VgpuNumWorkItemQueued.cpp
+?g_VgpuNumIncomingPackets@@3JC	0x70C20	.data	g_VgpuNumIncomingPackets.cpp
+?g_VgpuNumCompletedPackets@@3JC	0x70C24	.data	g_VgpuNumCompletedPackets.cpp
+?g_EnableDebugPrint@@3HC	0x70C28	.data	g_EnableDebugPrint.cpp
+?g_PciConfig@@3U_PCI_COMMON_CONFIG@@A	0x70C30	.data	g_PciConfig.cpp
+?g_BrightnessLevels@@3PAEA	0x70D30	.data	g_BrightnessLevels.cpp
+?g_Brightness@@3EA	0x70D97	.data	g_Brightness.cpp
+?g_TdrTimedOpToDebug@@3REAU_DXGK_TIMED_OPERATION@@EA	0x70EA0	.data	g_TdrTimedOpToDebug.cpp
+?g_TdrForceDodPresentTimeout@@3JC	0x70EA8	.data	g_TdrForceDodPresentTimeout.cpp
+?g_TdrForceTimeout@@3JC	0x70EAC	.data	g_TdrForceTimeout.cpp
+?g_EngineTimeoutNode@@3REAU_VIDSCH_NODE@@EA	0x70EB0	.data	g_EngineTimeoutNode.cpp
+?g_TdrRecoveryToDebug@@3REAU_TDR_RECOVERY_CONTEXT@@EA	0x70EB8	.data	g_TdrRecoveryToDebug.cpp
+?g_TdrRecoveryInProgress@@3REAU_TDR_RECOVERY_CONTEXT@@EA	0x70EC0	.data	g_TdrRecoveryInProgress.cpp
+?s_dwProductType@?1??IsWindowsTeamEdition@@YA_NXZ@4KA	0x70EC8	.data	`IsWindowsTeamEdition'.`2'.s_dwProductType.cpp
+?s_defaultCapabilities@?1??DetermineMultiScreenCapabilities@DefaultMultiScreenConfig@@YAJPEAW4MultiScreenShellCapabilities@@@Z@4W43@A	0x70ECC	.data	`DefaultMultiScreenConfig.DetermineMultiScreenCapabilities'.`2'.s_defaultCapabilities.cpp
+?s_calcComputeState@?1??DetermineMultiScreenCapabilities@DefaultMultiScreenConfig@@YAJPEAW4MultiScreenShellCapabilities@@@Z@4W4ComputeState@?1??12@YAJ0@Z@A	0x70ED0	.data	`DefaultMultiScreenConfig.DetermineMultiScreenCapabilities'.`2'.s_calcComputeState.cpp
+?s_calculatedCapabilities@?1??DetermineMultiScreenCapabilities@DefaultMultiScreenConfig@@YAJPEAW4MultiScreenShellCapabilities@@@Z@4W43@A	0x70ED4	.data	`DefaultMultiScreenConfig.DetermineMultiScreenCapabilities'.`2'.s_calculatedCapabilities.cpp
+__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUwcpvimvoUwctpimoUkligUlyquivUznwGEUkivxlnkOlyq@dxgport	0x70ED8	.data	__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUwcpvimvoUwctpimoUkligU_4affcadeb45e87a7.cpp
+?g_NumBrightnessLevels@@3EA	0x70EDC	.data	g_NumBrightnessLevels.cpp
+?_bAllowUnspecifiedPixelRate@VIDPN_MGR@@0EA	0x70EDD	.data	VIDPN_MGR._bAllowUnspecifiedPixelRate.cpp
+?_bAllowUnspecifiedHSync@VIDPN_MGR@@0EA	0x70EDE	.data	VIDPN_MGR._bAllowUnspecifiedHSync.cpp
+?_bAllowUnspecifiedVSync@VIDPN_MGR@@0EA	0x70EDF	.data	VIDPN_MGR._bAllowUnspecifiedVSync.cpp
+__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUwcpvimvoUwctpimoUwnnUlyquivUznwGEUkivxlnkOlyq@dmm	0x70EE0	.data	__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUwcpvimvoUwctpimoUwnnUl_983422849d1f69db.cpp
+?g_wil_details_recordFeatureUsage@@3P6AXIPEATwil_details_FeaturePropertyCache@@PEAUwil_details_RecordUsageResult@@@ZEA	0x70EF8	.data	g_wil_details_recordFeatureUsage_ec0b672b6d29e866.cpp
+?g_wil_details_pfnFeatureLoggingHook@@3P6AXIPEBUFEATURE_LOGGED_TRAITS@@PEBUFEATURE_ERROR@@HPEBW4wil_ReportingKind@@PEBW4wil_VariantReportingKind@@E_K@ZEA	0x70F00	.data	g_wil_details_pfnFeatureLoggingHook_f6bd983a1278aa3e.cpp
+__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUwcpvimvoUwctpimoUxxwUlyquivUznwGEUxxwkivxlnkOlyq@ccd	0x70F08	.data	__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUwcpvimvoUwctpimoUxxwUl_b6fcaf4dbb7087af.cpp
+?_DelayNotifyClient@MONITOR_MGR@@0EA	0x70F0C	.data	MONITOR_MGR._DelayNotifyClient.cpp
+?_UsingCCDNameForTTM@MONITOR_MGR@@0EA	0x70F0D	.data	MONITOR_MGR._UsingCCDNameForTTM.cpp
+__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUwcpvimvoUwctpimoUnlmrgliUlyquivUznwGEUkivxlnkOlyq@monitor	0x70F10	.data	__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUwcpvimvoUwctpimoUnlmrg_85a1f0c5961b3a8a.cpp
+ExceptionDir	0x71000	.pdata	ExceptionDir.cpp
+__guard_check_icall_fptr	0x82E88	.idata	__guard_check_icall_fptr.cpp
+__guard_dispatch_icall_fptr	0x82E90	.idata	__guard_dispatch_icall_fptr.cpp
+__guard_ss_verify_failure_fptr	0x82E98	.idata	__guard_ss_verify_failure_fptr.cpp
+__guard_ss_verify_sp_fptr	0x82EA0	.idata	__guard_ss_verify_sp_fptr.cpp
+__IMPORT_DESCRIPTOR_ntoskrnl	0x82EA8	.idata	__IMPORT_DESCRIPTOR_ntoskrnl.cpp
+__IMPORT_DESCRIPTOR_watchdog	0x82ED0	.idata	__IMPORT_DESCRIPTOR_watchdog.cpp
+__IMPORT_DESCRIPTOR_vmbkmclr	0x82EE4	.idata	__IMPORT_DESCRIPTOR_vmbkmclr.cpp
+__IMPORT_DESCRIPTOR_WMILIB	0x82EF8	.idata	__IMPORT_DESCRIPTOR_WMILIB.cpp
+__IMPORT_DESCRIPTOR_CEA	0x82F0C	.idata	__IMPORT_DESCRIPTOR_CEA.cpp
+__NULL_IMPORT_DESCRIPTOR	0x82F20	.idata	__NULL_IMPORT_DESCRIPTOR.cpp

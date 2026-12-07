@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_ColorProfileEscapeBufferFix__private_requiresFeatures = reinterpret_cast<decltype(Feature_ColorProfileEscapeBufferFix__private_requiresFeatures)>(0x00000001402AAAB8); // 5371505336

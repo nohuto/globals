@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoCreateDevice)(PDRIVER_OBJECT DriverObject, ULONG DeviceExtensionSize, PUNICODE_STRING DeviceName, ULONG DeviceType, ULONG DeviceCharacteristics, BOOLEAN Exclusive, PDEVICE_OBJECT *DeviceObject) = reinterpret_cast<decltype(pXdvIoCreateDevice)>(0x00000001403C028C); // 5372641932

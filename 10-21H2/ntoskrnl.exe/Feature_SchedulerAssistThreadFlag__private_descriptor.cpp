@@ -1,0 +1,1 @@
+int *Feature_SchedulerAssistThreadFlag__private_descriptor = reinterpret_cast<decltype(Feature_SchedulerAssistThreadFlag__private_descriptor)>(0x0000000140CDB5D8); // 5382190552

@@ -1,6 +1,0 @@
-// RVA 0x718006, PAGE
-// Symbol: $Cleanup$62
-// Type: char[6]
-unsigned char _Cleanup_62[0x6] = {
-    0xCC, 0xCC, 0xCC, 0xCC, 0xCC, 0xCC
-};

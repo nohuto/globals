@@ -1,2 +1,0 @@
-// RVA 0x7BD888, PAGEVRFD
-__int64 pXdvZwQueryObject = 0x0000000000000000; // 0

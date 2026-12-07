@@ -1,2 +1,0 @@
-// RVA 0x3C85C8, .data
-REGHANDLE IoMgrTraceHandle = 0x0000000000000000; // 0

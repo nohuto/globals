@@ -1,0 +1,1 @@
+void (__stdcall *pXdvIoRegisterBootDriverReinitialization)(PDRIVER_OBJECT DriverObject, PDRIVER_REINITIALIZE DriverReinitializationRoutine, PVOID Context) = reinterpret_cast<decltype(pXdvIoRegisterBootDriverReinitialization)>(0x00000001405B9358); // 5374710616

@@ -1,2 +1,0 @@
-// RVA 0xD4A818, PAGEVRFD
-__int64 pXdvZwDuplicateObject = 0x0000000000000000; // 0

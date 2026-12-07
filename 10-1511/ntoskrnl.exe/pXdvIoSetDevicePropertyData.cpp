@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoSetDevicePropertyData)(PDEVICE_OBJECT Pdo, const DEVPROPKEY *PropertyKey, LCID Lcid, ULONG Flags, DEVPROPTYPE Type, ULONG Size, PVOID Data) = reinterpret_cast<decltype(pXdvIoSetDevicePropertyData)>(0x000000014051C7A0); // 5374068640

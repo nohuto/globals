@@ -1,2 +1,0 @@
-// RVA 0xD4B628, PAGEVRFD
-unsigned char pXdvKeInitializeTimer = 0x00; // 0

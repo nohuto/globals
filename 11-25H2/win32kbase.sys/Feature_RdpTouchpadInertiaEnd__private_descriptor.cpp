@@ -1,0 +1,1 @@
+int *Feature_RdpTouchpadInertiaEnd__private_descriptor = reinterpret_cast<decltype(Feature_RdpTouchpadInertiaEnd__private_descriptor)>(0x00000001402B1880); // 5371533440

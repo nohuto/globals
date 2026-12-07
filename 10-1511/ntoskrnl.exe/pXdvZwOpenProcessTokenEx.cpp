@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwOpenProcessTokenEx)(HANDLE ProcessHandle, ACCESS_MASK DesiredAccess, ULONG HandleAttributes, PHANDLE TokenHandle) = reinterpret_cast<decltype(pXdvZwOpenProcessTokenEx)>(0x0000000140150C20); // 5370088480

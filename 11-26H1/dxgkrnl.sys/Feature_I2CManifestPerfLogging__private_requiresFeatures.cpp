@@ -1,0 +1,1 @@
+int **Feature_I2CManifestPerfLogging__private_requiresFeatures = reinterpret_cast<decltype(Feature_I2CManifestPerfLogging__private_requiresFeatures)>(0x0000000140165A38); // 5370174008

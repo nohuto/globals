@@ -1,0 +1,1 @@
+int *Feature_PhysMonHandleDestroyFix__private_descriptor = reinterpret_cast<decltype(Feature_PhysMonHandleDestroyFix__private_descriptor)>(0x00000001403B18A0); // 5372582048

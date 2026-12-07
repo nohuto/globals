@@ -1,0 +1,1 @@
+int *Feature_MonitorPowerOnWatchdogTimeout__private_descriptor = reinterpret_cast<decltype(Feature_MonitorPowerOnWatchdogTimeout__private_descriptor)>(0x00000001402AFE68); // 5371526760

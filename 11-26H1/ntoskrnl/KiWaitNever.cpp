@@ -1,2 +1,0 @@
-// RVA 0xFC10A8, ALMOSTRO
-__int64 KiWaitNever = 0x0000000000000000; // 0

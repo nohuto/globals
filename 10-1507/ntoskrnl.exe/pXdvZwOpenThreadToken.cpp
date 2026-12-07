@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwOpenThreadToken)(HANDLE ThreadHandle, ACCESS_MASK DesiredAccess, BOOLEAN OpenAsSelf, PHANDLE TokenHandle) = reinterpret_cast<decltype(pXdvZwOpenThreadToken)>(0x000000014017F470); // 5370279024

@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvFsRtlRegisterUncProvider)(PHANDLE MupHandle, PCUNICODE_STRING RedirectorDeviceName, BOOLEAN MailslotsSupported) = reinterpret_cast<decltype(pXdvFsRtlRegisterUncProvider)>(0x000000014066D094); // 5375447188

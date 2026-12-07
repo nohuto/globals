@@ -1,2 +1,0 @@
-// RVA 0x81548, .rdata
-unsigned char EventOPMGetConnectorType = 0x41; // 65

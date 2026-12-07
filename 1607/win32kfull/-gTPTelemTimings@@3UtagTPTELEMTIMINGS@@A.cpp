@@ -1,3 +1,0 @@
-// RVA 0x327D00, .data
-// Symbol: ?gTPTelemTimings@@3UtagTPTELEMTIMINGS@@A
-struct tagTPTELEMTIMINGS _gTPTelemTimings__3UtagTPTELEMTIMINGS__A = 0x0000000000000000; // 0

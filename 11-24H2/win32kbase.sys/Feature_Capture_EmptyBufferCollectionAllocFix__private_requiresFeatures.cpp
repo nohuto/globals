@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_Capture_EmptyBufferCollectionAllocFix__private_requiresFeatures = reinterpret_cast<decltype(Feature_Capture_EmptyBufferCollectionAllocFix__private_requiresFeatures)>(0x00000001402AA000); // 5371502592

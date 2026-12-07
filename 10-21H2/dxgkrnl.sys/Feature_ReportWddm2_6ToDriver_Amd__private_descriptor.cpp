@@ -1,0 +1,1 @@
+int *Feature_ReportWddm2_6ToDriver_Amd__private_descriptor = reinterpret_cast<decltype(Feature_ReportWddm2_6ToDriver_Amd__private_descriptor)>(0x00000001C00B4268); // 7516930664

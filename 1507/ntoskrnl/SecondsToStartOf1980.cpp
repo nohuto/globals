@@ -1,2 +1,0 @@
-// RVA 0x2A8040, .rdata
-__int64 SecondsToStartOf1980 = 0x00000002C8DF3700; // 11960006400

@@ -1,2 +1,0 @@
-// RVA 0x3D1200, ALMOSTRO
-const ULONG64 MmUserProbeAddress = 0x0000000000000000; // 0

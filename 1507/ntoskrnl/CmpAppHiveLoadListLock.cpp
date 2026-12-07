@@ -1,2 +1,0 @@
-// RVA 0x34DBA8, .data
-ULONG_PTR CmpAppHiveLoadListLock = 0x0000000000000000; // 0

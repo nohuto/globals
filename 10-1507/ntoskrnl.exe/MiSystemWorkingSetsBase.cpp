@@ -1,0 +1,1 @@
+__int64 MiSystemWorkingSetsBase = 0xFFFFF78000001000; // -9345848832000

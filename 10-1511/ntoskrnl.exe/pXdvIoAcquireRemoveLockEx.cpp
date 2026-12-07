@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoAcquireRemoveLockEx)(PIO_REMOVE_LOCK RemoveLock, PVOID Tag, PCSTR File, ULONG Line, ULONG RemlockSize) = reinterpret_cast<decltype(pXdvIoAcquireRemoveLockEx)>(0x00000001400DAFE0); // 5369606112

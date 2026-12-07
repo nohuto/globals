@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_D3DKMT_BacklightOptimizationEDR__private_requiresFeatures = reinterpret_cast<decltype(Feature_D3DKMT_BacklightOptimizationEDR__private_requiresFeatures)>(0x00000001401668A8); // 5370177704

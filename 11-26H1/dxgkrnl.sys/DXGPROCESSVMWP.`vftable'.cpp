@@ -1,0 +1,2 @@
+// Symbol: ??_7DXGPROCESSVMWP@@6B@
+void *___7DXGPROCESSVMWP__6B_ = reinterpret_cast<decltype(___7DXGPROCESSVMWP__6B_)>(0x0000000140081080); // 5369237632

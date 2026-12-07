@@ -1,2 +1,0 @@
-// RVA 0x7BD608, PAGEVRFD
-__int64 pXdvKeReadStateEvent = 0x0000000000000000; // 0

@@ -1,2 +1,0 @@
-// RVA 0x2D1690, .data
-__int64 PpmPerfDomainsToUpdate = 0x0000000000140001; // 1310721

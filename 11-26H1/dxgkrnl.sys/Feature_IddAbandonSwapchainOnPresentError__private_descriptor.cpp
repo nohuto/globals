@@ -1,0 +1,1 @@
+int *Feature_IddAbandonSwapchainOnPresentError__private_descriptor = reinterpret_cast<decltype(Feature_IddAbandonSwapchainOnPresentError__private_descriptor)>(0x000000014016BAC8); // 5370198728

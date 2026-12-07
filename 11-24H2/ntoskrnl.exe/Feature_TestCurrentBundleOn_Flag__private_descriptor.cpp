@@ -1,0 +1,1 @@
+int *Feature_TestCurrentBundleOn_Flag__private_descriptor = reinterpret_cast<decltype(Feature_TestCurrentBundleOn_Flag__private_descriptor)>(0x0000000140FC4FE8); // 5385244648

@@ -1,0 +1,1 @@
+int **Feature_StartGlassFreeDiagnostic__private_requiresFeatures = reinterpret_cast<decltype(Feature_StartGlassFreeDiagnostic__private_requiresFeatures)>(0x00000001403B6A30); // 5372602928

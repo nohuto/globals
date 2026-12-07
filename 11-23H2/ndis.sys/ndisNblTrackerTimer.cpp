@@ -1,0 +1,2 @@
+// Symbol: ?ndisNblTrackerTimer@@3PEAU_EX_TIMER@@EA
+PEX_TIMER _ndisNblTrackerTimer__3PEAU_EX_TIMER__EA = reinterpret_cast<decltype(_ndisNblTrackerTimer__3PEAU_EX_TIMER__EA)>(0x0000000000000000); // 0

@@ -1,0 +1,1 @@
+unsigned long long CmpRegistryMachineSoftwareMicrosoftWindowsCurrentVersionShutdownString = 0x0000000140B5CDB0; // 5380623792

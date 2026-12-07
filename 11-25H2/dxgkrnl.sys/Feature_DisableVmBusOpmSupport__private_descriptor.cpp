@@ -1,0 +1,1 @@
+int *Feature_DisableVmBusOpmSupport__private_descriptor = reinterpret_cast<decltype(Feature_DisableVmBusOpmSupport__private_descriptor)>(0x000000014016DB00); // 5370206976

@@ -1,2 +1,0 @@
-// RVA 0x7F9A60, PAGE
-__int64 PspSysAppIdClaim = 0x00000000001E001C; // 1966108

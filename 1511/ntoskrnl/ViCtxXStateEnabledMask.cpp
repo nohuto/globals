@@ -1,2 +1,0 @@
-// RVA 0x6E0120, PAGEVRFB
-__int64 ViCtxXStateEnabledMask = 0x0000000000000000; // 0

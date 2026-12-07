@@ -1,0 +1,1 @@
+ULONG KeNumberNodes = 0x00010001; // 65537

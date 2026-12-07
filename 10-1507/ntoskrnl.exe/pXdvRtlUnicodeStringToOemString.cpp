@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvRtlUnicodeStringToOemString)(POEM_STRING DestinationString, PCUNICODE_STRING SourceString, BOOLEAN AllocateDestinationString) = reinterpret_cast<decltype(pXdvRtlUnicodeStringToOemString)>(0x000000014052844C); // 5374116940

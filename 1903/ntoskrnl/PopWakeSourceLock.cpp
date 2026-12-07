@@ -1,2 +1,0 @@
-// RVA 0x443F10, .data
-KSPIN_LOCK PopWakeSourceLock = 0x0000000000000000; // 0

@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwQueryInformationTransaction)(HANDLE TransactionHandle, TRANSACTION_INFORMATION_CLASS TransactionInformationClass, PVOID TransactionInformation, ULONG TransactionInformationLength, PULONG ReturnLength) = reinterpret_cast<decltype(pXdvZwQueryInformationTransaction)>(0x0000000140181670); // 5370287728

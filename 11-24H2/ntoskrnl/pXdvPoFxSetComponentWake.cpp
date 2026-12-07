@@ -1,2 +1,0 @@
-// RVA 0xFFECD8, PAGEVRFD
-__int64 pXdvPoFxSetComponentWake = 0x0000000000000000; // 0

@@ -1,2 +1,0 @@
-// RVA 0x39CC10, .rdata
-_UNKNOWN *Feature_DisplayBugBundle_2604__private_descriptor = reinterpret_cast<decltype(Feature_DisplayBugBundle_2604__private_descriptor)>(0x00000001403A36B8); // 5372524216

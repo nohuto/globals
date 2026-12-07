@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoReportTargetDeviceChange)(PDEVICE_OBJECT PhysicalDeviceObject, PVOID NotificationStructure) = reinterpret_cast<decltype(pXdvIoReportTargetDeviceChange)>(0x00000001404EABBC); // 5373864892

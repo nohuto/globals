@@ -1,0 +1,1 @@
+int *Feature_KernelPnP_RollbackDriverFormat__private_descriptor = reinterpret_cast<decltype(Feature_KernelPnP_RollbackDriverFormat__private_descriptor)>(0x0000000140FBF108); // 5385220360

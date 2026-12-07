@@ -1,0 +1,1 @@
+ULONG_PTR KiCpu0HardwareFlags = 0x0000000000000000; // 0

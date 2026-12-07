@@ -1,0 +1,1 @@
+int **Feature_VpciVscBootDiskHibernation__private_requiresFeatures = reinterpret_cast<decltype(Feature_VpciVscBootDiskHibernation__private_requiresFeatures)>(0x00000001400DC4C0); // 5369611456

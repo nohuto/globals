@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwOpenTransaction)(PHANDLE TransactionHandle, ACCESS_MASK DesiredAccess, POBJECT_ATTRIBUTES ObjectAttributes, LPGUID Uow, HANDLE TmHandle) = reinterpret_cast<decltype(pXdvZwOpenTransaction)>(0x00000001401529E0); // 5370096096

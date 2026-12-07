@@ -1,2 +1,0 @@
-// RVA 0xC4A518, .data
-KSPIN_LOCK HalpTscFallbackLock = 0x0000000000000000; // 0

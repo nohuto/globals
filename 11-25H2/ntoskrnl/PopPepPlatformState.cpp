@@ -1,2 +1,0 @@
-// RVA 0xFC42C0, ALMOSTRO
-__int64 PopPepPlatformState = 0x0000000000000000; // 0

@@ -1,0 +1,1 @@
+PVOID (__stdcall *pXdvMmMapIoSpace)(PHYSICAL_ADDRESS PhysicalAddress, SIZE_T NumberOfBytes, MEMORY_CACHING_TYPE CacheType) = reinterpret_cast<decltype(pXdvMmMapIoSpace)>(0x00000001400BD418); // 5369484312

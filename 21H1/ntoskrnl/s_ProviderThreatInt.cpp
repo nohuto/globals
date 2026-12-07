@@ -1,2 +1,0 @@
-// RVA 0xAB58, .rdata
-__int64 s_ProviderThreatInt = 0x5668BB5DF4E1897C; // 6226432497054484860

@@ -1,2 +1,0 @@
-// RVA 0xD71310, PAGEVRFD
-__int64 pXdvFsRtlFastUnlockAllByKey = 0x0000000000000000; // 0

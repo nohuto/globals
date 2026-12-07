@@ -1,0 +1,1 @@
+NTSTATUS (__fastcall *pXdvObReferenceObjectByHandle)(void *a1, ACCESS_MASK a2, struct _OBJECT_TYPE *a3, KPROCESSOR_MODE a4, PVOID *a5, POBJECT_HANDLE_INFORMATION HandleInformation) = reinterpret_cast<decltype(pXdvObReferenceObjectByHandle)>(0x00000001400CF2FC); // 5369557756

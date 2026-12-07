@@ -1,0 +1,1 @@
+int *Feature_Dxgkrnl_Fix_GdoCleanupLockOrder__private_descriptor = reinterpret_cast<decltype(Feature_Dxgkrnl_Fix_GdoCleanupLockOrder__private_descriptor)>(0x000000014016DD60); // 5370207584

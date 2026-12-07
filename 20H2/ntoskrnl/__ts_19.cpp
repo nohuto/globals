@@ -1,5 +1,0 @@
-// RVA 0xA1E290, INIT
-// Type: char[4]
-unsigned char __ts_19[0x4] = {
-    0x2C, 0xFD, 0xFF, 0xFF
-};

@@ -1,0 +1,1 @@
+int *Feature_Servicing_VARangeRaceCondition__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_VARangeRaceCondition__private_descriptor)>(0x000000014008CDE0); // 5369286112

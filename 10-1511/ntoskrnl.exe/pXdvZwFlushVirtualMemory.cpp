@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwFlushVirtualMemory)(HANDLE ProcessHandle, PVOID *BaseAddress, PSIZE_T RegionSize, PIO_STATUS_BLOCK IoStatus) = reinterpret_cast<decltype(pXdvZwFlushVirtualMemory)>(0x00000001401521C0); // 5370094016

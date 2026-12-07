@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwOpenKeyTransactedEx)(PHANDLE KeyHandle, ACCESS_MASK DesiredAccess, POBJECT_ATTRIBUTES ObjectAttributes, ULONG OpenOptions, HANDLE TransactionHandle) = reinterpret_cast<decltype(pXdvZwOpenKeyTransactedEx)>(0x00000001401811B0); // 5370286512

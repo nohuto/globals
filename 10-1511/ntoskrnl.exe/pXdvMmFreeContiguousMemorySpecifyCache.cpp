@@ -1,0 +1,1 @@
+void (__stdcall *pXdvMmFreeContiguousMemorySpecifyCache)(PVOID BaseAddress, SIZE_T NumberOfBytes, MEMORY_CACHING_TYPE CacheType) = reinterpret_cast<decltype(pXdvMmFreeContiguousMemorySpecifyCache)>(0x000000014010760C); // 5369787916

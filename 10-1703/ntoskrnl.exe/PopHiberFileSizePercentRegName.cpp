@@ -1,0 +1,1 @@
+const WCHAR PopHiberFileSizePercentRegName = 0x0048; // 72

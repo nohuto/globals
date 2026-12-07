@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwPowerInformation)(POWER_INFORMATION_LEVEL InformationLevel, PVOID InputBuffer, ULONG InputBufferLength, PVOID OutputBuffer, ULONG OutputBufferLength) = reinterpret_cast<decltype(pXdvZwPowerInformation)>(0x000000014017FBD0); // 5370280912

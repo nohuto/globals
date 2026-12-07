@@ -1,0 +1,1 @@
+void (__stdcall *pXdvMmProbeAndLockPages)(PMDL MemoryDescriptorList, KPROCESSOR_MODE AccessMode, LOCK_OPERATION Operation) = reinterpret_cast<decltype(pXdvMmProbeAndLockPages)>(0x0000000140034050); // 5368922192

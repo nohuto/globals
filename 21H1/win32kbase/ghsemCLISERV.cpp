@@ -1,2 +1,0 @@
-// RVA 0x250B98, .data
-__int64 ghsemCLISERV = 0x0000000000000000; // 0

@@ -1,0 +1,1 @@
+int *Feature_Servicing_HwAccel_PwrMgmt__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_HwAccel_PwrMgmt__private_descriptor)>(0x0000000140FBF580); // 5385221504

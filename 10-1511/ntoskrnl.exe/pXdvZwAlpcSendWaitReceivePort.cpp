@@ -1,0 +1,1 @@
+NTSTATUS (*pXdvZwAlpcSendWaitReceivePort)(HANDLE PortHandle, ULONG Flags, PPORT_MESSAGE SendMessageW, PALPC_MESSAGE_ATTRIBUTES SendMessageAttributes, PPORT_MESSAGE ReceiveMessage, PSIZE_T BufferLength, PALPC_MESSAGE_ATTRIBUTES ReceiveMessageAttributes, PLARGE_INTEGER Timeout) = reinterpret_cast<decltype(pXdvZwAlpcSendWaitReceivePort)>(0x0000000140151720); // 5370091296

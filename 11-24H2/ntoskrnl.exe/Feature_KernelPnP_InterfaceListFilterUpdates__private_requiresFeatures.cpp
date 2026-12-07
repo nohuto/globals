@@ -1,0 +1,1 @@
+int **Feature_KernelPnP_InterfaceListFilterUpdates__private_requiresFeatures = reinterpret_cast<decltype(Feature_KernelPnP_InterfaceListFilterUpdates__private_requiresFeatures)>(0x00000001400DCD00); // 5369613568

@@ -1,2 +1,0 @@
-// RVA 0xD55770, INITDATA
-__int64 SeCiStateElements = 0x0000000000000000; // 0

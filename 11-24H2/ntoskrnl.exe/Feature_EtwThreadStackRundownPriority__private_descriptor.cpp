@@ -1,0 +1,1 @@
+int *Feature_EtwThreadStackRundownPriority__private_descriptor = reinterpret_cast<decltype(Feature_EtwThreadStackRundownPriority__private_descriptor)>(0x0000000140FC4F58); // 5385244504

@@ -1,2 +1,0 @@
-// RVA 0x7900F8, PAGEVRFB
-__int64 VfTdxDllBase = 0x0000000000000000; // 0

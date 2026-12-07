@@ -1,2 +1,0 @@
-// RVA 0xD49170, PAGEVRFD
-__int64 pXdvKeReleaseSpinLockForDpc = 0x0000000000000000; // 0

@@ -1,2 +1,0 @@
-// RVA 0xC40C60, .data
-ULONG_PTR KsepShimDbLock = 0x0000000000000000; // 0

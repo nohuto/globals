@@ -1,0 +1,1 @@
+signed __int32 g_Feature_3575354682_cachedvariant = 0x80000000; // -2147483648

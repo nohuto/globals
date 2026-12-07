@@ -1,0 +1,1 @@
+int *Feature_Servicing_HalAbnormalResetDetection__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_HalAbnormalResetDetection__private_descriptor)>(0x0000000140FBEF20); // 5385219872

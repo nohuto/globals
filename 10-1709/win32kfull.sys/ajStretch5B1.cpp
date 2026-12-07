@@ -1,0 +1,4 @@
+// Type: _BYTE[8]
+unsigned char ajStretch5B1[0x8] = {
+    0x00, 0x1F, 0xE0, 0xFF
+};

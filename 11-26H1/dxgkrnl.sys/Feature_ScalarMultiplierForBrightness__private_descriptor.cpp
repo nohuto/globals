@@ -1,0 +1,1 @@
+int *Feature_ScalarMultiplierForBrightness__private_descriptor = reinterpret_cast<decltype(Feature_ScalarMultiplierForBrightness__private_descriptor)>(0x000000014016BCC8); // 5370199240

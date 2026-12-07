@@ -1,0 +1,1 @@
+int *Feature_BrokeredDisplays_RotMgr__private_descriptor = reinterpret_cast<decltype(Feature_BrokeredDisplays_RotMgr__private_descriptor)>(0x00000001C03424C0); // 7519610048

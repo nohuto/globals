@@ -1,2 +1,0 @@
-// RVA 0xC206C0, .data
-KSPIN_LOCK PopPowerButtonHold = 0x0000000000000000; // 0

@@ -1,0 +1,1 @@
+int *Feature_HandleHookDestroyedDuringCallout__private_descriptor = reinterpret_cast<decltype(Feature_HandleHookDestroyedDuringCallout__private_descriptor)>(0x00000001C0364410); // 7519749136

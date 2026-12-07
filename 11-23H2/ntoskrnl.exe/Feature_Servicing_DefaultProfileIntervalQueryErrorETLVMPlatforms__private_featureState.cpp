@@ -1,0 +1,1 @@
+int Feature_Servicing_DefaultProfileIntervalQueryErrorETLVMPlatforms__private_featureState = 0x00000000; // 0

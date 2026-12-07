@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwSetInformationEnlistment)(HANDLE EnlistmentHandle, ENLISTMENT_INFORMATION_CLASS EnlistmentInformationClass, PVOID EnlistmentInformation, ULONG EnlistmentInformationLength) = reinterpret_cast<decltype(pXdvZwSetInformationEnlistment)>(0x00000001401535C0); // 5370099136

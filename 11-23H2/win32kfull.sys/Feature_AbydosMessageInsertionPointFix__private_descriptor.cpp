@@ -1,0 +1,1 @@
+int *Feature_AbydosMessageInsertionPointFix__private_descriptor = reinterpret_cast<decltype(Feature_AbydosMessageInsertionPointFix__private_descriptor)>(0x00000001C0364420); // 7519749152

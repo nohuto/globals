@@ -1,3 +1,0 @@
-// RVA 0xCDB500, .data
-// Type: union _SLIST_HEADER
-unsigned char CmpKcbLookaside[0x10] = {};

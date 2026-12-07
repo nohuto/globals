@@ -1,0 +1,1 @@
+int *Feature_Servicing_DellWinPEDeadlock__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_DellWinPEDeadlock__private_descriptor)>(0x00000001403C1098); // 5372645528

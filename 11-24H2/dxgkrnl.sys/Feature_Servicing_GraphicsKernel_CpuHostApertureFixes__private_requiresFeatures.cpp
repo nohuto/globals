@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_Servicing_GraphicsKernel_CpuHostApertureFixes__private_requiresFeatures = reinterpret_cast<decltype(Feature_Servicing_GraphicsKernel_CpuHostApertureFixes__private_requiresFeatures)>(0x00000001401667D0); // 5370177488

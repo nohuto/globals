@@ -1,2 +1,0 @@
-// RVA 0x572900, ALMOSTRO
-__int64 KeUmsThreadYield = 0x0000000000000000; // 0

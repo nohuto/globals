@@ -1,0 +1,4 @@
+// Type: EXCEPTION_RECORD
+unsigned char KiRecoverableBugcheckException[0x98] = {
+    0x34, 0x00, 0x00, 0x80, 0x01
+};

@@ -1,2 +1,0 @@
-// RVA 0x874108, PAGEVRFD
-__int64 pXdvKeReleaseMutant = 0x0000000000000000; // 0

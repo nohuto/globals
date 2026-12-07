@@ -1,2 +1,0 @@
-// RVA 0xEB4A8, .rdata
-unsigned char WNF_DX_DISPLAY_CONFIG_CHANGE_NOTIFICATION = 0x35; // 53

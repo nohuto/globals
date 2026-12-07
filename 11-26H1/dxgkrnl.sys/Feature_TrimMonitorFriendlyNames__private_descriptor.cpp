@@ -1,0 +1,1 @@
+int *Feature_TrimMonitorFriendlyNames__private_descriptor = reinterpret_cast<decltype(Feature_TrimMonitorFriendlyNames__private_descriptor)>(0x000000014016BB40); // 5370198848

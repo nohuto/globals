@@ -1,2 +1,0 @@
-// RVA 0xFC70D0, ALMOSTRO
-__int64 HvlpQueryProximityId = 0x0000000000000000; // 0

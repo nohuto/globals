@@ -1,2 +1,0 @@
-// RVA 0xC49658, .data
-ULONG_PTR HalpMcUpdateDataSize = 0x0000000000000000; // 0

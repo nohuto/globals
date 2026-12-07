@@ -1,3 +1,0 @@
-// RVA 0x4E7DC, .data
-// Symbol: __@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUwcpvimvoUwctpimoUwctnnhCUerwhxsUlyquivUznwGEUkivxlnkOlyq@vidsch2
-unsigned char _____PchSym__00_KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUwcpvimvoUwctpimoUwctnnhCUerwhxsUlyquivUznwGEUkivxlnkOlyq_vidsch2 = 0x00; // 0

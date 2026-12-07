@@ -1,0 +1,2 @@
+// Symbol: ??_7VIDMM_MEMORY_SEGMENT@@6B@
+void *___7VIDMM_MEMORY_SEGMENT__6B_ = reinterpret_cast<decltype(___7VIDMM_MEMORY_SEGMENT__6B_)>(0x000000014004ED10); // 5369031952

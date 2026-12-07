@@ -1,2 +1,0 @@
-// RVA 0xEFF7A0, .data
-ULONGLONG EtwpDiskProvRegHandle = 0x0000000000000000; // 0

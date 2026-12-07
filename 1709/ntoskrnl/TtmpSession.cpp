@@ -1,2 +1,0 @@
-// RVA 0x7F3C08, PAGEDATA
-__int64 TtmpSession = 0x0000000000000000; // 0

@@ -1,2 +1,0 @@
-// RVA 0xD478E8, PAGEVRFD
-__int64 pXdvZwModifyDriverEntry = 0x0000000000000000; // 0

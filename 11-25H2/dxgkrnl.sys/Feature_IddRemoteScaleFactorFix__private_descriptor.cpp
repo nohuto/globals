@@ -1,0 +1,1 @@
+int *Feature_IddRemoteScaleFactorFix__private_descriptor = reinterpret_cast<decltype(Feature_IddRemoteScaleFactorFix__private_descriptor)>(0x000000014016DA28); // 5370206760

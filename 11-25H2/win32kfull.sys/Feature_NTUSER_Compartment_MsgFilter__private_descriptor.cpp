@@ -1,0 +1,1 @@
+int *Feature_NTUSER_Compartment_MsgFilter__private_descriptor = reinterpret_cast<decltype(Feature_NTUSER_Compartment_MsgFilter__private_descriptor)>(0x00000001403C0D58); // 5372644696

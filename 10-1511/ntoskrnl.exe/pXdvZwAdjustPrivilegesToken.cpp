@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwAdjustPrivilegesToken)(HANDLE TokenHandle, BOOLEAN DisableAllPrivileges, PTOKEN_PRIVILEGES NewState, ULONG BufferLength, PTOKEN_PRIVILEGES PreviousState, PULONG ReturnLength) = reinterpret_cast<decltype(pXdvZwAdjustPrivilegesToken)>(0x0000000140150E40); // 5370089024

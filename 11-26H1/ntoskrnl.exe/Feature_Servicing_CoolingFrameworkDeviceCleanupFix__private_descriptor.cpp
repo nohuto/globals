@@ -1,0 +1,1 @@
+int *Feature_Servicing_CoolingFrameworkDeviceCleanupFix__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_CoolingFrameworkDeviceCleanupFix__private_descriptor)>(0x0000000140FBF3A0); // 5385221024

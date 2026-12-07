@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_MagnifierFeedbackDisplayCoordinates__private_requiresFeatures = reinterpret_cast<decltype(Feature_MagnifierFeedbackDisplayCoordinates__private_requiresFeatures)>(0x00000001402AAB58); // 5371505496

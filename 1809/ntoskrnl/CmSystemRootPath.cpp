@@ -1,2 +1,0 @@
-// RVA 0x90AB50, PAGE
-__int64 CmSystemRootPath = 0x0000000000180016; // 1572886

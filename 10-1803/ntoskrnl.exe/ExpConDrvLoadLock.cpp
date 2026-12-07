@@ -1,0 +1,1 @@
+ULONG_PTR ExpConDrvLoadLock = 0x0000000000000000; // 0

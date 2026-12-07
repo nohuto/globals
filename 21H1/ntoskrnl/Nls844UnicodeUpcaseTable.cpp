@@ -1,2 +1,0 @@
-// RVA 0xD2C020, PAGEDATA
-__int64 Nls844UnicodeUpcaseTable = 0x0000000000000000; // 0

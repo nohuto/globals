@@ -1,2 +1,0 @@
-// RVA 0xFF12A8, PAGEVRFD
-__int64 pXdvKeRemoveQueueDpc = 0x0000000000000000; // 0

@@ -1,2 +1,0 @@
-// RVA 0x3763E0, .rdata
-unsigned char LIVEDUMP_EVENT_WRITE_DEFERRED_DATA_API_START = 0xC9; // 201

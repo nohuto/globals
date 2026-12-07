@@ -1,2 +1,0 @@
-// RVA 0xA430B0, INIT
-__int64 CmpExtendedStateString = 0x00000000001E001C; // 1966108

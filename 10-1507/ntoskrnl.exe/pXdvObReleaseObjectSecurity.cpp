@@ -1,0 +1,1 @@
+void (__stdcall *pXdvObReleaseObjectSecurity)(PSECURITY_DESCRIPTOR SecurityDescriptor, BOOLEAN MemoryAllocated) = reinterpret_cast<decltype(pXdvObReleaseObjectSecurity)>(0x0000000140482AA4); // 5373438628

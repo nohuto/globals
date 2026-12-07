@@ -1,2 +1,0 @@
-// RVA 0x7BD0E0, PAGEVRFD
-__int64 pXdvKeReleaseMutex = 0x0000000000000000; // 0

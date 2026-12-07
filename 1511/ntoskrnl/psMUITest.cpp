@@ -1,2 +1,0 @@
-// RVA 0x6FBF88, PAGEDATA
-int psMUITest = 0x00000000; // 0

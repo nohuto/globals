@@ -1,0 +1,1 @@
+int *Feature_Servicing_DxgkCreateAllocationConcurrentDestroyFix__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_DxgkCreateAllocationConcurrentDestroyFix__private_descriptor)>(0x000000014016BE10); // 5370199568

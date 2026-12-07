@@ -1,0 +1,1 @@
+int (__fastcall *pXdvMmCreateSection)(_QWORD *a1, __int64 a2, __int64 a3, __int64 a4, unsigned int a5, unsigned int a6, HANDLE Handle, struct _OBJECT_HANDLE_INFORMATION *a8) = reinterpret_cast<decltype(pXdvMmCreateSection)>(0x000000014044E98C); // 5373225356

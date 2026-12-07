@@ -1,0 +1,1 @@
+int *Feature_PdcClientPnpActionQueue__private_descriptor = reinterpret_cast<decltype(Feature_PdcClientPnpActionQueue__private_descriptor)>(0x0000000140FC4BF0); // 5385243632

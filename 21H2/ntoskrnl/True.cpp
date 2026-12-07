@@ -1,5 +1,0 @@
-// RVA 0x310B4, .rdata
-// Type: const char[]
-unsigned char True[0x5] = {
-    0x54, 0x52, 0x55, 0x45
-};

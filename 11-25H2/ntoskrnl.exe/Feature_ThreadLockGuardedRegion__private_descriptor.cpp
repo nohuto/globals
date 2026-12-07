@@ -1,0 +1,1 @@
+int *Feature_ThreadLockGuardedRegion__private_descriptor = reinterpret_cast<decltype(Feature_ThreadLockGuardedRegion__private_descriptor)>(0x0000000140FC4BD8); // 5385243608

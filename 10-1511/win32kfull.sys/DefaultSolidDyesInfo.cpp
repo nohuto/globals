@@ -1,0 +1,1 @@
+__int64 DefaultSolidDyesInfo = 0x042C06B806C20AA0; // 300622662584109728

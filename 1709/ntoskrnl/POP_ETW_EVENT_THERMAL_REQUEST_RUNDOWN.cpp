@@ -1,2 +1,0 @@
-// RVA 0x2BC5B8, .rdata
-unsigned char POP_ETW_EVENT_THERMAL_REQUEST_RUNDOWN = 0x9D; // 157

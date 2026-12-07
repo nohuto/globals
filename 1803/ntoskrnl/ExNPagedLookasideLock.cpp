@@ -1,2 +1,0 @@
-// RVA 0x39ED40, .data
-KSPIN_LOCK ExNPagedLookasideLock = 0x0000000000000000; // 0

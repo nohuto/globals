@@ -1,0 +1,1 @@
+PVOID *gpTouchProcessor = reinterpret_cast<decltype(gpTouchProcessor)>(0x0000000000000000); // 0

@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_Backport_DisableTouchpadAAPAPI__private_requiresFeatures = reinterpret_cast<decltype(Feature_Backport_DisableTouchpadAAPAPI__private_requiresFeatures)>(0x00000001C0357EB8); // 7519698616

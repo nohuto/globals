@@ -1,2 +1,0 @@
-// RVA 0xD1F228, ALMOSTRO
-ULONG KiKernelCetLogging = 0x00000000; // 0

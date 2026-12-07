@@ -1,3 +1,0 @@
-// RVA 0x323B74, .data
-// Symbol: ?gfGdiEnabled@@3HA
-int _gfGdiEnabled__3HA = 0x00000001; // 1

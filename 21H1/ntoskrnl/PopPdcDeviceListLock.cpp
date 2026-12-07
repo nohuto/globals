@@ -1,2 +1,0 @@
-// RVA 0xC21338, .data
-ULONG_PTR PopPdcDeviceListLock = 0x0000000000000000; // 0

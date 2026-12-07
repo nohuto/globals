@@ -1,2 +1,0 @@
-// RVA 0x28240, .rdata
-__int64 DEVPKEY_DriverPackage_KernelMode = 0x4F7A142C8163EB01; // 5726912057536932609

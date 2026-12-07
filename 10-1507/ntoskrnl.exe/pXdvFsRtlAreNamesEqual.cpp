@@ -1,0 +1,1 @@
+BOOLEAN (__stdcall *pXdvFsRtlAreNamesEqual)(PCUNICODE_STRING ConstantNameA, PCUNICODE_STRING ConstantNameB, BOOLEAN IgnoreCase, PCWCH UpcaseTable) = reinterpret_cast<decltype(pXdvFsRtlAreNamesEqual)>(0x0000000140100FD0); // 5369761744

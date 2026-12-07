@@ -1,0 +1,2 @@
+// Symbol: ??_7DMMVIDEOPRESENTSOURCE@@6BNonReferenceCounted@@@
+void *___7DMMVIDEOPRESENTSOURCE__6BNonReferenceCounted___ = reinterpret_cast<decltype(___7DMMVIDEOPRESENTSOURCE__6BNonReferenceCounted___)>(0x00000001C00278E0); // 7516354784

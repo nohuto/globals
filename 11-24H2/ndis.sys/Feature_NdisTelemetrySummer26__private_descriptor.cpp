@@ -1,0 +1,1 @@
+int *Feature_NdisTelemetrySummer26__private_descriptor = reinterpret_cast<decltype(Feature_NdisTelemetrySummer26__private_descriptor)>(0x00000001401229E0); // 5369899488

@@ -1,0 +1,1 @@
+int *Feature_ServerQosExcludesWindowState__private_descriptor = reinterpret_cast<decltype(Feature_ServerQosExcludesWindowState__private_descriptor)>(0x0000000140FBF188); // 5385220488

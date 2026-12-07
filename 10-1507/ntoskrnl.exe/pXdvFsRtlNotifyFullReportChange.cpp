@@ -1,0 +1,1 @@
+void (__stdcall *pXdvFsRtlNotifyFullReportChange)(PNOTIFY_SYNC NotifySync, PLIST_ENTRY NotifyList, PSTRING FullTargetName, USHORT TargetNameOffset, PSTRING StreamName, PSTRING NormalizedParentName, ULONG FilterMatch, ULONG Action, PVOID TargetContext) = reinterpret_cast<decltype(pXdvFsRtlNotifyFullReportChange)>(0x000000014066EB80); // 5375454080

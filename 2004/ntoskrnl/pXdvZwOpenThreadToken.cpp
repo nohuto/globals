@@ -1,2 +1,0 @@
-// RVA 0xD48918, PAGEVRFD
-__int64 pXdvZwOpenThreadToken = 0x0000000000000000; // 0

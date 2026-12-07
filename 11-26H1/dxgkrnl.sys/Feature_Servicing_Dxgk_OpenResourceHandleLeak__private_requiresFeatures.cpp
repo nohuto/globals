@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_Servicing_Dxgk_OpenResourceHandleLeak__private_requiresFeatures = reinterpret_cast<decltype(Feature_Servicing_Dxgk_OpenResourceHandleLeak__private_requiresFeatures)>(0x0000000140165840); // 5370173504

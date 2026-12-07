@@ -1,0 +1,1 @@
+void (__stdcall *pXdvIoAllocateController)(PCONTROLLER_OBJECT ControllerObject, PDEVICE_OBJECT DeviceObject, PDRIVER_CONTROL ExecutionRoutine, PVOID Context) = reinterpret_cast<decltype(pXdvIoAllocateController)>(0x000000014014F6C4); // 5370083012

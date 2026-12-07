@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwSetQuotaInformationFile)(HANDLE FileHandle, PIO_STATUS_BLOCK IoStatusBlock, PVOID Buffer, ULONG Length) = reinterpret_cast<decltype(pXdvZwSetQuotaInformationFile)>(0x00000001401537C0); // 5370099648

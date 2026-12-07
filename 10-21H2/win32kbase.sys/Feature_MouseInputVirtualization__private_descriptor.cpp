@@ -1,0 +1,1 @@
+int *Feature_MouseInputVirtualization__private_descriptor = reinterpret_cast<decltype(Feature_MouseInputVirtualization__private_descriptor)>(0x00000001C02514D8); // 7518622936

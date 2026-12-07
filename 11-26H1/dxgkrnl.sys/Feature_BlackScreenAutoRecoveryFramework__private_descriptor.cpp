@@ -1,0 +1,1 @@
+int *Feature_BlackScreenAutoRecoveryFramework__private_descriptor = reinterpret_cast<decltype(Feature_BlackScreenAutoRecoveryFramework__private_descriptor)>(0x000000014016BDC0); // 5370199488

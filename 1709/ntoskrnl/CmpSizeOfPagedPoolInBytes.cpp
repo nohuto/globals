@@ -1,2 +1,0 @@
-// RVA 0x7F3D90, PAGEDATA
-__int64 CmpSizeOfPagedPoolInBytes = 0x0000000000000000; // 0

@@ -1,2 +1,0 @@
-// RVA 0xD47AE0, PAGEVRFD
-__int64 pXdvZwUnloadDriver = 0x0000000000000000; // 0

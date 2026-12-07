@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_ScalarMultiplierForBrightness__private_requiresFeatures = reinterpret_cast<decltype(Feature_ScalarMultiplierForBrightness__private_requiresFeatures)>(0x00000001402AAEA8); // 5371506344

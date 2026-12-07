@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvNtMapViewOfSection)(HANDLE SectionHandle, HANDLE ProcessHandle, PVOID *BaseAddress, ULONG_PTR ZeroBits, SIZE_T CommitSize, PLARGE_INTEGER SectionOffset, PSIZE_T ViewSize, SECTION_INHERIT InheritDisposition, ULONG AllocationType, ULONG AccessProtection) = reinterpret_cast<decltype(pXdvNtMapViewOfSection)>(0x00000001404B5D50); // 5373648208

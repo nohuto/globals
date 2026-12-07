@@ -1,2 +1,0 @@
-// RVA 0xD70A18, PAGEVRFD
-__int64 pXdvNtCreateSection = 0x0000000000000000; // 0

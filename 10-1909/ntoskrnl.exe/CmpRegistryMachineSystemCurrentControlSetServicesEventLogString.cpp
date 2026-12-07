@@ -1,0 +1,1 @@
+unsigned long long CmpRegistryMachineSystemCurrentControlSetServicesEventLogString = 0x000000014094ECE0; // 5378469088

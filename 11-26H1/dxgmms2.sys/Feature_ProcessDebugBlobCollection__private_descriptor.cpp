@@ -1,0 +1,1 @@
+int *Feature_ProcessDebugBlobCollection__private_descriptor = reinterpret_cast<decltype(Feature_ProcessDebugBlobCollection__private_descriptor)>(0x000000014008CD48); // 5369285960

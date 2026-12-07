@@ -1,0 +1,1 @@
+int *Feature_CoreMsgConnectionTargetNullCheck__private_descriptor = reinterpret_cast<decltype(Feature_CoreMsgConnectionTargetNullCheck__private_descriptor)>(0x00000001402B0950); // 5371529552

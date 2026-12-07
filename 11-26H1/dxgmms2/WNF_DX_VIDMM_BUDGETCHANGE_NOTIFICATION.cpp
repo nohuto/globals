@@ -1,2 +1,0 @@
-// RVA 0x5FF60, .rdata
-unsigned char WNF_DX_VIDMM_BUDGETCHANGE_NOTIFICATION = 0x75; // 117

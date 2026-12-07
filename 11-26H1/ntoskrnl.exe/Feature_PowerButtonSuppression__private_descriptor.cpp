@@ -1,0 +1,1 @@
+int *Feature_PowerButtonSuppression__private_descriptor = reinterpret_cast<decltype(Feature_PowerButtonSuppression__private_descriptor)>(0x0000000140FBF040); // 5385220160

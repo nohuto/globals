@@ -1,2 +1,0 @@
-// RVA 0x3952B8, .rdata
-unsigned char WNF_PNPA_HARDWAREPROFILES_CHANGED_SESSION = 0x35; // 53

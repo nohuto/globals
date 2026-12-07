@@ -1,2 +1,0 @@
-// RVA 0xFFE338, PAGEVRFD
-__int64 pXdvZwSetVolumeInformationFile = 0x0000000000000000; // 0

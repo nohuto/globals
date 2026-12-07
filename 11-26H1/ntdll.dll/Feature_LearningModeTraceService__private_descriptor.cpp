@@ -1,0 +1,1 @@
+int *Feature_LearningModeTraceService__private_descriptor = reinterpret_cast<decltype(Feature_LearningModeTraceService__private_descriptor)>(0x00000001801CAF18); // 6444330776

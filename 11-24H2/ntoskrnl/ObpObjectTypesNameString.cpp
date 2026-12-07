@@ -1,2 +1,0 @@
-// RVA 0xB3DF18, PAGE
-__int64 ObpObjectTypesNameString = 0x0000000000180016; // 1572886

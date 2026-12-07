@@ -1,0 +1,1 @@
+int **Feature_UIPIDecoupleACFromIL__private_requiresFeatures = reinterpret_cast<decltype(Feature_UIPIDecoupleACFromIL__private_requiresFeatures)>(0x00000001402AA738); // 5371504440

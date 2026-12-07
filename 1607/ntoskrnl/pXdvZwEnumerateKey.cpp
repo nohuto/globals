@@ -1,2 +1,0 @@
-// RVA 0x758740, PAGEVRFD
-__int64 pXdvZwEnumerateKey = 0x0000000000000000; // 0

@@ -1,0 +1,2 @@
+// Symbol: ?KnownAttributeTypes@?1??IsTrustletCreateAttributeWellFormed@@9@4QBQEBU_PS_TRUSTLET_ATTRIBUTE_TYPE@@B
+char (*_KnownAttributeTypes__1__IsTrustletCreateAttributeWellFormed__9_4QBQEBU_PS_TRUSTLET_ATTRIBUTE_TYPE__B)[4] = reinterpret_cast<decltype(_KnownAttributeTypes__1__IsTrustletCreateAttributeWellFormed__9_4QBQEBU_PS_TRUSTLET_ATTRIBUTE_TYPE__B)>(0x00000001400287B0); // 5368874928

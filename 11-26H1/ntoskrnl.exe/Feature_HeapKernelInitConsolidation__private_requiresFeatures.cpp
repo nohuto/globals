@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_HeapKernelInitConsolidation__private_requiresFeatures = reinterpret_cast<decltype(Feature_HeapKernelInitConsolidation__private_requiresFeatures)>(0x00000001400E31A0); // 5369639328

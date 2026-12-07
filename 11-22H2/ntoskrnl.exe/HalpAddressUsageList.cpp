@@ -1,0 +1,1 @@
+ULONG_PTR HalpAddressUsageList = 0x0000000000000000; // 0

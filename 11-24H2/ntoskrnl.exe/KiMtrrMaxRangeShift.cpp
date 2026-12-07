@@ -1,0 +1,1 @@
+ULONGLONG KiMtrrMaxRangeShift = 0x0000000000000024; // 36

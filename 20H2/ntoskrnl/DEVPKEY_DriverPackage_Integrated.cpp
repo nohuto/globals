@@ -1,2 +1,0 @@
-// RVA 0x2F3D8, .rdata
-__int64 DEVPKEY_DriverPackage_Integrated = 0x4F7A142C8163EB01; // 5726912057536932609

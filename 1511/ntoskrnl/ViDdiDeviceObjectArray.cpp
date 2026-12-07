@@ -1,2 +1,0 @@
-// RVA 0x6E00F0, PAGEVRFB
-__int64 ViDdiDeviceObjectArray = 0x0000000000000000; // 0

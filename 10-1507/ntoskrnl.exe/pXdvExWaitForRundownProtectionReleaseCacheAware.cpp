@@ -1,0 +1,1 @@
+void (__stdcall *pXdvExWaitForRundownProtectionReleaseCacheAware)(PEX_RUNDOWN_REF_CACHE_AWARE RunRef) = reinterpret_cast<decltype(pXdvExWaitForRundownProtectionReleaseCacheAware)>(0x000000014010CE20); // 5369810464

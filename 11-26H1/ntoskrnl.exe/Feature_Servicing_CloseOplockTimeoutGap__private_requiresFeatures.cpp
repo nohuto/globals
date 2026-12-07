@@ -1,0 +1,1 @@
+int **Feature_Servicing_CloseOplockTimeoutGap__private_requiresFeatures = reinterpret_cast<decltype(Feature_Servicing_CloseOplockTimeoutGap__private_requiresFeatures)>(0x00000001400E3D70); // 5369642352

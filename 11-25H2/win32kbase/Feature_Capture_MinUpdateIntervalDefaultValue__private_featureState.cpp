@@ -1,2 +1,0 @@
-// RVA 0x2A4068, .data
-int Feature_Capture_MinUpdateIntervalDefaultValue__private_featureState = 0x00000000; // 0

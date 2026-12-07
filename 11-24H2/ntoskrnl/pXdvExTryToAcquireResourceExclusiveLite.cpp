@@ -1,2 +1,0 @@
-// RVA 0xFFE500, PAGEVRFD
-__int64 pXdvExTryToAcquireResourceExclusiveLite = 0x0000000000000000; // 0

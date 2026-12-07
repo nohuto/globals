@@ -1,2 +1,0 @@
-// RVA 0x747CA8, PAGEDATA
-USHORT NlsAnsiCodePage = 0x0000; // 0

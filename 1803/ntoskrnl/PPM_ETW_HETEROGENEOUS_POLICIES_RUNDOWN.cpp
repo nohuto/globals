@@ -1,2 +1,0 @@
-// RVA 0x30F798, .rdata
-unsigned char PPM_ETW_HETEROGENEOUS_POLICIES_RUNDOWN = 0x78; // 120

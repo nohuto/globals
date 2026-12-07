@@ -1,2 +1,0 @@
-// RVA 0x2616C8, .rdata
-unsigned char POP_ETW_EVENT_COOLING_EXTENSION_REMOVE = 0x99; // 153

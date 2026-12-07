@@ -1,2 +1,0 @@
-// RVA 0xD48E30, PAGEVRFD
-__int64 pXdvFsRtlMdlReadCompleteDev = 0x0000000000000000; // 0

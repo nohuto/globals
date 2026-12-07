@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvEtwRegister)(LPCGUID ProviderId, PETWENABLECALLBACK EnableCallback, PVOID CallbackContext, PREGHANDLE RegHandle) = reinterpret_cast<decltype(pXdvEtwRegister)>(0x000000014054C680); // 5374264960

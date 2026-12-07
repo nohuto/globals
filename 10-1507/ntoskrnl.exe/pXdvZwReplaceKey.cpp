@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwReplaceKey)(POBJECT_ATTRIBUTES ObjectAttributes, HANDLE Key, POBJECT_ATTRIBUTES ReplacedObjectAttributes) = reinterpret_cast<decltype(pXdvZwReplaceKey)>(0x0000000140181B30); // 5370288944

@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoRegisterPlugPlayNotification)(IO_NOTIFICATION_EVENT_CATEGORY EventCategory, ULONG EventCategoryFlags, PVOID EventCategoryData, PDRIVER_OBJECT DriverObject, PDRIVER_NOTIFICATION_CALLBACK_ROUTINE CallbackRoutine, PVOID Context, PVOID *NotificationEntry) = reinterpret_cast<decltype(pXdvIoRegisterPlugPlayNotification)>(0x00000001404E90BC); // 5373857980

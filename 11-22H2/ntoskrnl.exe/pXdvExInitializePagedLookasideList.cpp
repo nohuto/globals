@@ -1,0 +1,1 @@
+__int64 (__fastcall *pXdvExInitializePagedLookasideList)(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5, int a6, __int16 a7, int a8, __int64 (__fastcall *a9)(__int64, __int64, __int64, __int64)) = reinterpret_cast<decltype(pXdvExInitializePagedLookasideList)>(0x0000000140AD1860); // 5380053088

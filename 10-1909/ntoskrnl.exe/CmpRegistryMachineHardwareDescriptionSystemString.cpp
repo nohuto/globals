@@ -1,0 +1,1 @@
+unsigned long long CmpRegistryMachineHardwareDescriptionSystemString = 0x000000014094E700; // 5378467584

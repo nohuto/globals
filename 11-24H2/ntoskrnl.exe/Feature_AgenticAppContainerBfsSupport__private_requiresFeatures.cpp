@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_AgenticAppContainerBfsSupport__private_requiresFeatures = reinterpret_cast<decltype(Feature_AgenticAppContainerBfsSupport__private_requiresFeatures)>(0x00000001400DC3D0); // 5369611216

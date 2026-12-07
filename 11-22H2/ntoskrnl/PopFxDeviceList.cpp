@@ -1,2 +1,0 @@
-// RVA 0xC3EB80, .data
-ULONG_PTR PopFxDeviceList = 0x0000000000000000; // 0

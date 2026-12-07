@@ -1,0 +1,1 @@
+int *Feature_NlsFeKbdInjectionFlag__private_descriptor = reinterpret_cast<decltype(Feature_NlsFeKbdInjectionFlag__private_descriptor)>(0x00000001402B19D8); // 5371533784

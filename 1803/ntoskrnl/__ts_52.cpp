@@ -1,5 +1,0 @@
-// RVA 0x87C240, INIT
-// Type: char[4]
-unsigned char __ts_52[0x4] = {
-    0xEC, 0xFF, 0xFF, 0xFF
-};

@@ -1,2 +1,0 @@
-// RVA 0x7D50F8, PAGEVRFB
-__int64 VfTcpIpDllBase = 0x0000000000000000; // 0

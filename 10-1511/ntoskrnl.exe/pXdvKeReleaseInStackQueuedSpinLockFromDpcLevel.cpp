@@ -1,0 +1,1 @@
+void (__stdcall *pXdvKeReleaseInStackQueuedSpinLockFromDpcLevel)(PKLOCK_QUEUE_HANDLE LockHandle) = reinterpret_cast<decltype(pXdvKeReleaseInStackQueuedSpinLockFromDpcLevel)>(0x000000014003F780); // 5368969088

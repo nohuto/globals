@@ -1,0 +1,1 @@
+int *Feature_I2CManifestPerfLogging__private_descriptor = reinterpret_cast<decltype(Feature_I2CManifestPerfLogging__private_descriptor)>(0x000000014016D970); // 5370206576

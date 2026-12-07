@@ -1,2 +1,0 @@
-// RVA 0x400008, ALMOSTRO
-__int64 EtwpHostSiloState = 0x0000000000000000; // 0

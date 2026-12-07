@@ -1,2 +1,0 @@
-// RVA 0xAB6130, PAGEVRFY
-__int64 VfRdbssServiceName = 0x00000000000C000A; // 786442

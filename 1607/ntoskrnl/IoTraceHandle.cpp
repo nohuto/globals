@@ -1,2 +1,0 @@
-// RVA 0x320D18, .data
-REGHANDLE IoTraceHandle = 0x0000000000000000; // 0

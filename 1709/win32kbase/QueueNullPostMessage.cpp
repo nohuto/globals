@@ -1,2 +1,0 @@
-// RVA 0x16D638, .rdata
-unsigned char QueueNullPostMessage = 0xAA; // 170

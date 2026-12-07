@@ -1,2 +1,0 @@
-// RVA 0xD70900, PAGEVRFD
-__int64 pXdvRtlGenerateClass5Guid = 0x0000000000000000; // 0

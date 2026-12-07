@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwFlushInstructionCache)(HANDLE ProcessHandle, PVOID BaseAddress, ULONG NumberOfBytesToFlush) = reinterpret_cast<decltype(pXdvZwFlushInstructionCache)>(0x0000000140152160); // 5370093920

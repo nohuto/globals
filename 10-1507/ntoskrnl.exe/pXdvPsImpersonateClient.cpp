@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvPsImpersonateClient)(PETHREAD Thread, PACCESS_TOKEN Token, BOOLEAN CopyOnOpen, BOOLEAN EffectiveOnly, SECURITY_IMPERSONATION_LEVEL ImpersonationLevel) = reinterpret_cast<decltype(pXdvPsImpersonateClient)>(0x00000001404792B0); // 5373399728

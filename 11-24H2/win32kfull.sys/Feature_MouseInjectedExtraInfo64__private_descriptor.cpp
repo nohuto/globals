@@ -1,0 +1,1 @@
+int *Feature_MouseInjectedExtraInfo64__private_descriptor = reinterpret_cast<decltype(Feature_MouseInjectedExtraInfo64__private_descriptor)>(0x00000001403BFB90); // 5372640144

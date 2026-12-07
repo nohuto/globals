@@ -1,0 +1,1 @@
+int **Feature_CodeIntegrity_EccSupport__private_requiresFeatures = reinterpret_cast<decltype(Feature_CodeIntegrity_EccSupport__private_requiresFeatures)>(0x00000001400DC338); // 5369611064

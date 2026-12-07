@@ -1,0 +1,1 @@
+ULONG_PTR KeDpcWatchdogProfileGlobalTriageBlock = 0x00100001AEBECEDE; // 4503606854078174

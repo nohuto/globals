@@ -1,0 +1,1 @@
+_UNKNOWN *Feature_GE_EssentialsBundle_N__private_descriptor = reinterpret_cast<decltype(Feature_GE_EssentialsBundle_N__private_descriptor)>(0x00000001403B17D0); // 5372581840

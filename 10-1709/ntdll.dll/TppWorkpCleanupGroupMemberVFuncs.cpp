@@ -1,0 +1,1 @@
+__int64 (__fastcall *TppWorkpCleanupGroupMemberVFuncs)(PVOID BaseAddress) = reinterpret_cast<decltype(TppWorkpCleanupGroupMemberVFuncs)>(0x0000000180010800); // 6442518528

@@ -1,2 +1,0 @@
-// RVA 0x7BD5C0, PAGEVRFD
-__int64 pXdvEtwUnregister = 0x0000000000000000; // 0

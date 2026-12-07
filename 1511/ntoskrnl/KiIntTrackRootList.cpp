@@ -1,2 +1,0 @@
-// RVA 0x2E2440, .data
-ULONG_PTR KiIntTrackRootList = 0x0000000000000000; // 0

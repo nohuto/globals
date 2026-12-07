@@ -1,2 +1,0 @@
-// RVA 0x3D1218, ALMOSTRO
-int HvlpFlags = 0x00000000; // 0

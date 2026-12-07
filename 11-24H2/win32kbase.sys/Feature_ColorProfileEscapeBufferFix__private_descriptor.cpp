@@ -1,0 +1,1 @@
+int *Feature_ColorProfileEscapeBufferFix__private_descriptor = reinterpret_cast<decltype(Feature_ColorProfileEscapeBufferFix__private_descriptor)>(0x00000001402B0B38); // 5371530040

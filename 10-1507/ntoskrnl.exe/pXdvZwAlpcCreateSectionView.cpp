@@ -1,0 +1,1 @@
+NTSTATUS (*pXdvZwAlpcCreateSectionView)(HANDLE PortHandle, ULONG Flags, PALPC_DATA_VIEW_ATTR ViewAttributes) = reinterpret_cast<decltype(pXdvZwAlpcCreateSectionView)>(0x000000014017FF30); // 5370281776

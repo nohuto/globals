@@ -1,5 +1,0 @@
-// RVA 0x80C280, INIT
-// Type: char[4]
-unsigned char __ts_39[0x4] = {
-    0x38, 0xFF, 0xFF, 0xFF
-};

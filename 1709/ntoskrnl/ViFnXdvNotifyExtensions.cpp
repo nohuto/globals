@@ -1,2 +1,0 @@
-// RVA 0x804210, PAGEVRFD
-__int64 ViFnXdvNotifyExtensions = 0x0000000000000000; // 0

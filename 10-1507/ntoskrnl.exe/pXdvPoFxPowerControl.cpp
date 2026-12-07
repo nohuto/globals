@@ -1,0 +1,1 @@
+NTSTATUS (*pXdvPoFxPowerControl)(POHANDLE Handle, LPCGUID PowerControlCode, PVOID InBuffer, SIZE_T InBufferSize, PVOID OutBuffer, SIZE_T OutBufferSize, PSIZE_T BytesReturned) = reinterpret_cast<decltype(pXdvPoFxPowerControl)>(0x0000000140237060); // 5371031648

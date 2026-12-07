@@ -1,0 +1,4 @@
+// Type: char[4]
+unsigned char KDskEvt_Flush[0x4] = {
+    0x0E, 0x00, 0x00, 0x10
+};

@@ -1,2 +1,0 @@
-// RVA 0x44C4D0, ALMOSTRO
-__int64 HvlpReferenceTscPage = 0x0000000000000000; // 0

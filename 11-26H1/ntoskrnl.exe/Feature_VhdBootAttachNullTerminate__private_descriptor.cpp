@@ -1,0 +1,1 @@
+int *Feature_VhdBootAttachNullTerminate__private_descriptor = reinterpret_cast<decltype(Feature_VhdBootAttachNullTerminate__private_descriptor)>(0x0000000140FBEFF8); // 5385220088

@@ -1,0 +1,1 @@
+int *Feature_RecalculateQueueInfoUpdate__private_descriptor = reinterpret_cast<decltype(Feature_RecalculateQueueInfoUpdate__private_descriptor)>(0x00000001402B09D0); // 5371529680

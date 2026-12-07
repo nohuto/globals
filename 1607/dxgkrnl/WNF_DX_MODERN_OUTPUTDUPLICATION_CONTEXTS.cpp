@@ -1,2 +1,0 @@
-// RVA 0x3EE00, .rdata
-unsigned char WNF_DX_MODERN_OUTPUTDUPLICATION_CONTEXTS = 0x35; // 53

@@ -1,2 +1,0 @@
-// RVA 0xD1ECA0, ALMOSTRO
-int KiIrqlFlags = 0x00000000; // 0

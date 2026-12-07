@@ -1,0 +1,4 @@
+// Type: unsigned __int8[8]
+unsigned char PpmPerfReductionOffsetPercent[0x8] = {
+    0x00, 0x01, 0x05, 0x0A, 0x14
+};

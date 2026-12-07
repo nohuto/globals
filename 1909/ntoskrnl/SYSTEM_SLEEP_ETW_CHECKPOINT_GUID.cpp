@@ -1,2 +1,0 @@
-// RVA 0x37B990, .rdata
-unsigned char SYSTEM_SLEEP_ETW_CHECKPOINT_GUID = 0x1A; // 26

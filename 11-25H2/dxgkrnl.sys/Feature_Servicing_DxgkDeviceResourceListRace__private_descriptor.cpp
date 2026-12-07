@@ -1,0 +1,1 @@
+int *Feature_Servicing_DxgkDeviceResourceListRace__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_DxgkDeviceResourceListRace__private_descriptor)>(0x000000014016DDA8); // 5370207656

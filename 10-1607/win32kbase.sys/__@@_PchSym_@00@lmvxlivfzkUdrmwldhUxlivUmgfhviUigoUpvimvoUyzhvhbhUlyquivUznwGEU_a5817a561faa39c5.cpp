@@ -1,0 +1,2 @@
+// Symbol: __@@_PchSym_@00@lmvxlivfzkUdrmwldhUxlivUmgfhviUigoUpvimvoUyzhvhbhUlyquivUznwGEUkivxlnkOlyq@userkrtl
+unsigned char _____PchSym__00_lmvxlivfzkUdrmwldhUxlivUmgfhviUigoUpvimvoUyzhvhbhUlyquivUznwGEUkivxlnkOlyq_userkrtl = 0x00; // 0

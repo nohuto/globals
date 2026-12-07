@@ -1,0 +1,1 @@
+BOOLEAN (__stdcall *pXdvKeSynchronizeExecution)(PKINTERRUPT Interrupt, PKSYNCHRONIZE_ROUTINE SynchronizeRoutine, PVOID SynchronizeContext) = reinterpret_cast<decltype(pXdvKeSynchronizeExecution)>(0x0000000140154B70); // 5370104688

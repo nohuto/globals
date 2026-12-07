@@ -1,0 +1,1 @@
+BOOLEAN (__stdcall *pXdvIoRaiseInformationalHardError)(NTSTATUS ErrorStatus, PUNICODE_STRING String, PKTHREAD Thread) = reinterpret_cast<decltype(pXdvIoRaiseInformationalHardError)>(0x00000001401F6358); // 5370766168

@@ -1,2 +1,0 @@
-// RVA 0xD1ECB0, ALMOSTRO
-__int64 KiCacheErrataMonitor = 0x0000000000000000; // 0

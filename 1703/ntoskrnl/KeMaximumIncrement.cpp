@@ -1,2 +1,0 @@
-// RVA 0x3E3F90, ALMOSTRO
-ULONG KeMaximumIncrement = 0x00000000; // 0

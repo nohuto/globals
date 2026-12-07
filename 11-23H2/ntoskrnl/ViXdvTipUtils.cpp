@@ -1,2 +1,0 @@
-// RVA 0xD70708, PAGEVRFD
-__int64 ViXdvTipUtils = 0x0000000000000000; // 0

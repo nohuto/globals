@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_IddCxMonitorSetupHardwareCursor2__private_requiresFeatures = reinterpret_cast<decltype(Feature_IddCxMonitorSetupHardwareCursor2__private_requiresFeatures)>(0x00000001403B83B8); // 5372609464

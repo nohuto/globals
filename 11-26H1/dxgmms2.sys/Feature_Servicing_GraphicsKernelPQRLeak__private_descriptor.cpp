@@ -1,0 +1,1 @@
+int *Feature_Servicing_GraphicsKernelPQRLeak__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_GraphicsKernelPQRLeak__private_descriptor)>(0x000000014008CD28); // 5369285928

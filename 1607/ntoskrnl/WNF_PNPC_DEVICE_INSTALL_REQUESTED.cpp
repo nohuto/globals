@@ -1,2 +1,0 @@
-// RVA 0x27F6C0, .rdata
-unsigned char WNF_PNPC_DEVICE_INSTALL_REQUESTED = 0x75; // 117

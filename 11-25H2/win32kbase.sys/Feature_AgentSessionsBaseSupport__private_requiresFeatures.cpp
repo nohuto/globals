@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_AgentSessionsBaseSupport__private_requiresFeatures = reinterpret_cast<decltype(Feature_AgentSessionsBaseSupport__private_requiresFeatures)>(0x00000001402AAF10); // 5371506448

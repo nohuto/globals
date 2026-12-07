@@ -1,2 +1,0 @@
-// RVA 0xC192D0, .data
-ULONG_PTR ExpSysDbgLock = 0x0000000000000000; // 0

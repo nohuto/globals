@@ -1,0 +1,1 @@
+int *Feature_ConsistentPendingMouse2__private_descriptor = reinterpret_cast<decltype(Feature_ConsistentPendingMouse2__private_descriptor)>(0x00000001403B16E0); // 5372581600

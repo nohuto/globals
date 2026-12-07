@@ -1,2 +1,0 @@
-// RVA 0xFC2690, ALMOSTRO
-__int64 KiPendingTimerBitmaps = 0x0000000000000000; // 0

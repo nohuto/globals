@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwCreateResourceManager)(PHANDLE ResourceManagerHandle, ACCESS_MASK DesiredAccess, HANDLE TmHandle, LPGUID ResourceManagerGuid, POBJECT_ATTRIBUTES ObjectAttributes, ULONG CreateOptions, PUNICODE_STRING Description) = reinterpret_cast<decltype(pXdvZwCreateResourceManager)>(0x00000001401805F0); // 5370283504

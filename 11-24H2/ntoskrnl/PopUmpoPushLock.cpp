@@ -1,2 +1,0 @@
-// RVA 0xF079B0, .data
-ULONG_PTR PopUmpoPushLock = 0x0000000000000000; // 0

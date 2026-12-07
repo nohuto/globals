@@ -1,2 +1,0 @@
-// RVA 0xFC5D88, ALMOSTRO
-__int64 PsHalImageEnd = 0x0000000000000000; // 0

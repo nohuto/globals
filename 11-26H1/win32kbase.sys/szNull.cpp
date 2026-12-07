@@ -1,0 +1,4 @@
+// Type: char[4]
+unsigned char szNull[0x4] = {
+    0x00, 0x00, 0x0D
+};

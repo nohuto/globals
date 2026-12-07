@@ -1,2 +1,0 @@
-// RVA 0xD49340, PAGEVRFD
-__int64 pXdvPsRevertToSelf = 0x0000000000000000; // 0

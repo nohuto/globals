@@ -1,0 +1,1 @@
+int *Feature_YieldableHotkeyOwnerIsolation__private_descriptor = reinterpret_cast<decltype(Feature_YieldableHotkeyOwnerIsolation__private_descriptor)>(0x00000001403C0B40); // 5372644160

@@ -1,0 +1,1 @@
+int *Feature_NTUSER_Compartment_WinEvent__private_descriptor = reinterpret_cast<decltype(Feature_NTUSER_Compartment_WinEvent__private_descriptor)>(0x00000001403C0D48); // 5372644680

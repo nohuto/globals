@@ -1,2 +1,0 @@
-// RVA 0xCFC760, ALMOSTRO
-__int64 PpmHeteroHgsInterface = 0x0000000000000000; // 0

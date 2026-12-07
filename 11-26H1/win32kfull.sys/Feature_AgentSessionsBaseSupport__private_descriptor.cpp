@@ -1,0 +1,1 @@
+int *Feature_AgentSessionsBaseSupport__private_descriptor = reinterpret_cast<decltype(Feature_AgentSessionsBaseSupport__private_descriptor)>(0x00000001403B16B0); // 5372581552

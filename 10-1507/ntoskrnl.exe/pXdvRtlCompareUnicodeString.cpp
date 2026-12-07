@@ -1,0 +1,1 @@
+LONG (__stdcall *pXdvRtlCompareUnicodeString)(PCUNICODE_STRING String1, PCUNICODE_STRING String2, BOOLEAN CaseInSensitive) = reinterpret_cast<decltype(pXdvRtlCompareUnicodeString)>(0x000000014043A4D0); // 5373142224

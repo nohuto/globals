@@ -1,2 +1,0 @@
-// RVA 0x8E6580, INIT
-__int64 CmpWildcardString = 0x0000000000040002; // 262146

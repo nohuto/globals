@@ -1,2 +1,0 @@
-// RVA 0x77EF08, PAGEDATA
-__int64 IoLoaderArcBootDeviceName = 0x0000000000000000; // 0

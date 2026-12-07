@@ -1,0 +1,1 @@
+PVOID (__stdcall *pXdvMmMapLockedPagesSpecifyCache)(PMDL MemoryDescriptorList, KPROCESSOR_MODE AccessMode, MEMORY_CACHING_TYPE CacheType, PVOID RequestedAddress, ULONG BugCheckOnFailure, ULONG Priority) = reinterpret_cast<decltype(pXdvMmMapLockedPagesSpecifyCache)>(0x000000014004B6B0); // 5369018032

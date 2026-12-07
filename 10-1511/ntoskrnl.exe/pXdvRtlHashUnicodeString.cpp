@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvRtlHashUnicodeString)(PCUNICODE_STRING String, BOOLEAN CaseInSensitive, ULONG HashAlgorithm, PULONG HashValue) = reinterpret_cast<decltype(pXdvRtlHashUnicodeString)>(0x000000014043D630); // 5373154864

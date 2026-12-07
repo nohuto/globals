@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwSetInformationThread)(HANDLE ThreadHandle, THREADINFOCLASS ThreadInformationClass, PVOID ThreadInformation, ULONG ThreadInformationLength) = reinterpret_cast<decltype(pXdvZwSetInformationThread)>(0x00000001401507C0); // 5370087360

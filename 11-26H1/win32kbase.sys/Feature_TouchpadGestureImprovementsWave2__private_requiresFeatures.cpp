@@ -1,0 +1,1 @@
+int **Feature_TouchpadGestureImprovementsWave2__private_requiresFeatures = reinterpret_cast<decltype(Feature_TouchpadGestureImprovementsWave2__private_requiresFeatures)>(0x00000001402A9B18); // 5371501336

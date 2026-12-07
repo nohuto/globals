@@ -1,0 +1,1 @@
+int *Feature_NoBugcheckForSetupIOCP__private_descriptor = reinterpret_cast<decltype(Feature_NoBugcheckForSetupIOCP__private_descriptor)>(0x00000001403B17F0); // 5372581872

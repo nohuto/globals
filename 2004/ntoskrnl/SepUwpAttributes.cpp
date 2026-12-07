@@ -1,2 +1,0 @@
-// RVA 0x982410, PAGE
-__int64 SepUwpAttributes = 0x00000000001E001C; // 1966108

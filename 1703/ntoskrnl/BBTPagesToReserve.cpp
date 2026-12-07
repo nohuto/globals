@@ -1,2 +1,0 @@
-// RVA 0x7C54F8, INITDATA
-__int64 BBTPagesToReserve = 0x0000000000000000; // 0

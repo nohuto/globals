@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoReadPartitionTable)(PDEVICE_OBJECT DeviceObject, ULONG SectorSize, BOOLEAN ReturnRecognizedPartitions, struct _DRIVE_LAYOUT_INFORMATION **PartitionBuffer) = reinterpret_cast<decltype(pXdvIoReadPartitionTable)>(0x0000000140562AE0); // 5374356192

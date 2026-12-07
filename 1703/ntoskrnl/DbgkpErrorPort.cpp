@@ -1,2 +1,0 @@
-// RVA 0x7AC110, PAGEDATA
-__int64 DbgkpErrorPort = 0x0000000000000000; // 0

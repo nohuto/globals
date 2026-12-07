@@ -1,0 +1,1 @@
+int *Feature_ExclusiveEngineAccess__private_descriptor = reinterpret_cast<decltype(Feature_ExclusiveEngineAccess__private_descriptor)>(0x000000014008CDC0); // 5369286080

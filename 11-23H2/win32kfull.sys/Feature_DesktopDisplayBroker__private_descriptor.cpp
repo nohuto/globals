@@ -1,0 +1,1 @@
+int *Feature_DesktopDisplayBroker__private_descriptor = reinterpret_cast<decltype(Feature_DesktopDisplayBroker__private_descriptor)>(0x00000001C0364460); // 7519749216

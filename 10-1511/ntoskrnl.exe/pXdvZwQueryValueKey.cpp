@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwQueryValueKey)(HANDLE KeyHandle, PUNICODE_STRING ValueName, KEY_VALUE_INFORMATION_CLASS KeyValueInformationClass, PVOID KeyValueInformation, ULONG Length, PULONG ResultLength) = reinterpret_cast<decltype(pXdvZwQueryValueKey)>(0x0000000140150900); // 5370087680

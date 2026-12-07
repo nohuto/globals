@@ -1,0 +1,1 @@
+int *Feature_NTUSER_Compartment_Deux__private_descriptor = reinterpret_cast<decltype(Feature_NTUSER_Compartment_Deux__private_descriptor)>(0x00000001402B19E0); // 5371533792

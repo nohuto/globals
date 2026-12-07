@@ -1,0 +1,1 @@
+unsigned long long CmpRegistryMachineSystemCurrentControlSetControlSessionManagerMemoryManagementString = 0x000000014094F140; // 5378470208

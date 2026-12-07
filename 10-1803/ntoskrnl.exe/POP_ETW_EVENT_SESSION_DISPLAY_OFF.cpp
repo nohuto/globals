@@ -1,0 +1,1 @@
+unsigned char POP_ETW_EVENT_SESSION_DISPLAY_OFF = 0x95; // 149

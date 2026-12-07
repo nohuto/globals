@@ -1,2 +1,0 @@
-// RVA 0x72C028, PAGEVRFB
-ULONG VfBugcheckTmpData = 0x00000000; // 0

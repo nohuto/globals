@@ -1,0 +1,1 @@
+__int64 (__fastcall *pXdvIoBuildDeviceIoControlRequest)(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5, int a6, char a7, __int64 a8, __int64 a9, __int64 a10, __int64 (__fastcall *a11)(__int64, __int64, __int64, __int64, __int64, int)) = reinterpret_cast<decltype(pXdvIoBuildDeviceIoControlRequest)>(0x000000014020B968); // 5370853736

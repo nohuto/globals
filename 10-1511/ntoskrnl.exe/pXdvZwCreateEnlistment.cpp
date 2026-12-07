@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwCreateEnlistment)(PHANDLE EnlistmentHandle, ACCESS_MASK DesiredAccess, HANDLE ResourceManagerHandle, HANDLE TransactionHandle, POBJECT_ATTRIBUTES ObjectAttributes, ULONG CreateOptions, NOTIFICATION_MASK NotificationMask, PVOID EnlistmentKey) = reinterpret_cast<decltype(pXdvZwCreateEnlistment)>(0x00000001401519E0); // 5370092000

@@ -1,0 +1,1 @@
+int *Feature_DDCCIBrightnessControls__private_descriptor = reinterpret_cast<decltype(Feature_DDCCIBrightnessControls__private_descriptor)>(0x000000014016BD08); // 5370199304

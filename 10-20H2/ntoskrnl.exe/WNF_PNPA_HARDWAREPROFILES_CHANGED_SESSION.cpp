@@ -1,0 +1,4 @@
+// Type: const _WNF_STATE_NAME
+unsigned char WNF_PNPA_HARDWAREPROFILES_CHANGED_SESSION[0x8] = {
+    0x35, 0x30, 0xBC, 0xA3, 0x3D, 0x00, 0x96
+};

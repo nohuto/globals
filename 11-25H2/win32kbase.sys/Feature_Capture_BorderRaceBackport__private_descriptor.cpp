@@ -1,0 +1,1 @@
+int *Feature_Capture_BorderRaceBackport__private_descriptor = reinterpret_cast<decltype(Feature_Capture_BorderRaceBackport__private_descriptor)>(0x00000001402B1BD0); // 5371534288

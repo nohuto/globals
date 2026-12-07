@@ -1,2 +1,0 @@
-// RVA 0x758DF8, PAGEVRFD
-__int64 pXdvIoDetachDevice = 0x0000000000000000; // 0

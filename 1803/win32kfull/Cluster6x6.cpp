@@ -1,2 +1,0 @@
-// RVA 0x2DD830, .rdata
-unsigned char Cluster6x6 = 0x0C; // 12

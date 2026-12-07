@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_CreateProcessSegmentHeapEnablement__private_requiresFeatures = reinterpret_cast<decltype(Feature_CreateProcessSegmentHeapEnablement__private_requiresFeatures)>(0x00000001400DD3D8); // 5369615320

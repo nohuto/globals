@@ -1,2 +1,0 @@
-// RVA 0x3B4800, .data
-ULONG_PTR KiForceIdleStartDpc = 0x0000000000000000; // 0

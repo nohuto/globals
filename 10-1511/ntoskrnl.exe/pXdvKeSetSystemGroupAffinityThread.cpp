@@ -1,0 +1,1 @@
+void (__stdcall *pXdvKeSetSystemGroupAffinityThread)(PGROUP_AFFINITY Affinity, PGROUP_AFFINITY PreviousAffinity) = reinterpret_cast<decltype(pXdvKeSetSystemGroupAffinityThread)>(0x00000001400FF490); // 5369754768

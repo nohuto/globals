@@ -1,0 +1,1 @@
+NTSTATUS (*pXdvZwAlpcQueryInformation)(HANDLE PortHandle, ALPC_PORT_INFORMATION_CLASS PortInformationClass, PVOID PortInformation, ULONG Length, PULONG ReturnLength) = reinterpret_cast<decltype(pXdvZwAlpcQueryInformation)>(0x00000001401516C0); // 5370091200

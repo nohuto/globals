@@ -1,0 +1,2 @@
+// Symbol: ??_7DXGTARGETENTRY@@6B@
+void *___7DXGTARGETENTRY__6B_ = reinterpret_cast<decltype(___7DXGTARGETENTRY__6B_)>(0x000000014005CBB0); // 5369088944

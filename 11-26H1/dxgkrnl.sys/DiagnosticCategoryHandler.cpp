@@ -1,0 +1,5 @@
+// Symbol: ?DiagnosticCategoryHandler@@3PAP6AJPEAU_DXGK_DIAGNOSTIC_HEADER@@@ZA
+unsigned char _DiagnosticCategoryHandler__3PAP6AJPEAU_DXGK_DIAGNOSTIC_HEADER___ZA[0x10] = {
+    0xD0, 0xA8, 0x07, 0x40, 0x01, 0x00, 0x00, 0x00, 0x20, 0xAD, 0x07, 0x40,
+    0x01
+};

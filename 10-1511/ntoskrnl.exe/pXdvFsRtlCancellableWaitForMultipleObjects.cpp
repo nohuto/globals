@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvFsRtlCancellableWaitForMultipleObjects)(ULONG Count, PVOID ObjectArray[], WAIT_TYPE WaitType, PLARGE_INTEGER Timeout, PKWAIT_BLOCK WaitBlockArray, PIRP Irp) = reinterpret_cast<decltype(pXdvFsRtlCancellableWaitForMultipleObjects)>(0x000000014048BD50); // 5373476176

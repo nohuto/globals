@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_ExclusiveEngineAccess_PairedAdapterFix__private_requiresFeatures = reinterpret_cast<decltype(Feature_ExclusiveEngineAccess_PairedAdapterFix__private_requiresFeatures)>(0x0000000140167D08); // 5370182920

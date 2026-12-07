@@ -1,3 +1,0 @@
-// RVA 0x3A0F00, .data
-// Type: union _RTL_RUN_ONCE
-unsigned char PspLoadImageNotifyRoutine[0x8] = {};

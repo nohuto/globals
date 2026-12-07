@@ -1,0 +1,1 @@
+int (__fastcall *pXdvMmCreateSection)(_QWORD *a1, __int64 a2, __int64 a3, LARGE_INTEGER *a4, int a5, int a6, __int64 a7, struct _FILE_OBJECT *a8) = reinterpret_cast<decltype(pXdvMmCreateSection)>(0x00000001404710D4); // 5373366484

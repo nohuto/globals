@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvPsSetCreateProcessNotifyRoutine)(PCREATE_PROCESS_NOTIFY_ROUTINE NotifyRoutine, BOOLEAN Remove) = reinterpret_cast<decltype(pXdvPsSetCreateProcessNotifyRoutine)>(0x0000000140530614); // 5374150164

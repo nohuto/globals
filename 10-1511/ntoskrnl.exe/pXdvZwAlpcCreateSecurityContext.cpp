@@ -1,0 +1,1 @@
+NTSTATUS (*pXdvZwAlpcCreateSecurityContext)(HANDLE PortHandle, ULONG Flags, PALPC_SECURITY_ATTR SecurityAttribute) = reinterpret_cast<decltype(pXdvZwAlpcCreateSecurityContext)>(0x0000000140151580); // 5370090880

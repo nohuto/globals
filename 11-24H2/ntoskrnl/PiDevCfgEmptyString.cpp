@@ -1,2 +1,0 @@
-// RVA 0xB3CCD8, PAGE
-__int64 PiDevCfgEmptyString = 0x0000000000020000; // 131072

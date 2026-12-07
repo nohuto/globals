@@ -1,2 +1,0 @@
-// RVA 0x2A5960, .rdata
-unsigned char WNF_MM_BAD_MEMORY_PENDING_REMOVAL = 0x75; // 117

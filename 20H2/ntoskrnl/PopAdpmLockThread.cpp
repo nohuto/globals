@@ -1,2 +1,0 @@
-// RVA 0xD2D330, PAGEDATA
-__int64 PopAdpmLockThread = 0x0000000000000000; // 0

@@ -1,2 +1,0 @@
-// RVA 0xEFE8E0, .data
-ULONG_PTR EtwpCovSampGlobals = 0x0000000000000000; // 0

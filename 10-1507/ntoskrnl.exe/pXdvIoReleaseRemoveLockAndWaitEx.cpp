@@ -1,0 +1,1 @@
+void (__stdcall *pXdvIoReleaseRemoveLockAndWaitEx)(PIO_REMOVE_LOCK RemoveLock, PVOID Tag, ULONG RemlockSize) = reinterpret_cast<decltype(pXdvIoReleaseRemoveLockAndWaitEx)>(0x00000001401FA0BC); // 5370781884

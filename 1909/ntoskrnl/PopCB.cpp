@@ -1,2 +1,0 @@
-// RVA 0x443180, .data
-ULONG PopCB = 0x00000000; // 0

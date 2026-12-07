@@ -1,0 +1,1 @@
+int **Feature_Servicing_PrmSaveRestoreS4__private_requiresFeatures = reinterpret_cast<decltype(Feature_Servicing_PrmSaveRestoreS4__private_requiresFeatures)>(0x00000001400DC328); // 5369611048

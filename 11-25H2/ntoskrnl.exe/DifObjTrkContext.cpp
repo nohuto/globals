@@ -1,0 +1,1 @@
+PEX_SPIN_LOCK DifObjTrkContext = reinterpret_cast<decltype(DifObjTrkContext)>(0x0000000000000000); // 0

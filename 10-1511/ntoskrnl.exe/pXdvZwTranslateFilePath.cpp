@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwTranslateFilePath)(PFILE_PATH InputFilePath, ULONG OutputType, PFILE_PATH OutputFilePath, ULONG OutputFilePathLength) = reinterpret_cast<decltype(pXdvZwTranslateFilePath)>(0x0000000140153B60); // 5370100576

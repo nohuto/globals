@@ -1,0 +1,1 @@
+int *Feature_HdrBrightnessPolicy_ExternalMonitors__private_descriptor = reinterpret_cast<decltype(Feature_HdrBrightnessPolicy_ExternalMonitors__private_descriptor)>(0x000000014016DCE8); // 5370207464

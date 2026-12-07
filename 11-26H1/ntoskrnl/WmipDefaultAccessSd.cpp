@@ -1,2 +1,0 @@
-// RVA 0xFC0E98, ALMOSTRO
-__int64 WmipDefaultAccessSd = 0x0000000000000000; // 0

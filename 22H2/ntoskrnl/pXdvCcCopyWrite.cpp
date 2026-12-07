@@ -1,2 +1,0 @@
-// RVA 0xD42078, PAGEVRFD
-__int64 pXdvCcCopyWrite = 0x0000000000000000; // 0

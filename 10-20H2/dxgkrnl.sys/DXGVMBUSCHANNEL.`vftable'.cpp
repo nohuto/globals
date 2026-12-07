@@ -1,0 +1,2 @@
+// Symbol: ??_7DXGVMBUSCHANNEL@@6B@
+void *___7DXGVMBUSCHANNEL__6B_ = reinterpret_cast<decltype(___7DXGVMBUSCHANNEL__6B_)>(0x00000001C02B13F0); // 7519015920

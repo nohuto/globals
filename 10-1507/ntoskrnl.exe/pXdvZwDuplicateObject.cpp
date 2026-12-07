@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwDuplicateObject)(HANDLE SourceProcessHandle, HANDLE SourceHandle, HANDLE TargetProcessHandle, PHANDLE TargetHandle, ACCESS_MASK DesiredAccess, ULONG HandleAttributes, ULONG Options) = reinterpret_cast<decltype(pXdvZwDuplicateObject)>(0x000000014017F770); // 5370279792

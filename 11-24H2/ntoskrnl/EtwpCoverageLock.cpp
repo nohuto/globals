@@ -1,2 +1,0 @@
-// RVA 0xEFEF78, .data
-ULONG_PTR EtwpCoverageLock = 0x0000000000000000; // 0

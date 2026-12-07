@@ -1,0 +1,1 @@
+NTSTATUS (*pXdvRtlGenerateClass5Guid)(const GUID *const NamespaceGuid, PVOID Buffer, ULONG BufferSize, GUID *Guid) = reinterpret_cast<decltype(pXdvRtlGenerateClass5Guid)>(0x000000014058F544); // 5374539076

@@ -1,0 +1,4 @@
+// Type: PUART_HARDWARE_DRIVER[]
+unsigned char UartHardwareDrivers[0x8] = {
+    0x38, 0x24, 0xE0, 0x40, 0x01
+};

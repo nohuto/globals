@@ -1,0 +1,1 @@
+int *Feature_DisplayAffinityFailClosed__private_descriptor = reinterpret_cast<decltype(Feature_DisplayAffinityFailClosed__private_descriptor)>(0x00000001403BFB70); // 5372640112

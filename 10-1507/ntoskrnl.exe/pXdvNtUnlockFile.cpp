@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvNtUnlockFile)(HANDLE FileHandle, PIO_STATUS_BLOCK IoStatusBlock, PLARGE_INTEGER ByteOffset, PLARGE_INTEGER Length, ULONG Key) = reinterpret_cast<decltype(pXdvNtUnlockFile)>(0x000000014053C750); // 5374199632

@@ -1,0 +1,1 @@
+unsigned long long EmonProfileInterface = 0x00000001409A15F0; // 5378807280

@@ -1,0 +1,1 @@
+void (__stdcall *pXdvHalExamineMBR)(PDEVICE_OBJECT DeviceObject, ULONG SectorSize, ULONG MBRTypeIdentifier, PVOID *Buffer) = reinterpret_cast<decltype(pXdvHalExamineMBR)>(0x00000001401389D8); // 5369989592

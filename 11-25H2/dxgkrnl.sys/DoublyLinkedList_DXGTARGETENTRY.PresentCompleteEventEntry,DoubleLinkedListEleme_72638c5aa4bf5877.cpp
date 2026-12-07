@@ -1,0 +1,2 @@
+// Symbol: ??_7?$DoublyLinkedList@VPresentCompleteEventEntry@DXGTARGETENTRY@@U?$DoubleLinkedListElementDeleter@VPresentCompleteEventEntry@DXGTARGETENTRY@@@@@@6B@
+void *___7__DoublyLinkedList_VPresentCompleteEventEntry_DXGTARGETENTRY__U__DoubleLinkedListElementDeleter_VPresentCompleteEventEntry_DXGTARGETENTRY______6B_ = reinterpret_cast<decltype(___7__DoublyLinkedList_VPresentCompleteEventEntry_DXGTARGETENTRY__U__DoubleLinkedListElementDeleter_VPresentCompleteEventEntry_DXGTARGETENTRY______6B_)>(0x0000000140050530); // 5369038128

@@ -1,2 +1,0 @@
-// RVA 0xFFDF50, PAGEVRFD
-__int64 pXdvKeReadStateTimer = 0x0000000000000000; // 0

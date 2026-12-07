@@ -1,0 +1,1 @@
+int *Feature_Servicing_LdrpResSearchResourceInsideDirectory_BoundCheck_Fix__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_LdrpResSearchResourceInsideDirectory_BoundCheck_Fix__private_descriptor)>(0x00000001801CAF48); // 6444330824

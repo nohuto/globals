@@ -1,2 +1,0 @@
-// RVA 0xF0D190, .data
-ULONG_PTR PopFxPluginList = 0x0000000000000000; // 0

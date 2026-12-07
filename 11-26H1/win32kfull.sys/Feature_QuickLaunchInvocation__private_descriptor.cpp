@@ -1,0 +1,1 @@
+int *Feature_QuickLaunchInvocation__private_descriptor = reinterpret_cast<decltype(Feature_QuickLaunchInvocation__private_descriptor)>(0x00000001403B19A8); // 5372582312

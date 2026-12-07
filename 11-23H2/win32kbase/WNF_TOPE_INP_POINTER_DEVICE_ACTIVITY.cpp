@@ -1,2 +1,0 @@
-// RVA 0x25A710, .rdata
-unsigned char WNF_TOPE_INP_POINTER_DEVICE_ACTIVITY = 0x75; // 117

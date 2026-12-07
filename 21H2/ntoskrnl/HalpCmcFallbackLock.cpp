@@ -1,2 +1,0 @@
-// RVA 0xCED880, .data
-KSPIN_LOCK HalpCmcFallbackLock = 0x0000000000000000; // 0

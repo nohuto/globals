@@ -1,2 +1,0 @@
-// RVA 0x986C90, PAGEVRFD
-__int64 pXdvKeInitializeMutex = 0x0000000000000000; // 0

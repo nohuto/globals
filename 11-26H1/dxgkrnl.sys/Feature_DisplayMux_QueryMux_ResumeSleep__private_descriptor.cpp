@@ -1,0 +1,1 @@
+int *Feature_DisplayMux_QueryMux_ResumeSleep__private_descriptor = reinterpret_cast<decltype(Feature_DisplayMux_QueryMux_ResumeSleep__private_descriptor)>(0x000000014016BAA0); // 5370198688

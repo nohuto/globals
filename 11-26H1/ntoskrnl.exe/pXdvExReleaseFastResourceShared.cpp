@@ -1,0 +1,1 @@
+__int64 pXdvExReleaseFastResourceShared = 0x0000000000000000; // 0

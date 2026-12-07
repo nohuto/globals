@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwEnumerateValueKey)(HANDLE KeyHandle, ULONG Index, KEY_VALUE_INFORMATION_CLASS KeyValueInformationClass, PVOID KeyValueInformation, ULONG Length, PULONG ResultLength) = reinterpret_cast<decltype(pXdvZwEnumerateValueKey)>(0x000000014017F250); // 5370278480

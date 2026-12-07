@@ -1,0 +1,3 @@
+// Symbol: ?gWinLogonRpcHandleRundownRef@@3U_EX_RUNDOWN_REF@@A
+// Type: _EX_RUNDOWN_REF
+unsigned char _gWinLogonRpcHandleRundownRef__3U_EX_RUNDOWN_REF__A[0x8] = {};

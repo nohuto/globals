@@ -1,0 +1,1 @@
+int *Feature_PpmParkUseWholeNumaNode__private_descriptor = reinterpret_cast<decltype(Feature_PpmParkUseWholeNumaNode__private_descriptor)>(0x0000000140FBF290); // 5385220752

@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvSeAssignSecurity)(PSECURITY_DESCRIPTOR ParentDescriptor, PSECURITY_DESCRIPTOR ExplicitDescriptor, PSECURITY_DESCRIPTOR *NewDescriptor, BOOLEAN IsDirectoryObject, PSECURITY_SUBJECT_CONTEXT SubjectContext, PGENERIC_MAPPING GenericMapping, POOL_TYPE PoolType) = reinterpret_cast<decltype(pXdvSeAssignSecurity)>(0x00000001403E07AC); // 5372774316

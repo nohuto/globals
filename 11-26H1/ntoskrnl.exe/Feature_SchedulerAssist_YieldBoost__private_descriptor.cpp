@@ -1,0 +1,1 @@
+int *Feature_SchedulerAssist_YieldBoost__private_descriptor = reinterpret_cast<decltype(Feature_SchedulerAssist_YieldBoost__private_descriptor)>(0x0000000140FBF198); // 5385220504

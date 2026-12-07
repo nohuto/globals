@@ -1,0 +1,1 @@
+int *Feature_WpsDynamicScalingFactor__private_descriptor = reinterpret_cast<decltype(Feature_WpsDynamicScalingFactor__private_descriptor)>(0x0000000140FBF240); // 5385220672

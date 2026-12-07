@@ -1,2 +1,0 @@
-// RVA 0x3045C8, .data
-ULONG_PTR PopFxDeviceListLock = 0x0000000000000000; // 0

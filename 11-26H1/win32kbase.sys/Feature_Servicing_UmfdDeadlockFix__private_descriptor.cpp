@@ -1,0 +1,1 @@
+int *Feature_Servicing_UmfdDeadlockFix__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_UmfdDeadlockFix__private_descriptor)>(0x00000001402AFDE8); // 5371526632

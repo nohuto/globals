@@ -1,3 +1,0 @@
-// RVA 0x2FD060, .data
-// Type: struct _FAST_MUTEX
-unsigned char CmpRmListLock[0x38] = {};

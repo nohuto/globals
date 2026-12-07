@@ -1,0 +1,1 @@
+int *Feature_DeliverActivationDespiteStuckSysPeek__private_descriptor = reinterpret_cast<decltype(Feature_DeliverActivationDespiteStuckSysPeek__private_descriptor)>(0x00000001403B16C8); // 5372581576

@@ -1,0 +1,4 @@
+// Type: const _WNF_STATE_NAME
+unsigned char WNF_DX_HARDWARE_CONTENT_PROTECTION_TILT_NOTIFICATION[0x8] = {
+    0x75, 0x40, 0xBC, 0xA3, 0x29, 0x16, 0xC6, 0x41
+};

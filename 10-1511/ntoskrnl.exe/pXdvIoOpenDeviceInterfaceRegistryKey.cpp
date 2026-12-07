@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoOpenDeviceInterfaceRegistryKey)(PUNICODE_STRING SymbolicLinkName, ACCESS_MASK DesiredAccess, PHANDLE DeviceInterfaceRegKey) = reinterpret_cast<decltype(pXdvIoOpenDeviceInterfaceRegistryKey)>(0x0000000140545070); // 5374234736

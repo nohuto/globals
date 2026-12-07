@@ -1,2 +1,0 @@
-// RVA 0x8746F0, PAGEVRFD
-__int64 pXdvZwDeleteFile = 0x0000000000000000; // 0

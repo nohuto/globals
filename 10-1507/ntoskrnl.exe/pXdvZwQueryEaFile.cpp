@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwQueryEaFile)(HANDLE FileHandle, PIO_STATUS_BLOCK IoStatusBlock, PVOID Buffer, ULONG Length, BOOLEAN ReturnSingleEntry, PVOID EaList, ULONG EaListLength, PULONG EaIndex, BOOLEAN RestartScan) = reinterpret_cast<decltype(pXdvZwQueryEaFile)>(0x0000000140181590); // 5370287504

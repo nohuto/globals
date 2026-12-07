@@ -1,2 +1,0 @@
-// RVA 0xFCCC80, ALMOSTRO
-__int64 KeRootProcNumaNodeLps = 0x0000000000000000; // 0

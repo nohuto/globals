@@ -1,2 +1,0 @@
-// RVA 0x1D7DB8, .rdata
-unsigned char WNF_PO_PRIMARY_DISPLAY_LOGICAL_STATE = 0x75; // 117

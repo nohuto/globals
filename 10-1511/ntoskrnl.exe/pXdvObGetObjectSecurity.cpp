@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvObGetObjectSecurity)(PVOID Object, PSECURITY_DESCRIPTOR *SecurityDescriptor, PBOOLEAN MemoryAllocated) = reinterpret_cast<decltype(pXdvObGetObjectSecurity)>(0x00000001404C26D4); // 5373699796

@@ -1,0 +1,1 @@
+PSLIST_ENTRY (__stdcall *pXdvExpInterlockedPushEntrySList)(PSLIST_HEADER ListHead, PSLIST_ENTRY ListEntry) = reinterpret_cast<decltype(pXdvExpInterlockedPushEntrySList)>(0x000000014018B480); // 5370328192

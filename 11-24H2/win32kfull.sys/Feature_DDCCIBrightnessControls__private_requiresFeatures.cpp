@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_DDCCIBrightnessControls__private_requiresFeatures = reinterpret_cast<decltype(Feature_DDCCIBrightnessControls__private_requiresFeatures)>(0x00000001403B7168); // 5372604776

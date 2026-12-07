@@ -1,0 +1,1 @@
+const DWORD64 KiTpExcludedRoutines = 0x0000000140411040; // 5372973120

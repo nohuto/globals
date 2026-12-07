@@ -1,0 +1,1 @@
+__int64 (__fastcall *pXdvZwQueryDirectoryFile)(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD) = reinterpret_cast<decltype(pXdvZwQueryDirectoryFile)>(0x0000000000000000); // 0

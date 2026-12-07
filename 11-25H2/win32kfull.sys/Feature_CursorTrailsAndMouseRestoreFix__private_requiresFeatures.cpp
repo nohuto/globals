@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_CursorTrailsAndMouseRestoreFix__private_requiresFeatures = reinterpret_cast<decltype(Feature_CursorTrailsAndMouseRestoreFix__private_requiresFeatures)>(0x00000001403B7900); // 5372606720

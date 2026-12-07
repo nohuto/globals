@@ -1,0 +1,1 @@
+unsigned long long Feature_DisableRecalcOverMonitorSleep2__private_requiresFeatures = 0x0000000140167658; // 5370181208

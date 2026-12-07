@@ -1,2 +1,0 @@
-// RVA 0xD2C2D0, PAGEDATA
-__int64 PspMinimumWorkingSet = 0x0000000000000014; // 20

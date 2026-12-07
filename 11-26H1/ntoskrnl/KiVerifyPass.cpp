@@ -1,2 +1,0 @@
-// RVA 0xFFC780, INITDATA
-int KiVerifyPass = 0x0000000A; // 10

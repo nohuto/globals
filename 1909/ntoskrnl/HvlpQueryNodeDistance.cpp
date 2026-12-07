@@ -1,2 +1,0 @@
-// RVA 0x5728C0, ALMOSTRO
-__int64 HvlpQueryNodeDistance = 0x0000000000000000; // 0

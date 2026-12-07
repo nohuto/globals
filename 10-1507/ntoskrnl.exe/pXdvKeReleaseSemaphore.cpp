@@ -1,0 +1,1 @@
+LONG (__stdcall *pXdvKeReleaseSemaphore)(PRKSEMAPHORE Semaphore, KPRIORITY Increment, LONG Adjustment, BOOLEAN Wait) = reinterpret_cast<decltype(pXdvKeReleaseSemaphore)>(0x0000000140048A40); // 5369006656

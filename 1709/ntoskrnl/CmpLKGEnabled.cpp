@@ -1,2 +1,0 @@
-// RVA 0x7F3120, PAGEDATA
-int CmpLKGEnabled = 0x00000000; // 0

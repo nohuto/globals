@@ -1,0 +1,2 @@
+// Symbol: ??_7CVP_SYSTEM_THREAD@@6B@
+void *___7CVP_SYSTEM_THREAD__6B_ = reinterpret_cast<decltype(___7CVP_SYSTEM_THREAD__6B_)>(0x000000014006E8C0); // 5369161920

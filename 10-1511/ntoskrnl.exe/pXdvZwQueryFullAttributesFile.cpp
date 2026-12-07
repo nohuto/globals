@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwQueryFullAttributesFile)(POBJECT_ATTRIBUTES ObjectAttributes, PFILE_NETWORK_OPEN_INFORMATION FileInformation) = reinterpret_cast<decltype(pXdvZwQueryFullAttributesFile)>(0x0000000140152C40); // 5370096704

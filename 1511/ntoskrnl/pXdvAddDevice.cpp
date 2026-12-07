@@ -1,2 +1,0 @@
-// RVA 0x70B098, PAGEVRFD
-__int64 pXdvAddDevice = 0x0000000000000000; // 0

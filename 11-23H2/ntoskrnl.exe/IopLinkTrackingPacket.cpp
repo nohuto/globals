@@ -1,0 +1,2 @@
+// Type: _WORK_QUEUE_ITEM
+unsigned char IopLinkTrackingPacket[0x20] = {};

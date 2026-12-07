@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwFreeVirtualMemory)(HANDLE ProcessHandle, PVOID *BaseAddress, PSIZE_T RegionSize, ULONG FreeType) = reinterpret_cast<decltype(pXdvZwFreeVirtualMemory)>(0x00000001401509E0); // 5370087904

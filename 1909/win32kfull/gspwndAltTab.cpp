@@ -1,2 +1,0 @@
-// RVA 0x32B210, .data
-ULONG_PTR gspwndAltTab = 0x0000000000000000; // 0

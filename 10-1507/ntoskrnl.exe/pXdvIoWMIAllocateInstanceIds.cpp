@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoWMIAllocateInstanceIds)(LPCGUID Guid, ULONG InstanceCount, ULONG *FirstInstanceId) = reinterpret_cast<decltype(pXdvIoWMIAllocateInstanceIds)>(0x00000001406DFC88); // 5375917192

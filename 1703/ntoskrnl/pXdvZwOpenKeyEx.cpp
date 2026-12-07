@@ -1,2 +1,0 @@
-// RVA 0x7BE2F0, PAGEVRFD
-__int64 pXdvZwOpenKeyEx = 0x0000000000000000; // 0

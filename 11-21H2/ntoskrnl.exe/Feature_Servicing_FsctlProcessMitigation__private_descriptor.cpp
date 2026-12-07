@@ -1,0 +1,1 @@
+_UNKNOWN *Feature_Servicing_FsctlProcessMitigation__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_FsctlProcessMitigation__private_descriptor)>(0x0000000140CE1FE0); // 5382217696

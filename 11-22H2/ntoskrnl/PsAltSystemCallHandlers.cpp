@@ -1,2 +1,0 @@
-// RVA 0xD1F120, ALMOSTRO
-__int64 PsAltSystemCallHandlers = 0x0000000000000000; // 0

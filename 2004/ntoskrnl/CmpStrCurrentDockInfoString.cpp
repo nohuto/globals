@@ -1,2 +1,0 @@
-// RVA 0xA95420, INIT
-__int64 CmpStrCurrentDockInfoString = 0x000000000020001E; // 2097182

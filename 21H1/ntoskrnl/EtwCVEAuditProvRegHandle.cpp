@@ -1,2 +1,0 @@
-// RVA 0xC19B60, .data
-REGHANDLE EtwCVEAuditProvRegHandle = 0x0000000000000000; // 0

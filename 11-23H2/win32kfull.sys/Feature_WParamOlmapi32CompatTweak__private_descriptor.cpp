@@ -1,0 +1,1 @@
+int *Feature_WParamOlmapi32CompatTweak__private_descriptor = reinterpret_cast<decltype(Feature_WParamOlmapi32CompatTweak__private_descriptor)>(0x00000001C03644B8); // 7519749304

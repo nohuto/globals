@@ -1,2 +1,0 @@
-// RVA 0x2249A8, .rdata
-unsigned char THQAStart = 0xAE; // 174

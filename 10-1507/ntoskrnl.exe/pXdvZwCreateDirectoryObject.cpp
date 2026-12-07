@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwCreateDirectoryObject)(PHANDLE DirectoryHandle, ACCESS_MASK DesiredAccess, POBJECT_ATTRIBUTES ObjectAttributes) = reinterpret_cast<decltype(pXdvZwCreateDirectoryObject)>(0x0000000140180350); // 5370282832

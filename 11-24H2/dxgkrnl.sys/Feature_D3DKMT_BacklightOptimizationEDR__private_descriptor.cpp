@@ -1,0 +1,1 @@
+int *Feature_D3DKMT_BacklightOptimizationEDR__private_descriptor = reinterpret_cast<decltype(Feature_D3DKMT_BacklightOptimizationEDR__private_descriptor)>(0x000000014016CD40); // 5370203456

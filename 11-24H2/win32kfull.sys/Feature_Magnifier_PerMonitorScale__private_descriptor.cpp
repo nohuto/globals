@@ -1,0 +1,1 @@
+int *Feature_Magnifier_PerMonitorScale__private_descriptor = reinterpret_cast<decltype(Feature_Magnifier_PerMonitorScale__private_descriptor)>(0x00000001403BFC70); // 5372640368

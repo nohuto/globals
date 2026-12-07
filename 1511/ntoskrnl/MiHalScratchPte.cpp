@@ -1,2 +1,0 @@
-// RVA 0x717590, INITDATA
-__int64 MiHalScratchPte = 0x0000000000000000; // 0

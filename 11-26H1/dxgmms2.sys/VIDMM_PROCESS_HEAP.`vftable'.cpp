@@ -1,0 +1,2 @@
+// Symbol: ??_7VIDMM_PROCESS_HEAP@@6B@
+void *___7VIDMM_PROCESS_HEAP__6B_ = reinterpret_cast<decltype(___7VIDMM_PROCESS_HEAP__6B_)>(0x0000000140050270); // 5369037424

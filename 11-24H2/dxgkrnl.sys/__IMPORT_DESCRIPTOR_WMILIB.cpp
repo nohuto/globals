@@ -1,0 +1,1 @@
+__int16 **__ptr32 __IMPORT_DESCRIPTOR_WMILIB = reinterpret_cast<decltype(__IMPORT_DESCRIPTOR_WMILIB)>(0x001894D8); // 1610968

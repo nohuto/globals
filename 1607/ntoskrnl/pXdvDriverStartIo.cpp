@@ -1,2 +1,0 @@
-// RVA 0x758098, PAGEVRFD
-__int64 pXdvDriverStartIo = 0x0000000000000000; // 0

@@ -1,2 +1,0 @@
-// RVA 0x3E4488, ALMOSTRO
-__int64 KeUserPopEntrySListEnd = 0x0000000000000000; // 0

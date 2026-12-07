@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwEnumerateTransactionObject)(HANDLE RootObjectHandle, KTMOBJECT_TYPE QueryType, PKTMOBJECT_CURSOR ObjectCursor, ULONG ObjectCursorLength, PULONG ReturnLength) = reinterpret_cast<decltype(pXdvZwEnumerateTransactionObject)>(0x0000000140152080); // 5370093696

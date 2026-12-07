@@ -1,0 +1,1 @@
+int *Feature_LogCDSDiagBeforeBroadcast__private_descriptor = reinterpret_cast<decltype(Feature_LogCDSDiagBeforeBroadcast__private_descriptor)>(0x00000001402B1A70); // 5371533936

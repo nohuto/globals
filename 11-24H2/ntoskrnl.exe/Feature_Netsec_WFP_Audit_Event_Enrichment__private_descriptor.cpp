@@ -1,0 +1,1 @@
+int *Feature_Netsec_WFP_Audit_Event_Enrichment__private_descriptor = reinterpret_cast<decltype(Feature_Netsec_WFP_Audit_Event_Enrichment__private_descriptor)>(0x0000000140FC5230); // 5385245232

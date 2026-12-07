@@ -1,0 +1,1 @@
+int **Feature_RecalcAtomicBookkeeping__private_requiresFeatures = reinterpret_cast<decltype(Feature_RecalcAtomicBookkeeping__private_requiresFeatures)>(0x00000001403B67C8); // 5372602312

@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwSetSystemInformation)(SYSTEM_INFORMATION_CLASS SystemInformationClass, PVOID SystemInformation, SIZE_T SystemInformationLength) = reinterpret_cast<decltype(pXdvZwSetSystemInformation)>(0x00000001401821B0); // 5370290608

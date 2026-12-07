@@ -1,2 +1,0 @@
-// RVA 0x9C7FF0, PAGEVRFD
-__int64 pXdvKeWaitForSingleObject = 0x0000000000000000; // 0

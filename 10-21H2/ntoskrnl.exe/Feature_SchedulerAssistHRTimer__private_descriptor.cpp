@@ -1,0 +1,1 @@
+int *Feature_SchedulerAssistHRTimer__private_descriptor = reinterpret_cast<decltype(Feature_SchedulerAssistHRTimer__private_descriptor)>(0x0000000140CDB5F8); // 5382190584

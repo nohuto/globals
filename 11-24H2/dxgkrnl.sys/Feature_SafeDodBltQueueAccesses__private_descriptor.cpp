@@ -1,0 +1,1 @@
+int *Feature_SafeDodBltQueueAccesses__private_descriptor = reinterpret_cast<decltype(Feature_SafeDodBltQueueAccesses__private_descriptor)>(0x000000014016CD98); // 5370203544

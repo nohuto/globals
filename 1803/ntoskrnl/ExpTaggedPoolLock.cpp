@@ -1,2 +1,0 @@
-// RVA 0x3A1610, .data
-KSPIN_LOCK ExpTaggedPoolLock = 0x0000000000000000; // 0

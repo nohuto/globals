@@ -1,2 +1,0 @@
-// RVA 0x3881F0, .data
-KSPIN_LOCK KdpTimeSlipEventLock = 0x0000000000000000; // 0

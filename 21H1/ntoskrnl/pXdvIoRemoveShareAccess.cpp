@@ -1,2 +1,0 @@
-// RVA 0xD48078, PAGEVRFD
-__int64 pXdvIoRemoveShareAccess = 0x0000000000000000; // 0

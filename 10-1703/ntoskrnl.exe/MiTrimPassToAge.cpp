@@ -1,0 +1,4 @@
+// Type: _BYTE[12]
+unsigned char MiTrimPassToAge[0xC] = {
+    0x06, 0x04, 0x02, 0x01
+};

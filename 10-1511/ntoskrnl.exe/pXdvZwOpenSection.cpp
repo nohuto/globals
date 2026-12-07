@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwOpenSection)(PHANDLE SectionHandle, ACCESS_MASK DesiredAccess, POBJECT_ATTRIBUTES ObjectAttributes) = reinterpret_cast<decltype(pXdvZwOpenSection)>(0x0000000140150D00); // 5370088704

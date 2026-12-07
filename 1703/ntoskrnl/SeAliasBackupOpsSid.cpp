@@ -1,2 +1,0 @@
-// RVA 0x7ACCD0, PAGEDATA
-__int64 SeAliasBackupOpsSid = 0x0000000000000000; // 0

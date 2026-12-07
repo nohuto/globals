@@ -1,0 +1,1 @@
+int *Feature_Servicing_CoordinatedIdleExitFix__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_CoordinatedIdleExitFix__private_descriptor)>(0x0000000140FBF380); // 5385220992

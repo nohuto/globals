@@ -1,2 +1,0 @@
-// RVA 0xC23BE0, .data
-KSPIN_LOCK PopIrpSerialLock = 0x0000000000000000; // 0

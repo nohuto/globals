@@ -1,0 +1,2 @@
+// Symbol: ??_7?$CSharedResourceMarshaler@VCPointLightMarshaler@DirectComposition@@$01@DirectComposition@@6B@
+void *___7__CSharedResourceMarshaler_VCPointLightMarshaler_DirectComposition___01_DirectComposition__6B_ = reinterpret_cast<decltype(___7__CSharedResourceMarshaler_VCPointLightMarshaler_DirectComposition___01_DirectComposition__6B_)>(0x00000001402354D0); // 5371024592

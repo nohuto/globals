@@ -1,0 +1,2 @@
+// Symbol: ?gpkeDITCompositionInputSinkQueryResponseEvent@@3V?$SGINPUTTHREADgpkeDITCompositionInputSinkQueryResponseEvent@PEAU_KEVENT@@@@A
+unsigned char _gpkeDITCompositionInputSinkQueryResponseEvent__3V__SGINPUTTHREADgpkeDITCompositionInputSinkQueryResponseEvent_PEAU_KEVENT____A = 0x00; // 0

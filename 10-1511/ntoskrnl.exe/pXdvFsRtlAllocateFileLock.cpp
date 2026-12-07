@@ -1,0 +1,1 @@
+PFILE_LOCK (__stdcall *pXdvFsRtlAllocateFileLock)(PCOMPLETE_LOCK_IRP_ROUTINE CompleteLockIrpRoutine, PUNLOCK_ROUTINE UnlockRoutine) = reinterpret_cast<decltype(pXdvFsRtlAllocateFileLock)>(0x00000001400F2494); // 5369701524

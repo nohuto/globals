@@ -1,2 +1,0 @@
-// RVA 0x260858, .rdata
-unsigned char WNF_DX_MONITOR_CHANGE_NOTIFICATION = 0x35; // 53

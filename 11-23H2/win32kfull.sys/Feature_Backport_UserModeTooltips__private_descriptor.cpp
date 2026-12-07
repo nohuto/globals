@@ -1,0 +1,1 @@
+int *Feature_Backport_UserModeTooltips__private_descriptor = reinterpret_cast<decltype(Feature_Backport_UserModeTooltips__private_descriptor)>(0x00000001C0364450); // 7519749200

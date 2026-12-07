@@ -1,0 +1,1 @@
+_UNKNOWN *g_Feature_1821536571_62945925_FeatureDescriptorDetails = reinterpret_cast<decltype(g_Feature_1821536571_62945925_FeatureDescriptorDetails)>(0x00000001C031ECB4); // 7519464628

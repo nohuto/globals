@@ -1,2 +1,0 @@
-// RVA 0x804E18, PAGEVRFD
-__int64 pXdvIoFreeController = 0x0000000000000000; // 0

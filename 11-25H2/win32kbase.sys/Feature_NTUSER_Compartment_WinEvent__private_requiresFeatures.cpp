@@ -1,0 +1,1 @@
+int **Feature_NTUSER_Compartment_WinEvent__private_requiresFeatures = reinterpret_cast<decltype(Feature_NTUSER_Compartment_WinEvent__private_requiresFeatures)>(0x00000001402AB6B8); // 5371508408

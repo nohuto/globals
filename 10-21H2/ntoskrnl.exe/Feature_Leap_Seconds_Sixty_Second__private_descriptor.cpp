@@ -1,0 +1,1 @@
+int *Feature_Leap_Seconds_Sixty_Second__private_descriptor = reinterpret_cast<decltype(Feature_Leap_Seconds_Sixty_Second__private_descriptor)>(0x0000000140CDB620); // 5382190624

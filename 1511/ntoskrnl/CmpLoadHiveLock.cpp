@@ -1,2 +1,0 @@
-// RVA 0x2FD838, .data
-ULONG_PTR CmpLoadHiveLock = 0x0000000000000000; // 0

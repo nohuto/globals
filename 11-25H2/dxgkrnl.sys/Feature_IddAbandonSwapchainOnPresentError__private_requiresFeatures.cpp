@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_IddAbandonSwapchainOnPresentError__private_requiresFeatures = reinterpret_cast<decltype(Feature_IddAbandonSwapchainOnPresentError__private_requiresFeatures)>(0x0000000140167EE0); // 5370183392

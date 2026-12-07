@@ -1,0 +1,5 @@
+// Type: void (*[2])(rotate *__hidden this, struct rotate::_PLGRUN *, struct rotate::_PLGRUN *, struct SURFACE *, struct _CLIPOBJ *)
+unsigned char funcs_1400C036D[0x10] = {
+    0xB0, 0xDD, 0x33, 0x40, 0x01, 0x00, 0x00, 0x00, 0x50, 0xE1, 0x33, 0x40,
+    0x01
+};

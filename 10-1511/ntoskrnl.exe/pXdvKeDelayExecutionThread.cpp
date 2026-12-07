@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvKeDelayExecutionThread)(KPROCESSOR_MODE WaitMode, BOOLEAN Alertable, PLARGE_INTEGER Interval) = reinterpret_cast<decltype(pXdvKeDelayExecutionThread)>(0x0000000140029A90); // 5368879760

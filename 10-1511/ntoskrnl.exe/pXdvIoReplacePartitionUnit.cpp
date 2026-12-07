@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoReplacePartitionUnit)(PDEVICE_OBJECT TargetPdo, PDEVICE_OBJECT SparePdo, ULONG Flags) = reinterpret_cast<decltype(pXdvIoReplacePartitionUnit)>(0x00000001405FFE34); // 5375000116

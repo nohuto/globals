@@ -1,2 +1,0 @@
-// RVA 0xFF1348, PAGEVRFD
-__int64 pXdvMmFreeNonCachedMemory = 0x0000000000000000; // 0

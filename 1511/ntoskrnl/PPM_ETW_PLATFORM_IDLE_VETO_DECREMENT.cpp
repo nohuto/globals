@@ -1,2 +1,0 @@
-// RVA 0x255B48, .rdata
-unsigned char PPM_ETW_PLATFORM_IDLE_VETO_DECREMENT = 0x54; // 84

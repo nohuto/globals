@@ -1,0 +1,1 @@
+BOOLEAN (__stdcall *pXdvSeValidSecurityDescriptor)(ULONG Length, PSECURITY_DESCRIPTOR SecurityDescriptor) = reinterpret_cast<decltype(pXdvSeValidSecurityDescriptor)>(0x00000001404AB594); // 5373605268

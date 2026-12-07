@@ -1,0 +1,1 @@
+ULONGLONG W32UserProbeAddress = 0x0000000000000000; // 0

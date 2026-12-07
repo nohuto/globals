@@ -1,2 +1,0 @@
-// RVA 0x3951C0, .rdata
-unsigned char WNF_PO_THERMAL_HIBERNATE_OCCURRED = 0x75; // 117

@@ -1,2 +1,0 @@
-// RVA 0x3F88D0, CFGRO
-__int64 KiDebugTraps = 0x0000000000000000; // 0

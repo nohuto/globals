@@ -1,0 +1,1 @@
+int *Feature_IdSwapChainUserModeSync__private_descriptor = reinterpret_cast<decltype(Feature_IdSwapChainUserModeSync__private_descriptor)>(0x000000014016C9A8); // 5370202536

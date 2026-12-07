@@ -1,0 +1,2 @@
+// Symbol: ?gTouchPadThresholdSettings@@3PAUtagDEVICECONFIG_SETTING@@A
+struct tagDEVICECONFIG_SETTING near *_gTouchPadThresholdSettings__3PAUtagDEVICECONFIG_SETTING__A = reinterpret_cast<decltype(_gTouchPadThresholdSettings__3PAUtagDEVICECONFIG_SETTING__A)>(0x00000001C02EEFF8); // 7519268856

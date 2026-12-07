@@ -1,0 +1,1 @@
+int *Feature_SendPairingChangedWnfIfIddIsPartOfDesktop__private_descriptor = reinterpret_cast<decltype(Feature_SendPairingChangedWnfIfIddIsPartOfDesktop__private_descriptor)>(0x000000014016BBC0); // 5370198976

@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoAttachDevice)(PDEVICE_OBJECT SourceDevice, PUNICODE_STRING TargetDevice, PDEVICE_OBJECT *AttachedDevice) = reinterpret_cast<decltype(pXdvIoAttachDevice)>(0x00000001405F98F4); // 5374974196

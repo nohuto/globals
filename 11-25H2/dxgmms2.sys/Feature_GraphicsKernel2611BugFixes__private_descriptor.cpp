@@ -1,0 +1,1 @@
+int *Feature_GraphicsKernel2611BugFixes__private_descriptor = reinterpret_cast<decltype(Feature_GraphicsKernel2611BugFixes__private_descriptor)>(0x0000000140082BB8); // 5369244600

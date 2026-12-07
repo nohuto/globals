@@ -1,0 +1,1 @@
+int *Feature_CompatPreallocatedVelocity64251982__private_descriptor = reinterpret_cast<decltype(Feature_CompatPreallocatedVelocity64251982__private_descriptor)>(0x0000000140FBF668); // 5385221736

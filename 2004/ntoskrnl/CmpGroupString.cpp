@@ -1,2 +1,0 @@
-// RVA 0xA95280, INIT
-__int64 CmpGroupString = 0x00000000000C000A; // 786442

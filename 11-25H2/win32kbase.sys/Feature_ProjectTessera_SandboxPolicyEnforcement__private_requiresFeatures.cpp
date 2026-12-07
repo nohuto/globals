@@ -1,0 +1,1 @@
+unsigned long long Feature_ProjectTessera_SandboxPolicyEnforcement__private_requiresFeatures = 0x00000001402AB920; // 5371509024

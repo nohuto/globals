@@ -1,0 +1,2 @@
+// Symbol: ??_7COMMITVIDPNREQUEST@VIDPN_MGR@@6BQueueElement@@@
+void *___7COMMITVIDPNREQUEST_VIDPN_MGR__6BQueueElement___ = reinterpret_cast<decltype(___7COMMITVIDPNREQUEST_VIDPN_MGR__6BQueueElement___)>(0x0000000140095140); // 5369319744

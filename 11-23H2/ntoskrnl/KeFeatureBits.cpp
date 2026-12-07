@@ -1,2 +1,0 @@
-// RVA 0xD1EAA8, ALMOSTRO
-__int64 KeFeatureBits = 0x0000000000000000; // 0

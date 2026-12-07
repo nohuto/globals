@@ -1,0 +1,1 @@
+int *Feature_MagnifierInputTeardownFix__private_descriptor = reinterpret_cast<decltype(Feature_MagnifierInputTeardownFix__private_descriptor)>(0x00000001403BFC68); // 5372640360

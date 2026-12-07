@@ -1,0 +1,1 @@
+KSPIN_LOCK HalpDmaHibernateAdaptersLock = 0x0000000000000000; // 0

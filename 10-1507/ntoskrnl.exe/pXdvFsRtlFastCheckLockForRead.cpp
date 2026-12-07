@@ -1,0 +1,1 @@
+BOOLEAN (__stdcall *pXdvFsRtlFastCheckLockForRead)(PFILE_LOCK FileLock, PLARGE_INTEGER StartingByte, PLARGE_INTEGER Length, ULONG Key, PFILE_OBJECT FileObject, PVOID ProcessId) = reinterpret_cast<decltype(pXdvFsRtlFastCheckLockForRead)>(0x0000000140104378); // 5369774968

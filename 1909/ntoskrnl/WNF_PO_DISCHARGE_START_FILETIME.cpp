@@ -1,2 +1,0 @@
-// RVA 0x378FB8, .rdata
-unsigned char WNF_PO_DISCHARGE_START_FILETIME = 0x75; // 117

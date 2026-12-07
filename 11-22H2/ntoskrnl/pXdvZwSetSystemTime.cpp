@@ -1,2 +1,0 @@
-// RVA 0xD70E98, PAGEVRFD
-__int64 pXdvZwSetSystemTime = 0x0000000000000000; // 0

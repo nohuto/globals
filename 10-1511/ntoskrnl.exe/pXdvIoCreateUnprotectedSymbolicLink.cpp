@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoCreateUnprotectedSymbolicLink)(PUNICODE_STRING SymbolicLinkName, PUNICODE_STRING DeviceName) = reinterpret_cast<decltype(pXdvIoCreateUnprotectedSymbolicLink)>(0x00000001405F9E7C); // 5374975612

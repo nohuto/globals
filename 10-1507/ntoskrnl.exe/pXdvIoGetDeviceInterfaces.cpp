@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoGetDeviceInterfaces)(const GUID *InterfaceClassGuid, PDEVICE_OBJECT PhysicalDeviceObject, ULONG Flags, PZZWSTR *SymbolicLinkList) = reinterpret_cast<decltype(pXdvIoGetDeviceInterfaces)>(0x0000000140457D34); // 5373263156

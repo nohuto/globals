@@ -1,0 +1,1 @@
+SIZE_T KeMaximumKernelStackExpansionSize = 0x00003A9800011800; // 64424509511680

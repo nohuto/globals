@@ -1,2 +1,0 @@
-// RVA 0xFF2420, PAGEVRFD
-__int64 pXdvPsGetVersion = 0x0000000000000000; // 0

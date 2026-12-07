@@ -1,0 +1,2 @@
+// Type: RTL_AVL_TABLE
+unsigned char PopPowerRequestStatsDatabase[0x68] = {};

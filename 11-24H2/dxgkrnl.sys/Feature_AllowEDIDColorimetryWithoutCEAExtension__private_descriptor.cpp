@@ -1,0 +1,1 @@
+int *Feature_AllowEDIDColorimetryWithoutCEAExtension__private_descriptor = reinterpret_cast<decltype(Feature_AllowEDIDColorimetryWithoutCEAExtension__private_descriptor)>(0x000000014016CBE8); // 5370203112

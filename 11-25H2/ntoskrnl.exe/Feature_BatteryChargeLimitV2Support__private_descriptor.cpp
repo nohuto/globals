@@ -1,0 +1,1 @@
+int *Feature_BatteryChargeLimitV2Support__private_descriptor = reinterpret_cast<decltype(Feature_BatteryChargeLimitV2Support__private_descriptor)>(0x0000000140FC4B40); // 5385243456

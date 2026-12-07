@@ -1,0 +1,1 @@
+signed __int64 (__fastcall *pXdvExfAcquirePushLockShared)(unsigned __int64 *a1, __int64 a2, __int64 a3, __int64 a4) = reinterpret_cast<decltype(pXdvExfAcquirePushLockShared)>(0x0000000140020A98); // 5368842904

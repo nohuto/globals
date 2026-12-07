@@ -1,0 +1,1 @@
+int *Feature_VelCfrTest_ControlledByProxy_Standalone_3__private_descriptor = reinterpret_cast<decltype(Feature_VelCfrTest_ControlledByProxy_Standalone_3__private_descriptor)>(0x0000000140FBF600); // 5385221632

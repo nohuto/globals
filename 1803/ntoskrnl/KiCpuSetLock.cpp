@@ -1,2 +1,0 @@
-// RVA 0x3B4508, .data
-KSPIN_LOCK KiCpuSetLock = 0x0000000000000000; // 0

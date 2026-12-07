@@ -1,0 +1,1 @@
+int *Feature_InputDestMoveAssignLockBalance__private_descriptor = reinterpret_cast<decltype(Feature_InputDestMoveAssignLockBalance__private_descriptor)>(0x00000001402B1958); // 5371533656

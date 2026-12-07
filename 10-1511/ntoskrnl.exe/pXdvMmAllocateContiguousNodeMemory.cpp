@@ -1,0 +1,1 @@
+PVOID (*pXdvMmAllocateContiguousNodeMemory)(SIZE_T NumberOfBytes, PHYSICAL_ADDRESS LowestAcceptableAddress, PHYSICAL_ADDRESS HighestAcceptableAddress, PHYSICAL_ADDRESS BoundaryAddressMultiple, ULONG Protect, NODE_REQUIREMENT PreferredNode) = reinterpret_cast<decltype(pXdvMmAllocateContiguousNodeMemory)>(0x00000001400BD454); // 5369484372

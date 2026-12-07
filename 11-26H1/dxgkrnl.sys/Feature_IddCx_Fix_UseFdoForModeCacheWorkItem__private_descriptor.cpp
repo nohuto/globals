@@ -1,0 +1,1 @@
+int *Feature_IddCx_Fix_UseFdoForModeCacheWorkItem__private_descriptor = reinterpret_cast<decltype(Feature_IddCx_Fix_UseFdoForModeCacheWorkItem__private_descriptor)>(0x000000014016B9D8); // 5370198488

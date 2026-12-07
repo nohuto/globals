@@ -1,2 +1,0 @@
-// RVA 0x7AD010, PAGEDATA
-__int64 PspSystemDllInitBlock = 0x0000000000000000; // 0

@@ -1,2 +1,0 @@
-// RVA 0x874318, PAGEVRFD
-__int64 pXdvIoInitializeTimer = 0x0000000000000000; // 0

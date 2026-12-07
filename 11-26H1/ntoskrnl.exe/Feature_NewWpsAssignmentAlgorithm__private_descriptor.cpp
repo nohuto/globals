@@ -1,0 +1,1 @@
+int *Feature_NewWpsAssignmentAlgorithm__private_descriptor = reinterpret_cast<decltype(Feature_NewWpsAssignmentAlgorithm__private_descriptor)>(0x0000000140FBF288); // 5385220744

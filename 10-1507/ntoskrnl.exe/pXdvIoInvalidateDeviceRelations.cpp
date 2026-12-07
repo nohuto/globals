@@ -1,0 +1,1 @@
+void (__stdcall *pXdvIoInvalidateDeviceRelations)(PDEVICE_OBJECT DeviceObject, DEVICE_RELATION_TYPE Type) = reinterpret_cast<decltype(pXdvIoInvalidateDeviceRelations)>(0x0000000140026498); // 5368865944

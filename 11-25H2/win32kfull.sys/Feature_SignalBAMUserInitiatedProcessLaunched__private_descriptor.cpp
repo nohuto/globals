@@ -1,0 +1,1 @@
+int *Feature_SignalBAMUserInitiatedProcessLaunched__private_descriptor = reinterpret_cast<decltype(Feature_SignalBAMUserInitiatedProcessLaunched__private_descriptor)>(0x00000001403C0E90); // 5372645008

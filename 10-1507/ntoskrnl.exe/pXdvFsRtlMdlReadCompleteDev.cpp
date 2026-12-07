@@ -1,0 +1,1 @@
+BOOLEAN (__stdcall *pXdvFsRtlMdlReadCompleteDev)(PFILE_OBJECT FileObject, PMDL MdlChain, PDEVICE_OBJECT DeviceObject) = reinterpret_cast<decltype(pXdvFsRtlMdlReadCompleteDev)>(0x0000000140031604); // 5368911364

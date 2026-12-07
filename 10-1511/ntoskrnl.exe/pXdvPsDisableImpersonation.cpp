@@ -1,0 +1,1 @@
+BOOLEAN (__stdcall *pXdvPsDisableImpersonation)(PETHREAD Thread, PSE_IMPERSONATION_STATE ImpersonationState) = reinterpret_cast<decltype(pXdvPsDisableImpersonation)>(0x00000001404777B0); // 5373392816

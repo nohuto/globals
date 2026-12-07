@@ -1,2 +1,0 @@
-// RVA 0xC380F0, .data
-KSPIN_LOCK PspIumFreeMappingLock = 0x0000000000000000; // 0

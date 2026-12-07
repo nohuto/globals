@@ -1,0 +1,1 @@
+_UNKNOWN *g_Feature_Servicing_IoCheckFileObjectOpenedAsCopyDestination_43969648_FeatureDescriptorDetails = reinterpret_cast<decltype(g_Feature_Servicing_IoCheckFileObjectOpenedAsCopyDestination_43969648_FeatureDescriptorDetails)>(0x00000001404DD54C); // 5373809996

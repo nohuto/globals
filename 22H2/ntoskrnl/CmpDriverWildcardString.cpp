@@ -1,2 +1,0 @@
-// RVA 0xA97D40, INIT
-__int64 CmpDriverWildcardString = 0x000000000010000E; // 1048590

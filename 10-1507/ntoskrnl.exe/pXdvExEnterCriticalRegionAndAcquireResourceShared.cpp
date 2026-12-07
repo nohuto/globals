@@ -1,0 +1,1 @@
+PVOID (__stdcall *pXdvExEnterCriticalRegionAndAcquireResourceShared)(PERESOURCE Resource) = reinterpret_cast<decltype(pXdvExEnterCriticalRegionAndAcquireResourceShared)>(0x000000014012D2C0); // 5369942720

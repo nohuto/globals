@@ -1,2 +1,0 @@
-// RVA 0x26E720, .rdata
-unsigned char THREATINT_ALLOCVM_LOCAL_KERNEL_CALLER = 0x1A; // 26

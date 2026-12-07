@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvRtlDuplicateUnicodeString)(ULONG Flags, PCUNICODE_STRING StringIn, PUNICODE_STRING StringOut) = reinterpret_cast<decltype(pXdvRtlDuplicateUnicodeString)>(0x00000001404470E8); // 5373194472

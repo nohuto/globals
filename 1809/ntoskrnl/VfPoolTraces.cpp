@@ -1,2 +1,0 @@
-// RVA 0x986AE8, PAGEVRFD
-__int64 VfPoolTraces = 0x0000000000000000; // 0

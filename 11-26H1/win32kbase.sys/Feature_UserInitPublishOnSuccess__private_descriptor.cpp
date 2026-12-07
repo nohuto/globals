@@ -1,0 +1,1 @@
+int *Feature_UserInitPublishOnSuccess__private_descriptor = reinterpret_cast<decltype(Feature_UserInitPublishOnSuccess__private_descriptor)>(0x00000001402AFC58); // 5371526232

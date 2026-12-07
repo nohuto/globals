@@ -1,2 +1,0 @@
-// RVA 0x44B044, ALMOSTRO
-int KiDPCTimeout = 0x00004E20; // 20000

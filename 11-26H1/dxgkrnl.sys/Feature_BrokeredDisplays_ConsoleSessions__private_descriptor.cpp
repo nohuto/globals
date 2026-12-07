@@ -1,0 +1,1 @@
+int *Feature_BrokeredDisplays_ConsoleSessions__private_descriptor = reinterpret_cast<decltype(Feature_BrokeredDisplays_ConsoleSessions__private_descriptor)>(0x000000014016BD00); // 5370199296

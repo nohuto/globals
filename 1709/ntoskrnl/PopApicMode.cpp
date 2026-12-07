@@ -1,2 +1,0 @@
-// RVA 0x400204, ALMOSTRO
-int PopApicMode = 0x00000004; // 4

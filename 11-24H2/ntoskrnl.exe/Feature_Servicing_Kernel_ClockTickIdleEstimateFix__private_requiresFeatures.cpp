@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_Servicing_Kernel_ClockTickIdleEstimateFix__private_requiresFeatures = reinterpret_cast<decltype(Feature_Servicing_Kernel_ClockTickIdleEstimateFix__private_requiresFeatures)>(0x00000001400DC398); // 5369611160

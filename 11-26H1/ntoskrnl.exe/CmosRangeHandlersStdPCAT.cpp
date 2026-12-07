@@ -1,0 +1,4 @@
+// Type: __int64[]
+unsigned char CmosRangeHandlersStdPCAT[0x8] = {
+    0x00, 0x00, 0x00, 0x00, 0x09
+};

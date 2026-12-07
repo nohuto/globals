@@ -1,0 +1,4 @@
+// Type: wchar_t[4]
+unsigned char szNull[0x8] = {
+    0x00, 0x00, 0x0D
+};

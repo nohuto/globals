@@ -1,0 +1,2 @@
+// Type: _FAST_MUTEX
+unsigned char EtwpProviderTraitsUmMutex[0x38] = {};

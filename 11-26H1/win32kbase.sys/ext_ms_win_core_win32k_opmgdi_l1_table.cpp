@@ -1,0 +1,1 @@
+__int64 (__fastcall *ext_ms_win_core_win32k_opmgdi_l1_table)(volatile void *Source, volatile void *Destination) = reinterpret_cast<decltype(ext_ms_win_core_win32k_opmgdi_l1_table)>(0x00000001400CC600); // 5369546240

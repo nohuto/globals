@@ -1,0 +1,6 @@
+// Symbol: ?PriorityByMemoryCondition@?1??SmStGetDesiredStoreWorkerPriority@?$SMKM_STORE@USM_TRAITS@@@@SAJPEAU2@@Z@4PAJA
+// Type: _DWORD[6]
+unsigned char _PriorityByMemoryCondition__1__SmStGetDesiredStoreWorkerPriority___SMKM_STORE_USM_TRAITS____SAJPEAU2__Z_4PAJA[0x18] = {
+    0x12, 0x00, 0x00, 0x00, 0x12, 0x00, 0x00, 0x00, 0x0A, 0x00, 0x00, 0x00,
+    0x08, 0x00, 0x00, 0x00, 0xFF, 0xFF, 0xFF, 0xFF
+};

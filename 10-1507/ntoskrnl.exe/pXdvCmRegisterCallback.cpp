@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvCmRegisterCallback)(PEX_CALLBACK_FUNCTION Function, PVOID Context, PLARGE_INTEGER Cookie) = reinterpret_cast<decltype(pXdvCmRegisterCallback)>(0x00000001405BDDBC); // 5374729660

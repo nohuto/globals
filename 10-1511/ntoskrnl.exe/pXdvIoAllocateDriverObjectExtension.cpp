@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoAllocateDriverObjectExtension)(PDRIVER_OBJECT DriverObject, PVOID ClientIdentificationAddress, ULONG DriverObjectExtensionSize, PVOID *DriverObjectExtension) = reinterpret_cast<decltype(pXdvIoAllocateDriverObjectExtension)>(0x00000001400F29D8); // 5369702872

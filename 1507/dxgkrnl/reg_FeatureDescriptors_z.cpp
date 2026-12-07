@@ -1,2 +1,0 @@
-// RVA 0x457B0, .rdata
-unsigned char reg_FeatureDescriptors_z = 0x30; // 48

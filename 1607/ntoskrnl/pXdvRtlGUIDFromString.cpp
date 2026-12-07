@@ -1,2 +1,0 @@
-// RVA 0x7583C0, PAGEVRFD
-__int64 pXdvRtlGUIDFromString = 0x0000000000000000; // 0

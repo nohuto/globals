@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwAllocateVirtualMemory)(HANDLE ProcessHandle, PVOID *BaseAddress, ULONG_PTR ZeroBits, PSIZE_T RegionSize, ULONG AllocationType, ULONG Protect) = reinterpret_cast<decltype(pXdvZwAllocateVirtualMemory)>(0x0000000140150920); // 5370087712

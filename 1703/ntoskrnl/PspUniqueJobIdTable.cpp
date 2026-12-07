@@ -1,2 +1,0 @@
-// RVA 0x7AC138, PAGEDATA
-__int64 PspUniqueJobIdTable = 0x0000000000000000; // 0

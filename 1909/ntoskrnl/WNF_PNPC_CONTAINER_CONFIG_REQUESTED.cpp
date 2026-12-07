@@ -1,2 +1,0 @@
-// RVA 0x3770F8, .rdata
-unsigned char WNF_PNPC_CONTAINER_CONFIG_REQUESTED = 0x75; // 117

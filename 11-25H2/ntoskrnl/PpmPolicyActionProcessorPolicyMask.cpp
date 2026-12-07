@@ -1,5 +1,0 @@
-// RVA 0x1A158, .rdata
-// Type: __int128
-unsigned char PpmPolicyActionProcessorPolicyMask[0x10] = {
-    0x00, 0x07, 0x00, 0x00, 0x1C
-};

@@ -1,2 +1,0 @@
-// RVA 0x7B7B0, .rdata
-unsigned char WNF_SRUM_SCREENONSTUDY_SESSION = 0x75; // 117

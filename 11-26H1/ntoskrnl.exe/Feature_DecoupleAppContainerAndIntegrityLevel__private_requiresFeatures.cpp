@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_DecoupleAppContainerAndIntegrityLevel__private_requiresFeatures = reinterpret_cast<decltype(Feature_DecoupleAppContainerAndIntegrityLevel__private_requiresFeatures)>(0x00000001400E5C10); // 5369650192

@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwWaitForMultipleObjects)(ULONG Count, HANDLE Object[], WAIT_TYPE WaitType, BOOLEAN Alertable, PLARGE_INTEGER Time) = reinterpret_cast<decltype(pXdvZwWaitForMultipleObjects)>(0x000000014017FB50); // 5370280784

@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_Dxgkrnl_Fix_GdoCleanupLockOrder__private_requiresFeatures = reinterpret_cast<decltype(Feature_Dxgkrnl_Fix_GdoCleanupLockOrder__private_requiresFeatures)>(0x0000000140166D80); // 5370178944

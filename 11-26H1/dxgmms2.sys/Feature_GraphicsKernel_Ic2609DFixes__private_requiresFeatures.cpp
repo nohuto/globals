@@ -1,0 +1,1 @@
+int **Feature_GraphicsKernel_Ic2609DFixes__private_requiresFeatures = reinterpret_cast<decltype(Feature_GraphicsKernel_Ic2609DFixes__private_requiresFeatures)>(0x000000014008B0E0); // 5369278688

@@ -1,0 +1,4 @@
+// Type: int[]
+unsigned char PpmCheckRegistered[0x4] = {
+    0x01, 0x00, 0x14
+};

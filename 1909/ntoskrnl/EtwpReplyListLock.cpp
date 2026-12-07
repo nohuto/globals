@@ -1,2 +1,0 @@
-// RVA 0x4325C0, .data
-ULONG_PTR EtwpReplyListLock = 0x0000000000000000; // 0

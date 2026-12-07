@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwRequestWaitReplyPort)(HANDLE PortHandle, PPORT_MESSAGE LpcReply, PPORT_MESSAGE LpcRequest) = reinterpret_cast<decltype(pXdvZwRequestWaitReplyPort)>(0x000000014017F430); // 5370278960

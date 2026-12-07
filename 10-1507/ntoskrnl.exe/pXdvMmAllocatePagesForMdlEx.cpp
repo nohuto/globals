@@ -1,0 +1,1 @@
+PMDL (__stdcall *pXdvMmAllocatePagesForMdlEx)(PHYSICAL_ADDRESS LowAddress, PHYSICAL_ADDRESS HighAddress, PHYSICAL_ADDRESS SkipBytes, SIZE_T TotalBytes, MEMORY_CACHING_TYPE CacheType, ULONG Flags) = reinterpret_cast<decltype(pXdvMmAllocatePagesForMdlEx)>(0x0000000140076D2C); // 5369195820

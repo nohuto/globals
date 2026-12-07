@@ -1,2 +1,0 @@
-// RVA 0xE66658, .data
-unsigned char Kd_RPCPROXY_Mask = 0x00; // 0

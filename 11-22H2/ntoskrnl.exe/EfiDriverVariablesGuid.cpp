@@ -1,0 +1,1 @@
+__int64 EfiDriverVariablesGuid = 0x11D293CA8BE4DF61; // 1284251341893721953

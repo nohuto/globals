@@ -1,0 +1,1 @@
+int **Feature_I2CInterface_AtomicTransactions__private_requiresFeatures = reinterpret_cast<decltype(Feature_I2CInterface_AtomicTransactions__private_requiresFeatures)>(0x0000000140166AE0); // 5370178272

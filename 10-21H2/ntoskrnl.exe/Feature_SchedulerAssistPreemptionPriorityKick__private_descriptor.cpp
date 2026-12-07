@@ -1,0 +1,1 @@
+int *Feature_SchedulerAssistPreemptionPriorityKick__private_descriptor = reinterpret_cast<decltype(Feature_SchedulerAssistPreemptionPriorityKick__private_descriptor)>(0x0000000140CDB5E0); // 5382190560

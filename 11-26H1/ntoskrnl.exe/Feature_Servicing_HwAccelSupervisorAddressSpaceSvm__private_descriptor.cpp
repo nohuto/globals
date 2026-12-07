@@ -1,0 +1,1 @@
+int *Feature_Servicing_HwAccelSupervisorAddressSpaceSvm__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_HwAccelSupervisorAddressSpaceSvm__private_descriptor)>(0x0000000140FBF558); // 5385221464

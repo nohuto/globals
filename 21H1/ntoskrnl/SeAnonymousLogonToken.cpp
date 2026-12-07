@@ -1,2 +1,0 @@
-// RVA 0xD2DBD0, PAGEDATA
-__int64 SeAnonymousLogonToken = 0x0000000000000000; // 0

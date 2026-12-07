@@ -1,2 +1,0 @@
-// RVA 0xC9808, .rdata
-unsigned char WNF_DX_RENDER_ADAPTER_PAIRING_CHANGED = 0x35; // 53

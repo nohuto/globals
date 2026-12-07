@@ -1,0 +1,1 @@
+_UNKNOWN *Feature_ExternalBrightness__private_descriptor = reinterpret_cast<decltype(Feature_ExternalBrightness__private_descriptor)>(0x00000001402AFEB0); // 5371526832

@@ -1,2 +1,0 @@
-// RVA 0x9C8E18, PAGEVRFD
-__int64 pXdvIoGetInitialStack = 0x0000000000000000; // 0

@@ -1,2 +1,0 @@
-// RVA 0xD55A60, INITDATA
-__int64 MxFreeDescriptor = 0x0000000000000000; // 0

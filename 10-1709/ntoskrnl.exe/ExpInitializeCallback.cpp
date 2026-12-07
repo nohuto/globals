@@ -1,0 +1,4 @@
+// Type: __int64[]
+unsigned char ExpInitializeCallback[0x8] = {
+    0xF8, 0xE0, 0x35, 0x40, 0x01
+};

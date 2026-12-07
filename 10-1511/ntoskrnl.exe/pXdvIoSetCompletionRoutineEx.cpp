@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoSetCompletionRoutineEx)(PDEVICE_OBJECT DeviceObject, PIRP Irp, PIO_COMPLETION_ROUTINE CompletionRoutine, PVOID Context, BOOLEAN InvokeOnSuccess, BOOLEAN InvokeOnError, BOOLEAN InvokeOnCancel) = reinterpret_cast<decltype(pXdvIoSetCompletionRoutineEx)>(0x00000001400ECCF4); // 5369679092

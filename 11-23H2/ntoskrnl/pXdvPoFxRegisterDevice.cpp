@@ -1,2 +1,0 @@
-// RVA 0xD717B0, PAGEVRFD
-__int64 pXdvPoFxRegisterDevice = 0x0000000000000000; // 0

@@ -1,2 +1,0 @@
-// RVA 0x4F2DD0, .data
-unsigned char Feature_BamQosGrouping__private_propertyCache = 0x00; // 0

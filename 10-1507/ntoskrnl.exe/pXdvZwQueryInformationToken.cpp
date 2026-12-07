@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwQueryInformationToken)(HANDLE TokenHandle, TOKEN_INFORMATION_CLASS TokenInformationClass, PVOID TokenInformation, ULONG TokenInformationLength, PULONG ReturnLength) = reinterpret_cast<decltype(pXdvZwQueryInformationToken)>(0x000000014017F410); // 5370278928

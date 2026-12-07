@@ -1,2 +1,0 @@
-// RVA 0xFC01B0, .data
-ULONG_PTR HalpIommuList = 0x0000000000000000; // 0

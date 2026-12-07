@@ -1,0 +1,1 @@
+_UNKNOWN *Feature_TouchpadGestureImprovementsWave2__private_descriptor = reinterpret_cast<decltype(Feature_TouchpadGestureImprovementsWave2__private_descriptor)>(0x00000001402B1978); // 5371533688

@@ -1,0 +1,1 @@
+int *Feature_DriverSetup_ReofferFingerprinting_v2__private_descriptor = reinterpret_cast<decltype(Feature_DriverSetup_ReofferFingerprinting_v2__private_descriptor)>(0x00000001801D9F70); // 6444392304

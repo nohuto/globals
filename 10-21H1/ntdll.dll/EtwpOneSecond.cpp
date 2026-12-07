@@ -1,0 +1,1 @@
+__int64 EtwpOneSecond = 0xFFFFFFFFFF676980; // -10000000

@@ -1,2 +1,0 @@
-// RVA 0xC1DD00, .data
-ULONG_PTR MuiMutex = 0x0000000000000000; // 0

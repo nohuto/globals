@@ -1,0 +1,1 @@
+unsigned long long Feature_Servicing_AdapterFeatureQueryCache__private_requiresFeatures = 0x0000000140167368; // 5370180456

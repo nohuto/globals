@@ -1,0 +1,1 @@
+int *Feature_Servicing_FixC26837UmpdVolatileRead__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_FixC26837UmpdVolatileRead__private_descriptor)>(0x00000001403B1B38); // 5372582712

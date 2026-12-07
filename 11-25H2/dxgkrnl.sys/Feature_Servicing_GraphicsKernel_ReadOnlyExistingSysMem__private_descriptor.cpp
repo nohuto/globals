@@ -1,0 +1,1 @@
+int *Feature_Servicing_GraphicsKernel_ReadOnlyExistingSysMem__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_GraphicsKernel_ReadOnlyExistingSysMem__private_descriptor)>(0x000000014016DE08); // 5370207752

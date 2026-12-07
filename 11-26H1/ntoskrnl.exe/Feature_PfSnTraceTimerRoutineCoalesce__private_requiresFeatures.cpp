@@ -1,0 +1,1 @@
+int **Feature_PfSnTraceTimerRoutineCoalesce__private_requiresFeatures = reinterpret_cast<decltype(Feature_PfSnTraceTimerRoutineCoalesce__private_requiresFeatures)>(0x00000001400E4080); // 5369643136

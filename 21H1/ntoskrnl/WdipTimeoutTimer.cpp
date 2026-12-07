@@ -1,2 +1,0 @@
-// RVA 0xC1A180, .data
-ULONG_PTR WdipTimeoutTimer = 0x0000000000000000; // 0

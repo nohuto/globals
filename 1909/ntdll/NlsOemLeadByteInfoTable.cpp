@@ -1,2 +1,0 @@
-// RVA 0x1640E0, .data
-__int16 NlsOemLeadByteInfoTable = 0x0000; // 0

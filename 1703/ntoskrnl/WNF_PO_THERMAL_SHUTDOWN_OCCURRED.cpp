@@ -1,2 +1,0 @@
-// RVA 0x2B0438, .rdata
-unsigned char WNF_PO_THERMAL_SHUTDOWN_OCCURRED = 0x75; // 117

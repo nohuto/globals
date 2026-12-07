@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvNtReadFile)(HANDLE FileHandle, HANDLE Event, PIO_APC_ROUTINE ApcRoutine, PVOID ApcContext, PIO_STATUS_BLOCK IoStatusBlock, PVOID Buffer, ULONG Length, PLARGE_INTEGER ByteOffset, PULONG Key) = reinterpret_cast<decltype(pXdvNtReadFile)>(0x000000014048EFE0); // 5373489120

@@ -1,0 +1,1 @@
+int **Feature_HdrBrightnessPolicy__private_requiresFeatures = reinterpret_cast<decltype(Feature_HdrBrightnessPolicy__private_requiresFeatures)>(0x0000000140167850); // 5370181712

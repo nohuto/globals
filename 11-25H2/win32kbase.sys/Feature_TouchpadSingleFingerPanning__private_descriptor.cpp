@@ -1,0 +1,1 @@
+int *Feature_TouchpadSingleFingerPanning__private_descriptor = reinterpret_cast<decltype(Feature_TouchpadSingleFingerPanning__private_descriptor)>(0x00000001402B1848); // 5371533384

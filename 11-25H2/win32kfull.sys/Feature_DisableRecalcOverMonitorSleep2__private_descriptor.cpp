@@ -1,0 +1,1 @@
+int *Feature_DisableRecalcOverMonitorSleep2__private_descriptor = reinterpret_cast<decltype(Feature_DisableRecalcOverMonitorSleep2__private_descriptor)>(0x00000001403C0C98); // 5372644504

@@ -1,2 +1,0 @@
-// RVA 0x39A10, .rdata
-unsigned char EventMigrateAllocation = 0x30; // 48

@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_PreserveActiveHklInDesktopSwitching__private_requiresFeatures = reinterpret_cast<decltype(Feature_PreserveActiveHklInDesktopSwitching__private_requiresFeatures)>(0x00000001403B7CC8); // 5372607688

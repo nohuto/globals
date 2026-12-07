@@ -1,0 +1,1 @@
+int **Feature_BaseOS_BugFixes_62417779__private_requiresFeatures = reinterpret_cast<decltype(Feature_BaseOS_BugFixes_62417779__private_requiresFeatures)>(0x00000001400E3168); // 5369639272

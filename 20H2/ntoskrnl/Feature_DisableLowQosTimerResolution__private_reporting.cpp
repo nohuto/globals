@@ -1,2 +1,0 @@
-// RVA 0xCF4380, .data
-unsigned char Feature_DisableLowQosTimerResolution__private_reporting = 0x00; // 0

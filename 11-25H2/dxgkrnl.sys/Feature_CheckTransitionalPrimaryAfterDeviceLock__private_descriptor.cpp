@@ -1,0 +1,1 @@
+int *Feature_CheckTransitionalPrimaryAfterDeviceLock__private_descriptor = reinterpret_cast<decltype(Feature_CheckTransitionalPrimaryAfterDeviceLock__private_descriptor)>(0x000000014016D9C0); // 5370206656

@@ -1,0 +1,1 @@
+int *Feature_CET_User_AMD_Canonicalize_Perf_Fix__private_descriptor = reinterpret_cast<decltype(Feature_CET_User_AMD_Canonicalize_Perf_Fix__private_descriptor)>(0x0000000140FBF218); // 5385220632

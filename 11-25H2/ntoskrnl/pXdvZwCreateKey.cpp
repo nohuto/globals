@@ -1,2 +1,0 @@
-// RVA 0xFFD028, PAGEVRFD
-__int64 pXdvZwCreateKey = 0x0000000000000000; // 0

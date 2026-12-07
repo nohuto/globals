@@ -1,2 +1,0 @@
-// RVA 0x79A294, INIT
-int __ts_1 = 0xFFFFD230; // -11728

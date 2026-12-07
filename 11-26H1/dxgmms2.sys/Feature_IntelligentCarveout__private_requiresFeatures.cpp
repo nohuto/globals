@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_IntelligentCarveout__private_requiresFeatures = reinterpret_cast<decltype(Feature_IntelligentCarveout__private_requiresFeatures)>(0x000000014008B498); // 5369279640

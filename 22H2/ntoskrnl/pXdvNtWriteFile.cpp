@@ -1,2 +1,0 @@
-// RVA 0xD4A628, PAGEVRFD
-__int64 pXdvNtWriteFile = 0x0000000000000000; // 0

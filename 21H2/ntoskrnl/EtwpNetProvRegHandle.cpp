@@ -1,2 +1,0 @@
-// RVA 0xC19B78, .data
-REGHANDLE EtwpNetProvRegHandle = 0x0000000000000000; // 0

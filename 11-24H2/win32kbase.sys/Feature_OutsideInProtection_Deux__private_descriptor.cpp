@@ -1,0 +1,1 @@
+_UNKNOWN *Feature_OutsideInProtection_Deux__private_descriptor = reinterpret_cast<decltype(Feature_OutsideInProtection_Deux__private_descriptor)>(0x00000001402B09B0); // 5371529648

@@ -1,2 +1,0 @@
-// RVA 0xC24638, .data
-ULONG_PTR PopFxPluginLock = 0x0000000000000000; // 0

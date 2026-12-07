@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwOpenProcess)(PHANDLE ProcessHandle, ACCESS_MASK DesiredAccess, POBJECT_ATTRIBUTES ObjectAttributes, PCLIENT_ID ClientId) = reinterpret_cast<decltype(pXdvZwOpenProcess)>(0x000000014017F4B0); // 5370279088

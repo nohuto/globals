@@ -1,2 +1,0 @@
-// RVA 0x804458, PAGEVRFD
-__int64 pXdvMmMapIoSpace = 0x0000000000000000; // 0

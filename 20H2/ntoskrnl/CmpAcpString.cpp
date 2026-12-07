@@ -1,2 +1,0 @@
-// RVA 0xA9BD38, INIT
-__int64 CmpAcpString = 0x0000000000080006; // 524294

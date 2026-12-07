@@ -1,2 +1,0 @@
-// RVA 0x4369F0, .data
-ULONG_PTR PspSiloMonitorLock = 0x0000000000000000; // 0

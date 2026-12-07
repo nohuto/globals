@@ -1,2 +1,0 @@
-// RVA 0x20EC70, .rdata
-unsigned char KeyMapping = 0x19; // 25

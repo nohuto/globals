@@ -1,2 +1,0 @@
-// RVA 0xD4A940, PAGEVRFD
-__int64 pXdvZwLoadDriver = 0x0000000000000000; // 0

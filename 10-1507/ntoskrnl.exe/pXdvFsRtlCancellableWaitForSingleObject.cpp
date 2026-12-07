@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvFsRtlCancellableWaitForSingleObject)(PVOID Object, PLARGE_INTEGER Timeout, PIRP Irp) = reinterpret_cast<decltype(pXdvFsRtlCancellableWaitForSingleObject)>(0x000000014051D328); // 5374071592

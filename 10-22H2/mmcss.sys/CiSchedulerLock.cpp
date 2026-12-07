@@ -1,0 +1,1 @@
+KSPIN_LOCK CiSchedulerLock = 0x0000000000000000; // 0

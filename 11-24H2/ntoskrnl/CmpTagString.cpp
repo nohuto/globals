@@ -1,2 +1,0 @@
-// RVA 0xC73CD0, INIT
-__int64 CmpTagString = 0x0000000000080006; // 524294

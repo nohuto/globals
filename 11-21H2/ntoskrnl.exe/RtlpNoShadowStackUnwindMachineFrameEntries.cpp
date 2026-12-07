@@ -1,0 +1,1 @@
+__int64 (__fastcall *RtlpNoShadowStackUnwindMachineFrameEntries)(int, int, int, int, int, int, int, __int64) = reinterpret_cast<decltype(RtlpNoShadowStackUnwindMachineFrameEntries)>(0x00000001404205D0); // 5373035984

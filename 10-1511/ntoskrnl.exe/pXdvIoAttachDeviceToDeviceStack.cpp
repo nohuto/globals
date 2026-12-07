@@ -1,0 +1,1 @@
+PDEVICE_OBJECT (__stdcall *pXdvIoAttachDeviceToDeviceStack)(PDEVICE_OBJECT SourceDevice, PDEVICE_OBJECT TargetDevice) = reinterpret_cast<decltype(pXdvIoAttachDeviceToDeviceStack)>(0x000000014012638C); // 5369914252

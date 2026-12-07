@@ -1,3 +1,0 @@
-// RVA 0x323D48, .data
-// Symbol: ?ghsemEUDC2@@3PEAUHSEMAPHORE__@@EA
-HSEMAPHORE _ghsemEUDC2__3PEAUHSEMAPHORE____EA = reinterpret_cast<decltype(_ghsemEUDC2__3PEAUHSEMAPHORE____EA)>(0x0000000000000000); // 0

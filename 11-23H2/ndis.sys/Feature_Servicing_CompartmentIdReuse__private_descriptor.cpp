@@ -1,0 +1,1 @@
+int *Feature_Servicing_CompartmentIdReuse__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_CompartmentIdReuse__private_descriptor)>(0x00000001C00F5BC8); // 7517199304

@@ -1,0 +1,1 @@
+int *Feature_MipiDsi2__private_descriptor = reinterpret_cast<decltype(Feature_MipiDsi2__private_descriptor)>(0x000000014016DC80); // 5370207360

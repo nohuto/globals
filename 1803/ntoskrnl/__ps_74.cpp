@@ -1,2 +1,0 @@
-// RVA 0x87C12C, INIT
-int __ps_74 = 0xFFFFE000; // -8192

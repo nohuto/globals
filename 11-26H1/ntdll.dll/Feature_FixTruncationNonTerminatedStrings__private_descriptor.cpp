@@ -1,0 +1,1 @@
+int *Feature_FixTruncationNonTerminatedStrings__private_descriptor = reinterpret_cast<decltype(Feature_FixTruncationNonTerminatedStrings__private_descriptor)>(0x00000001801CAF50); // 6444330832

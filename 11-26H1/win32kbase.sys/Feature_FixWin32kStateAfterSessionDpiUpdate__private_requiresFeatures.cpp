@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_FixWin32kStateAfterSessionDpiUpdate__private_requiresFeatures = reinterpret_cast<decltype(Feature_FixWin32kStateAfterSessionDpiUpdate__private_requiresFeatures)>(0x00000001402A9BF8); // 5371501560

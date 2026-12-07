@@ -1,0 +1,1 @@
+int *Feature_Servicing_Dxgk_OpenResourceHandleLeak__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_Dxgk_OpenResourceHandleLeak__private_descriptor)>(0x000000014016BE18); // 5370199576

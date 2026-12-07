@@ -1,2 +1,0 @@
-// RVA 0xFD9F50, PAGEDATA
-__int64 SeLocalServicePublicSd = 0x0000000000000000; // 0

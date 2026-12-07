@@ -1,0 +1,1 @@
+int *Feature_PackagedComElevationSupport_v2__private_descriptor = reinterpret_cast<decltype(Feature_PackagedComElevationSupport_v2__private_descriptor)>(0x00000001403BFE50); // 5372640848

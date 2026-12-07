@@ -1,2 +1,0 @@
-// RVA 0x73B0, .data
-__int64 pfnEtwRegisterClassicProvider = 0x0000000000000000; // 0

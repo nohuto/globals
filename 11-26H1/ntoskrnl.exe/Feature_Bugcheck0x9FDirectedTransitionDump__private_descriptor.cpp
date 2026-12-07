@@ -1,0 +1,1 @@
+int *Feature_Bugcheck0x9FDirectedTransitionDump__private_descriptor = reinterpret_cast<decltype(Feature_Bugcheck0x9FDirectedTransitionDump__private_descriptor)>(0x0000000140FBF048); // 5385220168

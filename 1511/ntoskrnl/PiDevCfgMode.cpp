@@ -1,2 +1,0 @@
-// RVA 0x6FB05C, PAGEDATA
-int PiDevCfgMode = 0x00000003; // 3

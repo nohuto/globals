@@ -1,0 +1,1 @@
+int **Feature_Usb4_DynamicTargets__private_requiresFeatures = reinterpret_cast<decltype(Feature_Usb4_DynamicTargets__private_requiresFeatures)>(0x0000000140167638); // 5370181176

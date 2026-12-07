@@ -1,0 +1,1 @@
+int *Feature_ExclusiveEngineAccess_PairedAdapterFix__private_descriptor = reinterpret_cast<decltype(Feature_ExclusiveEngineAccess_PairedAdapterFix__private_descriptor)>(0x000000014016DA80); // 5370206848

@@ -1,2 +1,0 @@
-// RVA 0x758F50, PAGEVRFD
-__int64 pXdvIoStartNextPacket = 0x0000000000000000; // 0

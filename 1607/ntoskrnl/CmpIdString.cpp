@@ -1,2 +1,0 @@
-// RVA 0x7D66F0, INIT
-__int64 CmpIdString = 0x0000000000060004; // 393220

@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwCreateTimer)(PHANDLE TimerHandle, ACCESS_MASK DesiredAccess, POBJECT_ATTRIBUTES ObjectAttributes, TIMER_TYPE TimerType) = reinterpret_cast<decltype(pXdvZwCreateTimer)>(0x0000000140180670); // 5370283632

@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_ForceConnectionDetectionOnDcToAc__private_requiresFeatures = reinterpret_cast<decltype(Feature_ForceConnectionDetectionOnDcToAc__private_requiresFeatures)>(0x0000000140166CD0); // 5370178768

@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoSetPartitionInformationEx)(PDEVICE_OBJECT DeviceObject, ULONG PartitionNumber, struct _SET_PARTITION_INFORMATION_EX *PartitionInfo) = reinterpret_cast<decltype(pXdvIoSetPartitionInformationEx)>(0x000000014055FB64); // 5374344036

@@ -1,2 +1,0 @@
-// RVA 0xD4AE90, PAGEVRFD
-__int64 pXdvHalExamineMBR = 0x0000000000000000; // 0

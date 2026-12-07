@@ -1,0 +1,1 @@
+int *Feature_DDisplayPreserveVidpn__private_descriptor = reinterpret_cast<decltype(Feature_DDisplayPreserveVidpn__private_descriptor)>(0x000000014016DB98); // 5370207128

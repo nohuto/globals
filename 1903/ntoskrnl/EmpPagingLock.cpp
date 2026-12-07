@@ -1,2 +1,0 @@
-// RVA 0x463488, .data
-ULONG_PTR EmpPagingLock = 0x0000000000000000; // 0

@@ -1,0 +1,1 @@
+int *Feature_EnableHostResourceSharing__private_descriptor = reinterpret_cast<decltype(Feature_EnableHostResourceSharing__private_descriptor)>(0x000000014016D930); // 5370206512

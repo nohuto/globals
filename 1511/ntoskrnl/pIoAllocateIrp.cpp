@@ -1,2 +1,0 @@
-// RVA 0x3822C8, ALMOSTRO
-__int64 pIoAllocateIrp = 0x0000000000000000; // 0

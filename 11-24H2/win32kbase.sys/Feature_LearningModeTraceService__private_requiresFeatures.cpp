@@ -1,0 +1,1 @@
+int **Feature_LearningModeTraceService__private_requiresFeatures = reinterpret_cast<decltype(Feature_LearningModeTraceService__private_requiresFeatures)>(0x00000001402AA888); // 5371504776

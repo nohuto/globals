@@ -1,2 +1,0 @@
-// RVA 0x445B20, .data
-ULONG_PTR ObpRemoveObjectDpc = 0x0000000000000000; // 0

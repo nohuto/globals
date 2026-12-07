@@ -1,0 +1,1 @@
+int *Feature_DCompUnregistrationBatchAllocCheck__private_descriptor = reinterpret_cast<decltype(Feature_DCompUnregistrationBatchAllocCheck__private_descriptor)>(0x00000001402B1BB0); // 5371534256

@@ -1,0 +1,1 @@
+int *Feature_FixCleanCCDDataBaseRace__private_descriptor = reinterpret_cast<decltype(Feature_FixCleanCCDDataBaseRace__private_descriptor)>(0x000000014016DB60); // 5370207072

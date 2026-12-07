@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvNtLockFile)(HANDLE FileHandle, HANDLE Event, PIO_APC_ROUTINE ApcRoutine, PVOID ApcContext, PIO_STATUS_BLOCK IoStatusBlock, PLARGE_INTEGER ByteOffset, PLARGE_INTEGER Length, ULONG Key, BOOLEAN FailImmediately, BOOLEAN ExclusiveLock) = reinterpret_cast<decltype(pXdvNtLockFile)>(0x000000014048F14C); // 5373489484

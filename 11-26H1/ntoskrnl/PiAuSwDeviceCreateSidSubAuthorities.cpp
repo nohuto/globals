@@ -1,5 +1,0 @@
-// RVA 0x2E270, .rdata
-// Type: char[4]
-unsigned char PiAuSwDeviceCreateSidSubAuthorities[0x4] = {
-    0x06
-};

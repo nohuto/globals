@@ -1,2 +1,0 @@
-// RVA 0x3E4378, ALMOSTRO
-int KiLastBranchTOSMSR = 0x00000000; // 0

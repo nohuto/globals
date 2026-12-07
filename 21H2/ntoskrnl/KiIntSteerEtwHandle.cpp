@@ -1,2 +1,0 @@
-// RVA 0xCECC48, .data
-ULONGLONG KiIntSteerEtwHandle = 0x0000000000000000; // 0

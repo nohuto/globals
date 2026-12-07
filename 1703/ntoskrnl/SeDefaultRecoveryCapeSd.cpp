@@ -1,2 +1,0 @@
-// RVA 0x7ACCD8, PAGEDATA
-__int64 SeDefaultRecoveryCapeSd = 0x0000000000000000; // 0

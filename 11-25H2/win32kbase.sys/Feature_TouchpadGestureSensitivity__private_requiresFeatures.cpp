@@ -1,0 +1,1 @@
+int **Feature_TouchpadGestureSensitivity__private_requiresFeatures = reinterpret_cast<decltype(Feature_TouchpadGestureSensitivity__private_requiresFeatures)>(0x00000001402AAF48); // 5371506504

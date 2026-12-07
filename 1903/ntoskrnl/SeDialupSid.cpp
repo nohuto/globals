@@ -1,2 +1,0 @@
-// RVA 0x9AE8A8, PAGEDATA
-__int64 SeDialupSid = 0x0000000000000000; // 0

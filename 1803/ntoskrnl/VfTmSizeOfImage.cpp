@@ -1,2 +1,0 @@
-// RVA 0x842134, PAGEVRFB
-int VfTmSizeOfImage = 0x00000000; // 0

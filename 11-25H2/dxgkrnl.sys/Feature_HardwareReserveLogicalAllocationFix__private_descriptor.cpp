@@ -1,0 +1,1 @@
+int *Feature_HardwareReserveLogicalAllocationFix__private_descriptor = reinterpret_cast<decltype(Feature_HardwareReserveLogicalAllocationFix__private_descriptor)>(0x000000014016DAD8); // 5370206936

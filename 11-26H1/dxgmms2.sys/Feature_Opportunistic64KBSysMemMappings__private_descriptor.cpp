@@ -1,0 +1,1 @@
+int *Feature_Opportunistic64KBSysMemMappings__private_descriptor = reinterpret_cast<decltype(Feature_Opportunistic64KBSysMemMappings__private_descriptor)>(0x000000014008CD08); // 5369285896

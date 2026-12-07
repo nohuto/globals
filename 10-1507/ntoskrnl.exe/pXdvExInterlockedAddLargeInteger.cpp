@@ -1,0 +1,1 @@
+LARGE_INTEGER (__stdcall *pXdvExInterlockedAddLargeInteger)(PLARGE_INTEGER Addend, LARGE_INTEGER Increment, PKSPIN_LOCK Lock) = reinterpret_cast<decltype(pXdvExInterlockedAddLargeInteger)>(0x000000014012F2BC); // 5369950908

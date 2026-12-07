@@ -1,0 +1,1 @@
+ULONG_PTR KeFeatureBits2 = 0x0000000000000000; // 0

@@ -1,0 +1,1 @@
+int *Feature_SdbValidateRootTagsOnOpen__private_descriptor = reinterpret_cast<decltype(Feature_SdbValidateRootTagsOnOpen__private_descriptor)>(0x0000000140FBF7E8); // 5385222120

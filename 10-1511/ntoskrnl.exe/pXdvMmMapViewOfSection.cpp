@@ -1,0 +1,1 @@
+__int64 (*pXdvMmMapViewOfSection)(__int64, struct _KPROCESS *, unsigned __int64 *, unsigned __int64, unsigned __int64, _QWORD *, size_t *, int, unsigned int, unsigned int, ...) = reinterpret_cast<decltype(pXdvMmMapViewOfSection)>(0x00000001404644F4); // 5373314292

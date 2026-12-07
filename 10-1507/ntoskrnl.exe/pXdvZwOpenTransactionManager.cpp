@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwOpenTransactionManager)(PHANDLE TmHandle, ACCESS_MASK DesiredAccess, POBJECT_ATTRIBUTES ObjectAttributes, PUNICODE_STRING LogFileName, LPGUID TmIdentity, ULONG OpenOptions) = reinterpret_cast<decltype(pXdvZwOpenTransactionManager)>(0x0000000140181370); // 5370286960

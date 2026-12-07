@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoInitializeTimer)(PDEVICE_OBJECT DeviceObject, PIO_TIMER_ROUTINE TimerRoutine, PVOID Context) = reinterpret_cast<decltype(pXdvIoInitializeTimer)>(0x00000001405C6818); // 5374765080

@@ -1,2 +1,0 @@
-// RVA 0xE3DC0, .data
-KSPIN_LOCK g_AssertSpinLock = 0x0000000000000000; // 0

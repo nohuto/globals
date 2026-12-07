@@ -1,2 +1,0 @@
-// RVA 0xD478A0, PAGEVRFD
-__int64 pXdvZwFsControlFile = 0x0000000000000000; // 0

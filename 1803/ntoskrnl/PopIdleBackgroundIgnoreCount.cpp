@@ -1,2 +1,0 @@
-// RVA 0x3AB980, .data
-int PopIdleBackgroundIgnoreCount = 0x00000000; // 0

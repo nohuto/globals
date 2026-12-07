@@ -1,0 +1,1 @@
+int *Feature_DesktopHeapAllocFailDetails__private_descriptor = reinterpret_cast<decltype(Feature_DesktopHeapAllocFailDetails__private_descriptor)>(0x00000001403B1828); // 5372581928

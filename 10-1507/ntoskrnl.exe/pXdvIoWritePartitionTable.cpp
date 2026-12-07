@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoWritePartitionTable)(PDEVICE_OBJECT DeviceObject, ULONG SectorSize, ULONG SectorsPerTrack, ULONG NumberOfHeads, struct _DRIVE_LAYOUT_INFORMATION *PartitionBuffer) = reinterpret_cast<decltype(pXdvIoWritePartitionTable)>(0x000000014066ED20); // 5375454496

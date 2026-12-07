@@ -1,2 +1,0 @@
-// RVA 0x395F28, .rdata
-unsigned char THREATINT_PROTECTVM_LOCAL_KERNEL_CALLER = 0x1B; // 27

@@ -1,2 +1,0 @@
-// RVA 0x986CC8, PAGEVRFD
-__int64 pXdvExReleaseFastMutex = 0x0000000000000000; // 0

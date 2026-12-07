@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwProtectVirtualMemory)(HANDLE ProcessHandle, PVOID *BaseAddress, SIZE_T *NumberOfBytesToProtect, ULONG NewAccessProtection, PULONG OldAccessProtection) = reinterpret_cast<decltype(pXdvZwProtectVirtualMemory)>(0x000000014017F9F0); // 5370280432

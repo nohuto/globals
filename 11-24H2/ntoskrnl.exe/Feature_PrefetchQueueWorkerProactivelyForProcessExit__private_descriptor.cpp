@@ -1,0 +1,1 @@
+int *Feature_PrefetchQueueWorkerProactivelyForProcessExit__private_descriptor = reinterpret_cast<decltype(Feature_PrefetchQueueWorkerProactivelyForProcessExit__private_descriptor)>(0x0000000140FC4DE8); // 5385244136

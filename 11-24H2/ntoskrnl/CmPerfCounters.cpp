@@ -1,2 +1,0 @@
-// RVA 0xFDA420, PAGEDATA
-__int64 CmPerfCounters = 0x0000000000000000; // 0

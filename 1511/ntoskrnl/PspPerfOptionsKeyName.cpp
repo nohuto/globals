@@ -1,2 +1,0 @@
-// RVA 0x6A1FA0, PAGE
-__int64 PspPerfOptionsKeyName = 0x0000000000180016; // 1572886

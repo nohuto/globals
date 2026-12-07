@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwSetSecurityObject)(HANDLE Handle, SECURITY_INFORMATION SecurityInformation, PSECURITY_DESCRIPTOR SecurityDescriptor) = reinterpret_cast<decltype(pXdvZwSetSecurityObject)>(0x00000001401537E0); // 5370099680

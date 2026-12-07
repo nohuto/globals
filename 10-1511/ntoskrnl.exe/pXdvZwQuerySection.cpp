@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwQuerySection)(HANDLE SectionHandle, SECTION_INFORMATION_CLASS SectionInformationClass, PVOID SectionInformation, SIZE_T Length, PSIZE_T ResultLength) = reinterpret_cast<decltype(pXdvZwQuerySection)>(0x0000000140151040); // 5370089536

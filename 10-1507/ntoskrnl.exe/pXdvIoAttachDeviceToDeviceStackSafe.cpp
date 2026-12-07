@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoAttachDeviceToDeviceStackSafe)(PDEVICE_OBJECT SourceDevice, PDEVICE_OBJECT TargetDevice, PDEVICE_OBJECT *AttachedToDeviceObject) = reinterpret_cast<decltype(pXdvIoAttachDeviceToDeviceStackSafe)>(0x000000014013138C); // 5369959308

@@ -1,2 +1,0 @@
-// RVA 0x9AD048, PAGEDATA
-int PiDevCfgFlags = 0x00000000; // 0

@@ -1,0 +1,1 @@
+int *Feature_Servicing_BatteryTestExempt__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_BatteryTestExempt__private_descriptor)>(0x0000000140FBF3A8); // 5385221032

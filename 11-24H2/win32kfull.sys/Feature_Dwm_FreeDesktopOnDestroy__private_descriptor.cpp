@@ -1,0 +1,1 @@
+int *Feature_Dwm_FreeDesktopOnDestroy__private_descriptor = reinterpret_cast<decltype(Feature_Dwm_FreeDesktopOnDestroy__private_descriptor)>(0x00000001403BFC38); // 5372640312

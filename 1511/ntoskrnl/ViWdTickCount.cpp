@@ -1,2 +1,0 @@
-// RVA 0x6E0050, PAGEVRFB
-int ViWdTickCount = 0x00000000; // 0

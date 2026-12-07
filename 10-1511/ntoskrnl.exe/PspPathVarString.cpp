@@ -1,0 +1,1 @@
+__int64 PspPathVarString = 0x00000000000C000A; // 786442

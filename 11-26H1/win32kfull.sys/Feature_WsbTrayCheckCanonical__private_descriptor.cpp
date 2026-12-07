@@ -1,0 +1,1 @@
+int *Feature_WsbTrayCheckCanonical__private_descriptor = reinterpret_cast<decltype(Feature_WsbTrayCheckCanonical__private_descriptor)>(0x00000001403B1748); // 5372581704

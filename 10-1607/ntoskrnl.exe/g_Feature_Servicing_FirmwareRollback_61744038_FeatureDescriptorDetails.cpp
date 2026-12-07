@@ -1,0 +1,1 @@
+_UNKNOWN *g_Feature_Servicing_FirmwareRollback_61744038_FeatureDescriptorDetails = reinterpret_cast<decltype(g_Feature_Servicing_FirmwareRollback_61744038_FeatureDescriptorDetails)>(0x000000014034191C); // 5372123420

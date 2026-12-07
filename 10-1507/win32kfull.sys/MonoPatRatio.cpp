@@ -1,0 +1,4 @@
+// Type: _DWORD[1]
+unsigned char MonoPatRatio[0x4] = {
+    0x78, 0x0A, 0x1D, 0x0A
+};

@@ -1,2 +1,0 @@
-// RVA 0x9873D8, PAGEVRFD
-__int64 pXdvZwLoadKey = 0x0000000000000000; // 0

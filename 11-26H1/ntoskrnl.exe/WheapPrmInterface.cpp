@@ -1,0 +1,1 @@
+unsigned char WheapPrmInterface = 0x00; // 0

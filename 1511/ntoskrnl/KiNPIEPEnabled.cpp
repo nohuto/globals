@@ -1,2 +1,0 @@
-// RVA 0x3823F8, ALMOSTRO
-int KiNPIEPEnabled = 0x00000000; // 0

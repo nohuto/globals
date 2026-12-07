@@ -1,2 +1,0 @@
-// RVA 0xA98F28, INIT
-__int64 CmpFlagsString = 0x00000000000C000A; // 786442

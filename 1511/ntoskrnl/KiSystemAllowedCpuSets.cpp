@@ -1,2 +1,0 @@
-// RVA 0x382800, ALMOSTRO
-__int64 KiSystemAllowedCpuSets = 0x0000000000000000; // 0

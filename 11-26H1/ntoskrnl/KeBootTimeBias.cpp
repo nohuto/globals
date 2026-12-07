@@ -1,2 +1,0 @@
-// RVA 0xFC11A8, ALMOSTRO
-__int64 KeBootTimeBias = 0x0000000000000000; // 0

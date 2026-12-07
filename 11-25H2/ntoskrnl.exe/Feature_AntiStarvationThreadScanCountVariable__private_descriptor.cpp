@@ -1,0 +1,1 @@
+int *Feature_AntiStarvationThreadScanCountVariable__private_descriptor = reinterpret_cast<decltype(Feature_AntiStarvationThreadScanCountVariable__private_descriptor)>(0x0000000140FC4C70); // 5385243760

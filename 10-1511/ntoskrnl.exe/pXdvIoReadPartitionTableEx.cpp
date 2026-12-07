@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoReadPartitionTableEx)(PDEVICE_OBJECT DeviceObject, struct _DRIVE_LAYOUT_INFORMATION_EX **DriveLayout) = reinterpret_cast<decltype(pXdvIoReadPartitionTableEx)>(0x00000001404E8424); // 5373854756

@@ -1,0 +1,1 @@
+PSINGLE_LIST_ENTRY (__stdcall *pXdvExInterlockedPopEntryList)(PSINGLE_LIST_ENTRY ListHead, PKSPIN_LOCK Lock) = reinterpret_cast<decltype(pXdvExInterlockedPopEntryList)>(0x000000014012F6A8); // 5369951912

@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwOpenThread)(PHANDLE ThreadHandle, ACCESS_MASK DesiredAccess, POBJECT_ATTRIBUTES ObjectAttributes, PCLIENT_ID ClientId) = reinterpret_cast<decltype(pXdvZwOpenThread)>(0x0000000140181310); // 5370286864

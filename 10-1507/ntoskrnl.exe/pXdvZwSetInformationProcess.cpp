@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwSetInformationProcess)(HANDLE ProcessHandle, PROCESSINFOCLASS ProcessInformationClass, PVOID ProcessInformation, ULONG ProcessInformationLength) = reinterpret_cast<decltype(pXdvZwSetInformationProcess)>(0x000000014017F370); // 5370278768

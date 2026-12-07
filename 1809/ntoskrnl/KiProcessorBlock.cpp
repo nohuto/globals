@@ -1,2 +1,0 @@
-// RVA 0x543D40, ALMOSTRO
-__int64 KiProcessorBlock = 0x0000000000000000; // 0

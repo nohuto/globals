@@ -1,0 +1,1 @@
+int *Feature_CmFcVersionAwareDescriptorWalk__private_descriptor = reinterpret_cast<decltype(Feature_CmFcVersionAwareDescriptorWalk__private_descriptor)>(0x0000000140FBF5A8); // 5385221544

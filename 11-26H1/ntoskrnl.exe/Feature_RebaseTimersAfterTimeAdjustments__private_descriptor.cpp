@@ -1,0 +1,1 @@
+int *Feature_RebaseTimersAfterTimeAdjustments__private_descriptor = reinterpret_cast<decltype(Feature_RebaseTimersAfterTimeAdjustments__private_descriptor)>(0x0000000140FBEF18); // 5385219864

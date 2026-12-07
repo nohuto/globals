@@ -1,0 +1,1 @@
+int *Feature_Dispdiag_AdvancedColorDiagnosticsLockInversionFix__private_descriptor = reinterpret_cast<decltype(Feature_Dispdiag_AdvancedColorDiagnosticsLockInversionFix__private_descriptor)>(0x000000014016DA38); // 5370206776

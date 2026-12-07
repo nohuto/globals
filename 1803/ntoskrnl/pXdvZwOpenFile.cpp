@@ -1,2 +1,0 @@
-// RVA 0x8747A0, PAGEVRFD
-__int64 pXdvZwOpenFile = 0x0000000000000000; // 0

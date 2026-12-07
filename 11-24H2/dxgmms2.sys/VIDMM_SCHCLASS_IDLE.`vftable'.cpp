@@ -1,0 +1,2 @@
+// Symbol: ??_7VIDMM_SCHCLASS_IDLE@@6B@
+void *___7VIDMM_SCHCLASS_IDLE__6B_ = reinterpret_cast<decltype(___7VIDMM_SCHCLASS_IDLE__6B_)>(0x00000001400A7180); // 5369393536

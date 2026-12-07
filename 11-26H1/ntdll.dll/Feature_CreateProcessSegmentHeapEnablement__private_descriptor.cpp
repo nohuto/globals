@@ -1,0 +1,1 @@
+int *Feature_CreateProcessSegmentHeapEnablement__private_descriptor = reinterpret_cast<decltype(Feature_CreateProcessSegmentHeapEnablement__private_descriptor)>(0x00000001801CAF60); // 6444330848

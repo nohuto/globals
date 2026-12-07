@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvRtlUnicodeToUTF8N)(PCHAR UTF8StringDestination, ULONG UTF8StringMaxByteCount, PULONG UTF8StringActualByteCount, PCWCH UnicodeStringSource, ULONG UnicodeStringByteCount) = reinterpret_cast<decltype(pXdvRtlUnicodeToUTF8N)>(0x0000000140541E9C); // 5374221980

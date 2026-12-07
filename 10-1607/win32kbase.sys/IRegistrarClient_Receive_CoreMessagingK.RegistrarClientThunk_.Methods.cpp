@@ -1,0 +1,2 @@
+// Symbol: ?Methods@?$IRegistrarClient_Receive@URegistrarClientThunk@CoreMessagingK@@@@2QBUMsgCallMethodDefinition@@B
+__int64 (__fastcall *_Methods___IRegistrarClient_Receive_URegistrarClientThunk_CoreMessagingK____2QBUMsgCallMethodDefinition__B)() = reinterpret_cast<decltype(_Methods___IRegistrarClient_Receive_URegistrarClientThunk_CoreMessagingK____2QBUMsgCallMethodDefinition__B)>(0x00000001C008E9F0); // 7516776944

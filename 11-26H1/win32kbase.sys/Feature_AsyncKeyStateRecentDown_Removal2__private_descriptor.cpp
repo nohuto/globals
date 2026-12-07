@@ -1,0 +1,1 @@
+int *Feature_AsyncKeyStateRecentDown_Removal2__private_descriptor = reinterpret_cast<decltype(Feature_AsyncKeyStateRecentDown_Removal2__private_descriptor)>(0x00000001402AFBC0); // 5371526080

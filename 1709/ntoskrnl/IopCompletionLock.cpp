@@ -1,2 +1,0 @@
-// RVA 0x41A8C0, CACHEALI
-__int64 IopCompletionLock = 0x0000000000000000; // 0

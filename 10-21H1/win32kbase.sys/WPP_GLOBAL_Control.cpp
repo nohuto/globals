@@ -1,0 +1,1 @@
+WPP_TRACE_CONTROL_BLOCK *WPP_GLOBAL_Control = reinterpret_cast<decltype(WPP_GLOBAL_Control)>(0x00000001C02470C8); // 7518580936

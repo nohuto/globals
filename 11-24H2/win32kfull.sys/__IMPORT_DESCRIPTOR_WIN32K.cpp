@@ -1,0 +1,1 @@
+__int16 **__ptr32 __IMPORT_DESCRIPTOR_WIN32K = reinterpret_cast<decltype(__IMPORT_DESCRIPTOR_WIN32K)>(0x003E4CD8); // 4082904

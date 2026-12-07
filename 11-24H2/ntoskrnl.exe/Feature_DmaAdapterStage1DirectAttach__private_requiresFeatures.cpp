@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_DmaAdapterStage1DirectAttach__private_requiresFeatures = reinterpret_cast<decltype(Feature_DmaAdapterStage1DirectAttach__private_requiresFeatures)>(0x00000001400DD208); // 5369614856

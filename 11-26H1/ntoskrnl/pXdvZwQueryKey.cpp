@@ -1,2 +1,0 @@
-// RVA 0xFF1660, PAGEVRFD
-__int64 pXdvZwQueryKey = 0x0000000000000000; // 0

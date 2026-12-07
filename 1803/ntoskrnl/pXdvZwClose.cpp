@@ -1,2 +1,0 @@
-// RVA 0x875270, PAGEVRFD
-__int64 pXdvZwClose = 0x0000000000000000; // 0

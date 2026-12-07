@@ -1,2 +1,0 @@
-// RVA 0x467940, .data
-ULONG_PTR PfGlobals = 0x0000000000000000; // 0

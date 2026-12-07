@@ -1,2 +1,0 @@
-// RVA 0x9C8660, PAGEVRFD
-__int64 pXdvZwCreateEvent = 0x0000000000000000; // 0

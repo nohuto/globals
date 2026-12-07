@@ -1,2 +1,0 @@
-// RVA 0xE662D0, .data
-REGHANDLE PnpRundownEtwHandle = 0x0000000000000000; // 0

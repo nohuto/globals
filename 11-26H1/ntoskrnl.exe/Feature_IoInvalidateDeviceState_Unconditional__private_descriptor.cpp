@@ -1,0 +1,1 @@
+int *Feature_IoInvalidateDeviceState_Unconditional__private_descriptor = reinterpret_cast<decltype(Feature_IoInvalidateDeviceState_Unconditional__private_descriptor)>(0x0000000140FBF0D0); // 5385220304

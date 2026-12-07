@@ -1,2 +1,0 @@
-// RVA 0x2D5758, .rdata
-unsigned char PPM_ETW_PROCESSOR_IDLE_VETO_DECREMENT = 0x56; // 86

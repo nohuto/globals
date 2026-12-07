@@ -1,3 +1,0 @@
-// RVA 0x2EE660, .rdata
-// Symbol: ?aulShiftFormat@@3PAKA
-unsigned char _aulShiftFormat__3PAKA = 0x00; // 0

@@ -1,2 +1,0 @@
-// RVA 0x382448, ALMOSTRO
-__int64 pIofCallDriver = 0x0000000000000000; // 0

@@ -1,0 +1,4 @@
+// Type: char[5]
+unsigned char ETW_REGISTRY_EVENT_SET_INFORMATION_KEY[0x5] = {
+    0x0B, 0x00, 0x00, 0x10, 0x04
+};

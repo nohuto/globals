@@ -1,0 +1,2 @@
+// Symbol: ?gpHandleManager@@3PEAVGdiHandleManager@@EA
+_DWORD *_gpHandleManager__3PEAVGdiHandleManager__EA = reinterpret_cast<decltype(_gpHandleManager__3PEAVGdiHandleManager__EA)>(0x0000000000000000); // 0

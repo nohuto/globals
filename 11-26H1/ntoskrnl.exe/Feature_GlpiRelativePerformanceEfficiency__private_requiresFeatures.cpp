@@ -1,0 +1,1 @@
+int **Feature_GlpiRelativePerformanceEfficiency__private_requiresFeatures = reinterpret_cast<decltype(Feature_GlpiRelativePerformanceEfficiency__private_requiresFeatures)>(0x00000001400E40B8); // 5369643192

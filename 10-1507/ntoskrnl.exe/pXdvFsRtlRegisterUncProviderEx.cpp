@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvFsRtlRegisterUncProviderEx)(PHANDLE MupHandle, PCUNICODE_STRING RedirDevName, PDEVICE_OBJECT DeviceObject, FSRTL_UNC_PROVIDER_FLAGS Flags) = reinterpret_cast<decltype(pXdvFsRtlRegisterUncProviderEx)>(0x000000014066D0CC); // 5375447244

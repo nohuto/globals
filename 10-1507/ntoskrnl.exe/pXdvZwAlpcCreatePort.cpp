@@ -1,0 +1,1 @@
+NTSTATUS (*pXdvZwAlpcCreatePort)(PHANDLE PortHandle, POBJECT_ATTRIBUTES ObjectAttributes, PALPC_PORT_ATTRIBUTES PortAttributes) = reinterpret_cast<decltype(pXdvZwAlpcCreatePort)>(0x000000014017FED0); // 5370281680

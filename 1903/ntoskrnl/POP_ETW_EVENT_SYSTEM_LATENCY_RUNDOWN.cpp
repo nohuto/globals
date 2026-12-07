@@ -1,2 +1,0 @@
-// RVA 0x377D50, .rdata
-unsigned char POP_ETW_EVENT_SYSTEM_LATENCY_RUNDOWN = 0xF9; // 249

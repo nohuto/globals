@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_Servicing_FixWarmRebootIssueOnLowCoreCPUs__private_requiresFeatures = reinterpret_cast<decltype(Feature_Servicing_FixWarmRebootIssueOnLowCoreCPUs__private_requiresFeatures)>(0x00000001400E2FE0); // 5369638880

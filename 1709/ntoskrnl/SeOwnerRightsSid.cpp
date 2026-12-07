@@ -1,2 +1,0 @@
-// RVA 0x38D5B8, .data
-PSID SeOwnerRightsSid = reinterpret_cast<decltype(SeOwnerRightsSid)>(0x0000000000000000); // 0

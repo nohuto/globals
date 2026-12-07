@@ -1,2 +1,0 @@
-// RVA 0xC19B38, .data
-ULONG_PTR EtwpSecurityLock = 0x0000000000000000; // 0

@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_CmFcVersionAwareDescriptorWalk__private_requiresFeatures = reinterpret_cast<decltype(Feature_CmFcVersionAwareDescriptorWalk__private_requiresFeatures)>(0x00000001400DD020); // 5369614368

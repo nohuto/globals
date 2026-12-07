@@ -1,2 +1,0 @@
-// RVA 0xD1EF58, ALMOSTRO
-__int64 AlpcpDummyEvent = 0x0000000000000000; // 0

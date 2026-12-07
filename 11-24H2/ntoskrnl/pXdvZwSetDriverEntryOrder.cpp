@@ -1,2 +1,0 @@
-// RVA 0xFFE3D0, PAGEVRFD
-__int64 pXdvZwSetDriverEntryOrder = 0x0000000000000000; // 0

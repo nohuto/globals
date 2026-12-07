@@ -1,0 +1,1 @@
+int *Feature_PTPEngineFullTouchInfo__private_descriptor = reinterpret_cast<decltype(Feature_PTPEngineFullTouchInfo__private_descriptor)>(0x00000001402B1930); // 5371533616

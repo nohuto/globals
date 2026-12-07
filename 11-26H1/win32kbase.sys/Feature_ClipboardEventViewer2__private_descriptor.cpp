@@ -1,0 +1,1 @@
+int *Feature_ClipboardEventViewer2__private_descriptor = reinterpret_cast<decltype(Feature_ClipboardEventViewer2__private_descriptor)>(0x00000001402AFD50); // 5371526480

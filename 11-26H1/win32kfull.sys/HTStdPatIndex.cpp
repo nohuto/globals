@@ -1,0 +1,5 @@
+// Symbol: ?HTStdPatIndex@@3QBEB
+// Type: _BYTE[12]
+unsigned char _HTStdPatIndex__3QBEB[0xC] = {
+    0x00, 0x01, 0x0A, 0x09, 0x02, 0x0B
+};

@@ -1,2 +1,0 @@
-// RVA 0x3A23D8, .data
-REGHANDLE EtwApiCallsProvRegHandle = 0x0000000000000000; // 0

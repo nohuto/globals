@@ -1,0 +1,1 @@
+int *Feature_AddMemInfoToBootTrace__private_descriptor = reinterpret_cast<decltype(Feature_AddMemInfoToBootTrace__private_descriptor)>(0x0000000140FBF508); // 5385221384

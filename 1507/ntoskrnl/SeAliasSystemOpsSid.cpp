@@ -1,2 +1,0 @@
-// RVA 0x77EC98, PAGEDATA
-__int64 SeAliasSystemOpsSid = 0x0000000000000000; // 0

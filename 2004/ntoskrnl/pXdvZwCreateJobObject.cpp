@@ -1,2 +1,0 @@
-// RVA 0xD48848, PAGEVRFD
-__int64 pXdvZwCreateJobObject = 0x0000000000000000; // 0

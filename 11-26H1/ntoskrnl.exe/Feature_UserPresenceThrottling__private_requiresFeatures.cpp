@@ -1,0 +1,1 @@
+int **Feature_UserPresenceThrottling__private_requiresFeatures = reinterpret_cast<decltype(Feature_UserPresenceThrottling__private_requiresFeatures)>(0x00000001400E3670); // 5369640560

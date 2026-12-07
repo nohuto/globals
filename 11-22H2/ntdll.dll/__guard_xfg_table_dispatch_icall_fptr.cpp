@@ -1,0 +1,1 @@
+__int64 (*__guard_xfg_table_dispatch_icall_fptr)(__int64, __int64, ...) = reinterpret_cast<decltype(__guard_xfg_table_dispatch_icall_fptr)>(0x00000001800A2AD0); // 6443117264

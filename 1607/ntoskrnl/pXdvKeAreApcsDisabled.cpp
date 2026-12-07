@@ -1,2 +1,0 @@
-// RVA 0x758FD8, PAGEVRFD
-__int64 pXdvKeAreApcsDisabled = 0x0000000000000000; // 0

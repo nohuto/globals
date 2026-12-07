@@ -1,0 +1,1 @@
+ULONG KiActiveGroups = 0x01000001; // 16777217

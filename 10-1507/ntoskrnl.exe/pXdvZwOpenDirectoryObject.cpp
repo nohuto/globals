@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwOpenDirectoryObject)(PHANDLE DirectoryHandle, ACCESS_MASK DesiredAccess, POBJECT_ATTRIBUTES ObjectAttributes) = reinterpret_cast<decltype(pXdvZwOpenDirectoryObject)>(0x000000014017FAF0); // 5370280688

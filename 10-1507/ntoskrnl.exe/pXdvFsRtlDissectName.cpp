@@ -1,0 +1,1 @@
+void (__stdcall *pXdvFsRtlDissectName)(UNICODE_STRING *__struct_ptr Path, PUNICODE_STRING FirstName, PUNICODE_STRING RemainingName) = reinterpret_cast<decltype(pXdvFsRtlDissectName)>(0x00000001401031F0); // 5369770480

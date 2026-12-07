@@ -1,2 +1,0 @@
-// RVA 0xFD70E0, PAGEDATA
-int TunnelMaxAge = 0x0000000F; // 15

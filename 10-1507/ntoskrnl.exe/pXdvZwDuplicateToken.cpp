@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwDuplicateToken)(HANDLE ExistingTokenHandle, ACCESS_MASK DesiredAccess, POBJECT_ATTRIBUTES ObjectAttributes, BOOLEAN EffectiveOnly, TOKEN_TYPE TokenType, PHANDLE NewTokenHandle) = reinterpret_cast<decltype(pXdvZwDuplicateToken)>(0x000000014017F830); // 5370279984

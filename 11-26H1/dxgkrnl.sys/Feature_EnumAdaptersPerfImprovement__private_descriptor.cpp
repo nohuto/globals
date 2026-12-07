@@ -1,0 +1,1 @@
+int *Feature_EnumAdaptersPerfImprovement__private_descriptor = reinterpret_cast<decltype(Feature_EnumAdaptersPerfImprovement__private_descriptor)>(0x000000014016BC38); // 5370199096

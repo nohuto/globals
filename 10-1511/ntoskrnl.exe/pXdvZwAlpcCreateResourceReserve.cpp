@@ -1,0 +1,1 @@
+NTSTATUS (*pXdvZwAlpcCreateResourceReserve)(HANDLE PortHandle, ULONG Flags, SIZE_T MessageSize, PULONG ResourceId) = reinterpret_cast<decltype(pXdvZwAlpcCreateResourceReserve)>(0x0000000140151540); // 5370090816

@@ -1,2 +1,0 @@
-// RVA 0x3024D0, .data
-REGHANDLE PpmEtwHandle = 0x0000000000000000; // 0

@@ -1,2 +1,0 @@
-// RVA 0x401100, ALMOSTRO
-__int64 PpmPlatformStates = 0x0000000000000000; // 0

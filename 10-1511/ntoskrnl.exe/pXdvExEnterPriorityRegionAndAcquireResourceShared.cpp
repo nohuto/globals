@@ -1,0 +1,1 @@
+PVOID (__fastcall *pXdvExEnterPriorityRegionAndAcquireResourceShared)(PERESOURCE Resource) = reinterpret_cast<decltype(pXdvExEnterPriorityRegionAndAcquireResourceShared)>(0x000000014003F010); // 5368967184

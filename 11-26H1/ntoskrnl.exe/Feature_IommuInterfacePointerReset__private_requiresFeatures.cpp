@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_IommuInterfacePointerReset__private_requiresFeatures = reinterpret_cast<decltype(Feature_IommuInterfacePointerReset__private_requiresFeatures)>(0x00000001400E38A0); // 5369641120

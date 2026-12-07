@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_Servicing_HighSharedCommitSectionObjectLeak2__private_requiresFeatures = reinterpret_cast<decltype(Feature_Servicing_HighSharedCommitSectionObjectLeak2__private_requiresFeatures)>(0x00000001401664F8); // 5370176760

@@ -1,2 +1,0 @@
-// RVA 0xF050, .rdata
-__int64 MiFreeThenFree = 0x0000000100000001; // 4294967297

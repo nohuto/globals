@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoGetDeviceInterfaceAlias)(PUNICODE_STRING SymbolicLinkName, const GUID *AliasInterfaceClassGuid, PUNICODE_STRING AliasSymbolicLinkName) = reinterpret_cast<decltype(pXdvIoGetDeviceInterfaceAlias)>(0x000000014055E874); // 5374339188

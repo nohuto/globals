@@ -1,0 +1,1 @@
+int *Feature_CursorTrailsAndMouseRestoreFix__private_descriptor = reinterpret_cast<decltype(Feature_CursorTrailsAndMouseRestoreFix__private_descriptor)>(0x00000001403C0BE0); // 5372644320

@@ -1,3 +1,0 @@
-// RVA 0x55840, .rdata
-// Symbol: ??_7DXGVMBUSCHANNEL@@6B@
-void *___7DXGVMBUSCHANNEL__6B_ = reinterpret_cast<decltype(___7DXGVMBUSCHANNEL__6B_)>(0x00000001C01E49C0); // 7518177728

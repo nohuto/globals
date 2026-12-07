@@ -1,2 +1,0 @@
-// RVA 0xC5F898, .data
-ULONG_PTR EmpDatabaseLock = 0x0000000000000000; // 0

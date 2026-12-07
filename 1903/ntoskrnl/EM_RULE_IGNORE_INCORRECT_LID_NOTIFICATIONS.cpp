@@ -1,2 +1,0 @@
-// RVA 0x398308, .rdata
-unsigned char EM_RULE_IGNORE_INCORRECT_LID_NOTIFICATIONS = 0xE1; // 225

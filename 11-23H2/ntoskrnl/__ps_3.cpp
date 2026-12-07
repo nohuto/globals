@@ -1,5 +1,0 @@
-// RVA 0xB17010, INIT
-// Type: char[4]
-unsigned char __ps_3[0x4] = {
-    0xFE, 0xFF, 0xFF, 0xFF
-};

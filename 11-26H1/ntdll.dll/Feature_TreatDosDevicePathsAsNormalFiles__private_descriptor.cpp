@@ -1,0 +1,1 @@
+int *Feature_TreatDosDevicePathsAsNormalFiles__private_descriptor = reinterpret_cast<decltype(Feature_TreatDosDevicePathsAsNormalFiles__private_descriptor)>(0x00000001801CAFA8); // 6444330920

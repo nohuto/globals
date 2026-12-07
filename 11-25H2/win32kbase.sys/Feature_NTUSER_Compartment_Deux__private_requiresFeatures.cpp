@@ -1,0 +1,1 @@
+int **Feature_NTUSER_Compartment_Deux__private_requiresFeatures = reinterpret_cast<decltype(Feature_NTUSER_Compartment_Deux__private_requiresFeatures)>(0x00000001402AB6F0); // 5371508464

@@ -1,2 +1,0 @@
-// RVA 0xD4A0BC, PAGEVRFD
-int VfBTSSupported = 0x00000000; // 0

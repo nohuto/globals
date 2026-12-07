@@ -1,0 +1,1 @@
+int *Feature_NonDXKryptonGpuSupport__private_descriptor = reinterpret_cast<decltype(Feature_NonDXKryptonGpuSupport__private_descriptor)>(0x000000014016DD48); // 5370207560

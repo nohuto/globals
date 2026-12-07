@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvRtlUnicodeStringToAnsiString)(PANSI_STRING DestinationString, PCUNICODE_STRING SourceString, BOOLEAN AllocateDestinationString) = reinterpret_cast<decltype(pXdvRtlUnicodeStringToAnsiString)>(0x00000001403B8140); // 5372608832

@@ -1,2 +1,0 @@
-// RVA 0x758450, PAGEVRFD
-__int64 pXdvMmProbeAndLockPages = 0x0000000000000000; // 0

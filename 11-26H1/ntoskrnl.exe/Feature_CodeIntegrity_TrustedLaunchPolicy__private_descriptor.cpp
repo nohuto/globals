@@ -1,0 +1,1 @@
+int *Feature_CodeIntegrity_TrustedLaunchPolicy__private_descriptor = reinterpret_cast<decltype(Feature_CodeIntegrity_TrustedLaunchPolicy__private_descriptor)>(0x0000000140FBF350); // 5385220944

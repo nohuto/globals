@@ -1,0 +1,1 @@
+int (*Feature_VelTest_KM_ControlledByProxy_DBD_2__private_descriptor)[2] = reinterpret_cast<decltype(Feature_VelTest_KM_ControlledByProxy_DBD_2__private_descriptor)>(0x00000001402AFE70); // 5371526768

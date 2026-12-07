@@ -1,0 +1,1 @@
+int *Feature_Capture_EmptyBufferCollectionAllocFix__private_descriptor = reinterpret_cast<decltype(Feature_Capture_EmptyBufferCollectionAllocFix__private_descriptor)>(0x00000001402B0B58); // 5371530072

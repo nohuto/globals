@@ -1,2 +1,0 @@
-// RVA 0x361D38, .data
-KSPIN_LOCK ViIrpLogDatabaseLock = 0x0000000000000000; // 0

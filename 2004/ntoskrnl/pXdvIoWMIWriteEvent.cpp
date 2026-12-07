@@ -1,2 +1,0 @@
-// RVA 0xD48228, PAGEVRFD
-__int64 pXdvIoWMIWriteEvent = 0x0000000000000000; // 0

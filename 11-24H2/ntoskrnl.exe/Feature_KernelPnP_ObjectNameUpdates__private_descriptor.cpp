@@ -1,0 +1,1 @@
+int *Feature_KernelPnP_ObjectNameUpdates__private_descriptor = reinterpret_cast<decltype(Feature_KernelPnP_ObjectNameUpdates__private_descriptor)>(0x0000000140FC4BC0); // 5385243584

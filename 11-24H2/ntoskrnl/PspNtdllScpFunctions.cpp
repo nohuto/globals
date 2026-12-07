@@ -1,2 +1,0 @@
-// RVA 0xFC7640, ALMOSTRO
-__int64 PspNtdllScpFunctions = 0x0000000000000000; // 0

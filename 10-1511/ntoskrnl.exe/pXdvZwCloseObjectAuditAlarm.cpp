@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwCloseObjectAuditAlarm)(PUNICODE_STRING SubsystemName, PVOID HandleId, BOOLEAN GenerateOnClose) = reinterpret_cast<decltype(pXdvZwCloseObjectAuditAlarm)>(0x0000000140150D80); // 5370088832

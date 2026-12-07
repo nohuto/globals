@@ -1,2 +1,0 @@
-// RVA 0x359760, .rdata
-unsigned char WNF_PO_BACKGROUND_ACTIVITY_POLICY = 0x75; // 117

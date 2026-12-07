@@ -1,2 +1,0 @@
-// RVA 0xC41608, .data
-KSPIN_LOCK KiIntTrackSpinlock = 0x0000000000000000; // 0

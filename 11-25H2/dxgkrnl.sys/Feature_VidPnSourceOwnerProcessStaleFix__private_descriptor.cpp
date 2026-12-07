@@ -1,0 +1,1 @@
+int *Feature_VidPnSourceOwnerProcessStaleFix__private_descriptor = reinterpret_cast<decltype(Feature_VidPnSourceOwnerProcessStaleFix__private_descriptor)>(0x000000014016DB48); // 5370207048

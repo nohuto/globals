@@ -1,2 +1,0 @@
-// RVA 0x9C8770, PAGEVRFD
-__int64 pXdvZwOpenProcessTokenEx = 0x0000000000000000; // 0

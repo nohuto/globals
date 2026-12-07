@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwSetVolumeInformationFile)(HANDLE FileHandle, PIO_STATUS_BLOCK IoStatusBlock, PVOID FsInformation, ULONG Length, FS_INFORMATION_CLASS FsInformationClass) = reinterpret_cast<decltype(pXdvZwSetVolumeInformationFile)>(0x0000000140153940); // 5370100032

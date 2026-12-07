@@ -1,2 +1,0 @@
-// RVA 0x987AA8, PAGEVRFD
-__int64 pXdvIoGetDeviceToVerify = 0x0000000000000000; // 0

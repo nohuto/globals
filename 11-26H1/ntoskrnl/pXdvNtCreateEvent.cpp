@@ -1,2 +1,0 @@
-// RVA 0xFF25A0, PAGEVRFD
-__int64 pXdvNtCreateEvent = 0x0000000000000000; // 0

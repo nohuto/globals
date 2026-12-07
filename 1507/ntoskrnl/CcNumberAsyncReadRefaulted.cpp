@@ -1,2 +1,0 @@
-// RVA 0x36E030, .data
-__int64 CcNumberAsyncReadRefaulted = 0x0000000000000000; // 0

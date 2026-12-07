@@ -1,2 +1,0 @@
-// RVA 0xD48768, PAGEVRFD
-__int64 pXdvKeClearEvent = 0x0000000000000000; // 0

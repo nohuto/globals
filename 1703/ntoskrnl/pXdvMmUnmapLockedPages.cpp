@@ -1,2 +1,0 @@
-// RVA 0x7BD468, PAGEVRFD
-__int64 pXdvMmUnmapLockedPages = 0x0000000000000000; // 0

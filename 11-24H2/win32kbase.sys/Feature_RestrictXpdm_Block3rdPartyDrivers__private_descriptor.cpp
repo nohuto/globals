@@ -1,0 +1,1 @@
+int *Feature_RestrictXpdm_Block3rdPartyDrivers__private_descriptor = reinterpret_cast<decltype(Feature_RestrictXpdm_Block3rdPartyDrivers__private_descriptor)>(0x00000001402B0B68); // 5371530088

@@ -1,2 +1,0 @@
-// RVA 0xD710C0, PAGEVRFD
-__int64 pXdvIoWriteErrorLogEntry = 0x0000000000000000; // 0

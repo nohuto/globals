@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvPsSetCreateThreadNotifyRoutine)(PCREATE_THREAD_NOTIFY_ROUTINE NotifyRoutine) = reinterpret_cast<decltype(pXdvPsSetCreateThreadNotifyRoutine)>(0x00000001405A6F64); // 5374635876

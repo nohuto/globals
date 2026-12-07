@@ -1,2 +1,0 @@
-// RVA 0x3D1990, ALMOSTRO
-__int64 ObTypeIndexTable = 0x0000000000000000; // 0

@@ -1,2 +1,0 @@
-// RVA 0xC2B340, .data
-ULONG_PTR KiTpStateLock = 0x0000000000000000; // 0

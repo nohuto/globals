@@ -1,0 +1,2 @@
+// Symbol: ??_7DXGVAILOBJECT@@6B@
+void *___7DXGVAILOBJECT__6B_ = reinterpret_cast<decltype(___7DXGVAILOBJECT__6B_)>(0x00000001400802A0); // 5369234080

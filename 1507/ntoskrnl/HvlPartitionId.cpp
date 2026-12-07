@@ -1,2 +1,0 @@
-// RVA 0x3D1520, ALMOSTRO
-__int64 HvlPartitionId = 0x0000000000000000; // 0

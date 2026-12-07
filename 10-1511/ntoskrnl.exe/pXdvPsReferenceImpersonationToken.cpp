@@ -1,0 +1,1 @@
+PACCESS_TOKEN (__stdcall *pXdvPsReferenceImpersonationToken)(PETHREAD Thread, PBOOLEAN CopyOnOpen, PBOOLEAN EffectiveOnly, PSECURITY_IMPERSONATION_LEVEL ImpersonationLevel) = reinterpret_cast<decltype(pXdvPsReferenceImpersonationToken)>(0x00000001404978B0); // 5373524144

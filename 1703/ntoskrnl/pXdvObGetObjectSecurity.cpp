@@ -1,2 +1,0 @@
-// RVA 0x7BD550, PAGEVRFD
-__int64 pXdvObGetObjectSecurity = 0x0000000000000000; // 0

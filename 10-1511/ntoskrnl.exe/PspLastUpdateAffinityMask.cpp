@@ -1,0 +1,4 @@
+// Type: __int16[84]
+unsigned char PspLastUpdateAffinityMask[0xA8] = {
+    0x01, 0x00, 0x14
+};

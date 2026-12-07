@@ -1,0 +1,1 @@
+int *Feature_SetCursorPosMouseInputRace__private_descriptor = reinterpret_cast<decltype(Feature_SetCursorPosMouseInputRace__private_descriptor)>(0x00000001402B1878); // 5371533432

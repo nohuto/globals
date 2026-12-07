@@ -1,3 +1,0 @@
-// RVA 0x15C7E0, .data
-// Symbol: ?Config@DXGADAPTER@@0UDXGADAPTER_CONFIG@@A
-unsigned char _Config_DXGADAPTER__0UDXGADAPTER_CONFIG__A = 0x00; // 0

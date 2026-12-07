@@ -1,2 +1,0 @@
-// RVA 0x25F918, .rdata
-unsigned char PPM_ETW_INTERRUPT_STEERING_STATE_CONNECT = 0x04; // 4

@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoCheckShareAccess)(ACCESS_MASK DesiredAccess, ULONG DesiredShareAccess, PFILE_OBJECT FileObject, PSHARE_ACCESS ShareAccess, BOOLEAN Update) = reinterpret_cast<decltype(pXdvIoCheckShareAccess)>(0x000000014049387C); // 5373507708

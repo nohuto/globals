@@ -1,2 +1,0 @@
-// RVA 0x3B894, .rdata
-int CAP_AUTHORITY = 0x00000000; // 0

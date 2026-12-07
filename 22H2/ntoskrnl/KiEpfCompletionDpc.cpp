@@ -1,2 +1,0 @@
-// RVA 0xC2B0E0, .data
-ULONG_PTR KiEpfCompletionDpc = 0x0000000000000000; // 0

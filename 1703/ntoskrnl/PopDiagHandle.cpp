@@ -1,2 +1,0 @@
-// RVA 0x34A580, .data
-REGHANDLE PopDiagHandle = 0x0000000000000000; // 0

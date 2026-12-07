@@ -1,0 +1,1 @@
+int *Feature_RestAllPairedDeviceWhenDodIsStopped__private_descriptor = reinterpret_cast<decltype(Feature_RestAllPairedDeviceWhenDodIsStopped__private_descriptor)>(0x000000014016DA68); // 5370206824

@@ -1,0 +1,1 @@
+int *Feature_DisableCloseButtonHaptics__private_descriptor = reinterpret_cast<decltype(Feature_DisableCloseButtonHaptics__private_descriptor)>(0x00000001403B1700); // 5372581632

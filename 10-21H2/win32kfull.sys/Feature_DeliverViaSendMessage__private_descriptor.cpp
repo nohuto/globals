@@ -1,0 +1,1 @@
+int *Feature_DeliverViaSendMessage__private_descriptor = reinterpret_cast<decltype(Feature_DeliverViaSendMessage__private_descriptor)>(0x00000001C03424E0); // 7519610080

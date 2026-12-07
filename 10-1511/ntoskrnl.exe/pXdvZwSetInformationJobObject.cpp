@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwSetInformationJobObject)(HANDLE JobHandle, JOBOBJECTINFOCLASS JobInformationClass, PVOID JobInformation, ULONG JobInformationLength) = reinterpret_cast<decltype(pXdvZwSetInformationJobObject)>(0x00000001401535E0); // 5370099168

@@ -1,2 +1,0 @@
-// RVA 0xCF4488, .data
-REGHANDLE KitEtwHandle = 0x0000000000000000; // 0

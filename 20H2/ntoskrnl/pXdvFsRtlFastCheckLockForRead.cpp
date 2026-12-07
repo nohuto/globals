@@ -1,2 +1,0 @@
-// RVA 0xD4ADE8, PAGEVRFD
-__int64 pXdvFsRtlFastCheckLockForRead = 0x0000000000000000; // 0

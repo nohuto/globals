@@ -1,2 +1,0 @@
-// RVA 0xFC3590, .data
-ULONG_PTR HalpClockTimer = 0x0000000000000000; // 0

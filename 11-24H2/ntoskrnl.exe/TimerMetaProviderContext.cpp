@@ -1,0 +1,1 @@
+__int64 (*TimerMetaProviderContext)[4] = reinterpret_cast<decltype(TimerMetaProviderContext)>(0x0000000140038690); // 5368940176

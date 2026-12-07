@@ -1,0 +1,1 @@
+BOOLEAN (__stdcall *pXdvExAcquireRundownProtectionCacheAwareEx)(PEX_RUNDOWN_REF_CACHE_AWARE RunRefCacheAware, ULONG Count) = reinterpret_cast<decltype(pXdvExAcquireRundownProtectionCacheAwareEx)>(0x00000001400FB0F0); // 5369737456

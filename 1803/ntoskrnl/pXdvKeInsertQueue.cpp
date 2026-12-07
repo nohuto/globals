@@ -1,2 +1,0 @@
-// RVA 0x875000, PAGEVRFD
-__int64 pXdvKeInsertQueue = 0x0000000000000000; // 0

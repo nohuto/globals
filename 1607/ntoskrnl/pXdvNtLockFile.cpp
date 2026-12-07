@@ -1,2 +1,0 @@
-// RVA 0x758560, PAGEVRFD
-__int64 pXdvNtLockFile = 0x0000000000000000; // 0

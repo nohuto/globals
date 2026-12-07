@@ -1,0 +1,1 @@
+int *Feature_Servicing_GraphicsKernelDwmHangFix__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_GraphicsKernelDwmHangFix__private_descriptor)>(0x000000014008CE08); // 5369286152

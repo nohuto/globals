@@ -1,2 +1,0 @@
-// RVA 0xA78CA0, PAGE
-__int64 ObpObjectTypesPathString = 0x00000000001A0018; // 1703960

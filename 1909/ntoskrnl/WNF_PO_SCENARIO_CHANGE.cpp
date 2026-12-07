@@ -1,2 +1,0 @@
-// RVA 0x395540, .rdata
-unsigned char WNF_PO_SCENARIO_CHANGE = 0x75; // 117

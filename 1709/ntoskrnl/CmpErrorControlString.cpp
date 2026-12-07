@@ -1,2 +1,0 @@
-// RVA 0x8708A0, INIT
-__int64 CmpErrorControlString = 0x00000000001A0018; // 1703960

@@ -1,0 +1,1 @@
+int *Feature_Servicing_LoaderSnapsBuffer__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_LoaderSnapsBuffer__private_descriptor)>(0x00000001801CAF88); // 6444330888

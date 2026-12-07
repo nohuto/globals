@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwCreateSymbolicLinkObject)(PHANDLE SymbolicLinkHandle, ACCESS_MASK DesiredAccess, POBJECT_ATTRIBUTES ObjectAttributes, PUNICODE_STRING Name) = reinterpret_cast<decltype(pXdvZwCreateSymbolicLinkObject)>(0x0000000140180630); // 5370283568

@@ -1,0 +1,1 @@
+__int64 (__fastcall *pXdvEtwRegisterClassicProvider)(ULONGLONG a1, __int64 a2, void (__fastcall *a3)(char *, __int64, __int128 *, __int64), __int64 a4, __int64 *a5) = reinterpret_cast<decltype(pXdvEtwRegisterClassicProvider)>(0x00000001405817D4); // 5374482388

@@ -1,0 +1,2 @@
+// Type: __int128
+unsigned char ObpRuntimeTracePoolTags[0x10] = {};

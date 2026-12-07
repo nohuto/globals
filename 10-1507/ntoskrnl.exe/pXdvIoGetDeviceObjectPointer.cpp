@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoGetDeviceObjectPointer)(PUNICODE_STRING ObjectName, ACCESS_MASK DesiredAccess, PFILE_OBJECT *FileObject, PDEVICE_OBJECT *DeviceObject) = reinterpret_cast<decltype(pXdvIoGetDeviceObjectPointer)>(0x000000014040D788); // 5372958600

@@ -1,2 +1,0 @@
-// RVA 0xC315D0, .data
-KSPIN_LOCK KiNmiCallbackListLock = 0x0000000000000000; // 0

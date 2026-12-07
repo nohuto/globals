@@ -1,2 +1,0 @@
-// RVA 0x3CA3A0, .data
-__int64 CmpLazyCommitListHead = 0x0000000000000000; // 0

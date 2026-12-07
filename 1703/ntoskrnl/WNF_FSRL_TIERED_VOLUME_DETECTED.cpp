@@ -1,2 +1,0 @@
-// RVA 0x2B03D8, .rdata
-unsigned char WNF_FSRL_TIERED_VOLUME_DETECTED = 0x75; // 117

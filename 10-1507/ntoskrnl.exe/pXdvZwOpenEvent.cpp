@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwOpenEvent)(PHANDLE EventHandle, ACCESS_MASK DesiredAccess, POBJECT_ATTRIBUTES ObjectAttributes) = reinterpret_cast<decltype(pXdvZwOpenEvent)>(0x000000014017F7F0); // 5370279920

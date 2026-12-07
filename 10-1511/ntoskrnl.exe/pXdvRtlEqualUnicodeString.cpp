@@ -1,0 +1,1 @@
+BOOLEAN (__stdcall *pXdvRtlEqualUnicodeString)(PCUNICODE_STRING String1, PCUNICODE_STRING String2, BOOLEAN CaseInSensitive) = reinterpret_cast<decltype(pXdvRtlEqualUnicodeString)>(0x000000014040F490); // 5372966032

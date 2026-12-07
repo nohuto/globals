@@ -1,2 +1,0 @@
-// RVA 0x3EA0, .rdata
-__int64 PiDqQueryConstraintData = 0x0000000000000003; // 3

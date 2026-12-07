@@ -1,2 +1,0 @@
-// RVA 0xD70B90, PAGEVRFD
-__int64 pXdvKeSetTimer = 0x0000000000000000; // 0

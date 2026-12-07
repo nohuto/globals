@@ -1,0 +1,1 @@
+__int16 **__ptr32 __IMPORT_DESCRIPTOR_ext_ms_win_ntos_ksigningpolicy_l1_1_0 = reinterpret_cast<decltype(__IMPORT_DESCRIPTOR_ext_ms_win_ntos_ksigningpolicy_l1_1_0)>(0x007DF200); // 8253952

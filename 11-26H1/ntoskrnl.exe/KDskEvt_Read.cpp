@@ -1,0 +1,4 @@
+// Type: char[4]
+unsigned char KDskEvt_Read[0x4] = {
+    0x0A, 0x00, 0x00, 0x10
+};

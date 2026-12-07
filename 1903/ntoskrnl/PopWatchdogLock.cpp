@@ -1,2 +1,0 @@
-// RVA 0x4388C8, .data
-KSPIN_LOCK PopWatchdogLock = 0x0000000000000000; // 0

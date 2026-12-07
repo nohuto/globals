@@ -1,2 +1,0 @@
-// RVA 0x34F718, .data
-ULONG_PTR AlpcpLogLock = 0x0000000000000000; // 0

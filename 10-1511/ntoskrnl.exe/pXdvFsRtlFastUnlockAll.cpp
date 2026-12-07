@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvFsRtlFastUnlockAll)(PFILE_LOCK FileLock, PFILE_OBJECT FileObject, PEPROCESS ProcessId, PVOID Context) = reinterpret_cast<decltype(pXdvFsRtlFastUnlockAll)>(0x00000001400CD150); // 5369549136

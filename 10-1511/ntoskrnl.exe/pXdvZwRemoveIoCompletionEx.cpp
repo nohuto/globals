@@ -1,0 +1,1 @@
+NTSTATUS (*pXdvZwRemoveIoCompletionEx)(HANDLE IoCompletionHandle, PFILE_IO_COMPLETION_INFORMATION IoCompletionInformation, ULONG Count, PULONG NumEntriesRemoved, PLARGE_INTEGER Timeout, BOOLEAN Alertable) = reinterpret_cast<decltype(pXdvZwRemoveIoCompletionEx)>(0x0000000140153140); // 5370097984

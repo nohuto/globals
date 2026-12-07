@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwCreateSection)(PHANDLE SectionHandle, ACCESS_MASK DesiredAccess, POBJECT_ATTRIBUTES ObjectAttributes, PLARGE_INTEGER MaximumSize, ULONG SectionPageProtection, ULONG AllocationAttributes, HANDLE FileHandle) = reinterpret_cast<decltype(pXdvZwCreateSection)>(0x000000014017F930); // 5370280240

@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwOpenEnlistment)(PHANDLE EnlistmentHandle, ACCESS_MASK DesiredAccess, HANDLE RmHandle, LPGUID EnlistmentGuid, POBJECT_ATTRIBUTES ObjectAttributes) = reinterpret_cast<decltype(pXdvZwOpenEnlistment)>(0x0000000140152780); // 5370095488

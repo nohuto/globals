@@ -1,0 +1,1 @@
+_UNKNOWN *KeNodeDistance = reinterpret_cast<decltype(KeNodeDistance)>(0x0000000140CFCA8C); // 5382326924

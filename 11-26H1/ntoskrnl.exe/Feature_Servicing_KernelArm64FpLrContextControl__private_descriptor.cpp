@@ -1,0 +1,1 @@
+int *Feature_Servicing_KernelArm64FpLrContextControl__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_KernelArm64FpLrContextControl__private_descriptor)>(0x0000000140FBF4C8); // 5385221320

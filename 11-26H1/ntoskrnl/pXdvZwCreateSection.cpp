@@ -1,2 +1,0 @@
-// RVA 0xFF1468, PAGEVRFD
-__int64 pXdvZwCreateSection = 0x0000000000000000; // 0

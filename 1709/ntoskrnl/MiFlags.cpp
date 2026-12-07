@@ -1,2 +1,0 @@
-// RVA 0x4010C0, ALMOSTRO
-int MiFlags = 0x00000000; // 0

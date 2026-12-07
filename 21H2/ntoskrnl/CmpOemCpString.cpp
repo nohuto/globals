@@ -1,2 +1,0 @@
-// RVA 0xA99D08, INIT
-__int64 CmpOemCpString = 0x00000000000C000A; // 786442

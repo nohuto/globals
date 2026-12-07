@@ -1,0 +1,1 @@
+int *Feature_Capture_ExpandCapturableWindows__private_descriptor = reinterpret_cast<decltype(Feature_Capture_ExpandCapturableWindows__private_descriptor)>(0x00000001402AFF00); // 5371526912

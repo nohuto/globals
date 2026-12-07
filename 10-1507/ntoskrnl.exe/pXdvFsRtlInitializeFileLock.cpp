@@ -1,0 +1,1 @@
+void (__stdcall *pXdvFsRtlInitializeFileLock)(PFILE_LOCK FileLock, PCOMPLETE_LOCK_IRP_ROUTINE CompleteLockIrpRoutine, PUNLOCK_ROUTINE UnlockRoutine) = reinterpret_cast<decltype(pXdvFsRtlInitializeFileLock)>(0x000000014012FD4C); // 5369953612

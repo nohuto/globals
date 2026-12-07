@@ -1,0 +1,1 @@
+const struct reg_FeatureDescriptor g_Feature_Servicing_DynamicModeChange_31627929_31627929_FeatureDescriptorDetails = 0x00000001C0336024; // 7519559716

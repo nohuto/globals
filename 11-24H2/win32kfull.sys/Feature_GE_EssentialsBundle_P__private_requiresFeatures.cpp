@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_GE_EssentialsBundle_P__private_requiresFeatures = reinterpret_cast<decltype(Feature_GE_EssentialsBundle_P__private_requiresFeatures)>(0x00000001403B6988); // 5372602760

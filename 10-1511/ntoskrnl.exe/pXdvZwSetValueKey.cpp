@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwSetValueKey)(HANDLE KeyHandle, PUNICODE_STRING ValueName, ULONG TitleIndex, ULONG Type, PVOID Data, ULONG DataSize) = reinterpret_cast<decltype(pXdvZwSetValueKey)>(0x0000000140151220); // 5370090016

@@ -1,0 +1,1 @@
+BOOLEAN (__stdcall *pXdvPsGetVersion)(PULONG MajorVersion, PULONG MinorVersion, PULONG BuildNumber, PUNICODE_STRING CSDVersion) = reinterpret_cast<decltype(pXdvPsGetVersion)>(0x00000001400F2F38); // 5369704248

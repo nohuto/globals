@@ -1,0 +1,1 @@
+__int64 PsNextSecurityDomain = 0x0000000100000000; // 4294967296

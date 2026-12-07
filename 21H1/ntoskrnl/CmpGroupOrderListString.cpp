@@ -1,2 +1,0 @@
-// RVA 0xA95AF0, INIT
-__int64 CmpGroupOrderListString = 0x00000000001E001C; // 1966108

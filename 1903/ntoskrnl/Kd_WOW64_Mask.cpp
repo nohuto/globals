@@ -1,2 +1,0 @@
-// RVA 0x509C44, .data
-unsigned char Kd_WOW64_Mask = 0x00; // 0

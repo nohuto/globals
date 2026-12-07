@@ -1,0 +1,1 @@
+BOOLEAN (__stdcall *pXdvKeInsertByKeyDeviceQueue)(PKDEVICE_QUEUE DeviceQueue, PKDEVICE_QUEUE_ENTRY DeviceQueueEntry, ULONG SortKey) = reinterpret_cast<decltype(pXdvKeInsertByKeyDeviceQueue)>(0x00000001401C7880); // 5370574976

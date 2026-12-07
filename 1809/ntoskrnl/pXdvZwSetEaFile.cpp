@@ -1,2 +1,0 @@
-// RVA 0x987598, PAGEVRFD
-__int64 pXdvZwSetEaFile = 0x0000000000000000; // 0

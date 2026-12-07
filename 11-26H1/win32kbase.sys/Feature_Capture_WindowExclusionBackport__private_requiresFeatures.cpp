@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_Capture_WindowExclusionBackport__private_requiresFeatures = reinterpret_cast<decltype(Feature_Capture_WindowExclusionBackport__private_requiresFeatures)>(0x00000001402A94C0); // 5371499712

@@ -1,0 +1,2 @@
+// Symbol: ?gpLinkWindowLog@@3PEAULINKWINDOW_LOG@@EA
+__int64 _gpLinkWindowLog__3PEAULINKWINDOW_LOG__EA = 0x0000000000000000; // 0

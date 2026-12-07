@@ -1,2 +1,0 @@
-// RVA 0xD4B048, PAGEVRFD
-__int64 pXdvKeAcquireSpinLockForDpc = 0x0000000000000000; // 0

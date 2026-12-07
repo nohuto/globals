@@ -1,2 +1,0 @@
-// RVA 0x36C890, .data
-REGHANDLE KseEtwHandle = 0x0000000000000000; // 0

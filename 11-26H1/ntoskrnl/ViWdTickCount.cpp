@@ -1,2 +1,0 @@
-// RVA 0xFF0EB4, PAGEVRFD
-int ViWdTickCount = 0x00000000; // 0

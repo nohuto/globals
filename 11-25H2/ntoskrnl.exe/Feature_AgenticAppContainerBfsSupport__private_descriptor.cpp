@@ -1,0 +1,1 @@
+int *Feature_AgenticAppContainerBfsSupport__private_descriptor = reinterpret_cast<decltype(Feature_AgenticAppContainerBfsSupport__private_descriptor)>(0x0000000140FC4F18); // 5385244440

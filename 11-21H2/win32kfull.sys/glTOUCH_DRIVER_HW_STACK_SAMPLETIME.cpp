@@ -1,0 +1,1 @@
+unsigned char glTOUCH_DRIVER_HW_STACK_SAMPLETIME = 0x00; // 0

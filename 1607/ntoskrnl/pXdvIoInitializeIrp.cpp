@@ -1,2 +1,0 @@
-// RVA 0x758E68, PAGEVRFD
-__int64 pXdvIoInitializeIrp = 0x0000000000000000; // 0

@@ -1,2 +1,0 @@
-// RVA 0xC484E8, .data
-ULONG_PTR CmpContextListLock = 0x0000000000000000; // 0

@@ -1,2 +1,0 @@
-// RVA 0xD47068, PAGEVRFD
-size_t ViCtxXStateSize = 0x0000000000000000; // 0

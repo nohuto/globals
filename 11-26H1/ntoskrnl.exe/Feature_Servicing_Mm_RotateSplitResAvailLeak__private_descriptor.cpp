@@ -1,0 +1,1 @@
+int *Feature_Servicing_Mm_RotateSplitResAvailLeak__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_Mm_RotateSplitResAvailLeak__private_descriptor)>(0x0000000140FBF638); // 5385221688

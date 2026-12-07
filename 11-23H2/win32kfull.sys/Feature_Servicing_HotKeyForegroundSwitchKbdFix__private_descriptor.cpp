@@ -1,0 +1,1 @@
+int *Feature_Servicing_HotKeyForegroundSwitchKbdFix__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_HotKeyForegroundSwitchKbdFix__private_descriptor)>(0x00000001C03644A0); // 7519749280

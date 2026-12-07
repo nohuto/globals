@@ -1,2 +1,0 @@
-// RVA 0x34B7E0, .data
-KSPIN_LOCK PopIrpLock = 0x0000000000000000; // 0

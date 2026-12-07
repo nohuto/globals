@@ -1,0 +1,1 @@
+PEX_RUNDOWN_REF_CACHE_AWARE (__stdcall *pXdvExAllocateCacheAwareRundownProtection)(POOL_TYPE PoolType, ULONG PoolTag) = reinterpret_cast<decltype(pXdvExAllocateCacheAwareRundownProtection)>(0x000000014040E2E8); // 5372961512

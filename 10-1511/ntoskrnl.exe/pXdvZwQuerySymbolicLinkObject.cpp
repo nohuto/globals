@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwQuerySymbolicLinkObject)(HANDLE LinkHandle, PUNICODE_STRING LinkTarget, PULONG ReturnedLength) = reinterpret_cast<decltype(pXdvZwQuerySymbolicLinkObject)>(0x0000000140152F00); // 5370097408

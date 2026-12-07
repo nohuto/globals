@@ -1,2 +1,0 @@
-// RVA 0x23D978, .rdata
-unsigned char BATTERY_EVT_SYSTEM_BATTERY_STATUS_CHANGE = 0x01; // 1

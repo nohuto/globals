@@ -1,0 +1,4 @@
+// Type: __int64 (__fastcall *[2])()
+unsigned char PopNotifyWork[0x10] = {
+    0x10, 0x65, 0x6E, 0x40, 0x01
+};

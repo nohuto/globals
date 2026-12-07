@@ -1,2 +1,0 @@
-// RVA 0xC2A6C0, .data
-ULONG_PTR AlpcpPortListLock = 0x0000000000000000; // 0

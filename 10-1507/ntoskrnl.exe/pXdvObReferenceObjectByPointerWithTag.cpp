@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvObReferenceObjectByPointerWithTag)(PVOID Object, ACCESS_MASK DesiredAccess, POBJECT_TYPE ObjectType, KPROCESSOR_MODE AccessMode, ULONG Tag) = reinterpret_cast<decltype(pXdvObReferenceObjectByPointerWithTag)>(0x0000000140014FB0); // 5368795056

@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_Servicing_HwAccelSupervisorAddressSpaceSvm__private_requiresFeatures = reinterpret_cast<decltype(Feature_Servicing_HwAccelSupervisorAddressSpaceSvm__private_requiresFeatures)>(0x00000001400E44E0); // 5369644256

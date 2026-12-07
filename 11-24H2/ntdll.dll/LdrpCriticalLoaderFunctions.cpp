@@ -1,0 +1,1 @@
+__int64 (__fastcall *LdrpCriticalLoaderFunctions)(int, int, int, int, ULONG ShareAccess, ULONG OpenOptions) = reinterpret_cast<decltype(LdrpCriticalLoaderFunctions)>(0x0000000180166A30); // 6443919920

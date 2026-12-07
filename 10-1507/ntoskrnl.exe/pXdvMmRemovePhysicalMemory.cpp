@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvMmRemovePhysicalMemory)(PPHYSICAL_ADDRESS StartAddress, PLARGE_INTEGER NumberOfBytes) = reinterpret_cast<decltype(pXdvMmRemovePhysicalMemory)>(0x00000001406A228C); // 5375664780

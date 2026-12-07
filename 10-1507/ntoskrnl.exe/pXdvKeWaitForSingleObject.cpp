@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvKeWaitForSingleObject)(PVOID Object, KWAIT_REASON WaitReason, KPROCESSOR_MODE WaitMode, BOOLEAN Alertable, PLARGE_INTEGER Timeout) = reinterpret_cast<decltype(pXdvKeWaitForSingleObject)>(0x000000014004F100); // 5369032960

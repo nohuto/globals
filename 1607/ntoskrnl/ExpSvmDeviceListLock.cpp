@@ -1,2 +1,0 @@
-// RVA 0x2FB2C8, .data
-ULONG_PTR ExpSvmDeviceListLock = 0x0000000000000000; // 0

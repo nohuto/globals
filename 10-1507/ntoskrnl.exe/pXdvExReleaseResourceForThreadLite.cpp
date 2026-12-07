@@ -1,0 +1,1 @@
+void (__stdcall *pXdvExReleaseResourceForThreadLite)(PERESOURCE Resource, ERESOURCE_THREAD ResourceThreadId) = reinterpret_cast<decltype(pXdvExReleaseResourceForThreadLite)>(0x0000000140125CC4); // 5369912516

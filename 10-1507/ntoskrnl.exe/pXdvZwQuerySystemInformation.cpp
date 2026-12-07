@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwQuerySystemInformation)(SYSTEM_INFORMATION_CLASS SystemInformationClass, PVOID SystemInformation, ULONG SystemInformationLength, PULONG ReturnLength) = reinterpret_cast<decltype(pXdvZwQuerySystemInformation)>(0x000000014017F6B0); // 5370279600

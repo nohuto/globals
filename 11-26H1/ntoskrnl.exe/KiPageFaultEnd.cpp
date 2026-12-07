@@ -1,0 +1,4 @@
+// Type: _BYTE[9]
+unsigned char KiPageFaultEnd[0x9] = {
+    0x66, 0x0F, 0x1F, 0x84
+};

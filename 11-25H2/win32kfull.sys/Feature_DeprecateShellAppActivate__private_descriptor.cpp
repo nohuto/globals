@@ -1,0 +1,1 @@
+int *Feature_DeprecateShellAppActivate__private_descriptor = reinterpret_cast<decltype(Feature_DeprecateShellAppActivate__private_descriptor)>(0x00000001403C0AE0); // 5372644064

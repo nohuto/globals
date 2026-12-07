@@ -1,0 +1,4 @@
+// Type: int[]
+unsigned char RtlFatIllegalTable[0x4] = {
+    0xFF, 0xFF, 0xFF, 0xFF
+};

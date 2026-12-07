@@ -1,2 +1,0 @@
-// RVA 0x90C0, .data
-REGHANDLE CiLoggerContext = 0x0000000000000000; // 0

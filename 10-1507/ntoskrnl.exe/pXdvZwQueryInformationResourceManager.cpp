@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwQueryInformationResourceManager)(HANDLE ResourceManagerHandle, RESOURCEMANAGER_INFORMATION_CLASS ResourceManagerInformationClass, PVOID ResourceManagerInformation, ULONG ResourceManagerInformationLength, PULONG ReturnLength) = reinterpret_cast<decltype(pXdvZwQueryInformationResourceManager)>(0x0000000140181650); // 5370287696

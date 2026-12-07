@@ -1,0 +1,1 @@
+int *Feature_Backport_FixGetRawPointerDeviceData__private_descriptor = reinterpret_cast<decltype(Feature_Backport_FixGetRawPointerDeviceData__private_descriptor)>(0x00000001C0364438); // 7519749176

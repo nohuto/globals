@@ -1,0 +1,1 @@
+PVOID (__stdcall *pXdvMmMapLockedPagesWithReservedMapping)(PVOID MappingAddress, ULONG PoolTag, PMDL MemoryDescriptorList, MEMORY_CACHING_TYPE CacheType) = reinterpret_cast<decltype(pXdvMmMapLockedPagesWithReservedMapping)>(0x0000000140214DA4); // 5370891684

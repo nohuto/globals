@@ -1,0 +1,1 @@
+void (*__guard_check_icall_fptr)(PRTL_DYNAMIC_HASH_TABLE HashTable, PRTL_DYNAMIC_HASH_TABLE_ENUMERATOR Enumerator) = reinterpret_cast<decltype(__guard_check_icall_fptr)>(0x00000001800FA5A0); // 6443476384

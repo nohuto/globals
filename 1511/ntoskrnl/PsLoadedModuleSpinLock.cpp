@@ -1,2 +1,0 @@
-// RVA 0x3951C0, CACHEALI
-LONG PsLoadedModuleSpinLock = 0x00000000; // 0

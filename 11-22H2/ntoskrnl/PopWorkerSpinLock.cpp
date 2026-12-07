@@ -1,2 +1,0 @@
-// RVA 0xC3D810, .data
-KSPIN_LOCK PopWorkerSpinLock = 0x0000000000000000; // 0

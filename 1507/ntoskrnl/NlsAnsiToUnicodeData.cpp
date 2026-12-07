@@ -1,2 +1,0 @@
-// RVA 0x77EA78, PAGEDATA
-__int64 NlsAnsiToUnicodeData = 0x0000000000000000; // 0

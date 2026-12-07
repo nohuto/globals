@@ -1,2 +1,0 @@
-// RVA 0xB9DD90, INIT
-__int64 CmpServicesString = 0x0000000000120010; // 1179664

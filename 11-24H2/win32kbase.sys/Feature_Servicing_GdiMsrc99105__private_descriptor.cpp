@@ -1,0 +1,1 @@
+int *Feature_Servicing_GdiMsrc99105__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_GdiMsrc99105__private_descriptor)>(0x00000001402B0B90); // 5371530128

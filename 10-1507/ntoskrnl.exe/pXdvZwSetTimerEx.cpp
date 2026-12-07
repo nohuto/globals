@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwSetTimerEx)(HANDLE TimerHandle, TIMER_SET_INFORMATION_CLASS TimerSetInformationClass, PVOID TimerSetInformation, ULONG TimerSetInformationLength) = reinterpret_cast<decltype(pXdvZwSetTimerEx)>(0x0000000140182250); // 5370290768

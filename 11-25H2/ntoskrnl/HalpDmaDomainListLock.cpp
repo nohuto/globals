@@ -1,2 +1,0 @@
-// RVA 0xFC0308, .data
-KSPIN_LOCK HalpDmaDomainListLock = 0x0000000000000000; // 0

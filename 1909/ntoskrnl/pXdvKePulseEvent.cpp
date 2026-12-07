@@ -1,2 +1,0 @@
-// RVA 0x9C85A0, PAGEVRFD
-__int64 pXdvKePulseEvent = 0x0000000000000000; // 0

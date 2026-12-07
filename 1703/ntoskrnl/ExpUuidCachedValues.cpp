@@ -1,2 +1,0 @@
-// RVA 0x7AC2A0, PAGEDATA
-__int64 ExpUuidCachedValues = 0x0000000000000000; // 0

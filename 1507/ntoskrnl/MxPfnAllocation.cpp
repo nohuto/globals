@@ -1,2 +1,0 @@
-// RVA 0x3D1450, ALMOSTRO
-__int64 MxPfnAllocation = 0x0000000000000000; // 0

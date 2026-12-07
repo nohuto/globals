@@ -1,2 +1,0 @@
-// RVA 0x9473F8, PAGE
-__int64 TransportName = 0x0000000000C200C0; // 12714176

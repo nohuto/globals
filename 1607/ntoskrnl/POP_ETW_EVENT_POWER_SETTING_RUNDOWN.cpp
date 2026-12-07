@@ -1,2 +1,0 @@
-// RVA 0x25E390, .rdata
-unsigned char POP_ETW_EVENT_POWER_SETTING_RUNDOWN = 0x6F; // 111

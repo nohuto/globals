@@ -1,0 +1,1 @@
+int *Feature_MagnifierFeedbackDisplayCoordinates__private_descriptor = reinterpret_cast<decltype(Feature_MagnifierFeedbackDisplayCoordinates__private_descriptor)>(0x00000001402B1808); // 5371533320

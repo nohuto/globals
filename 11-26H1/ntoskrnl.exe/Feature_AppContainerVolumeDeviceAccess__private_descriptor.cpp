@@ -1,0 +1,1 @@
+int *Feature_AppContainerVolumeDeviceAccess__private_descriptor = reinterpret_cast<decltype(Feature_AppContainerVolumeDeviceAccess__private_descriptor)>(0x0000000140FBF088); // 5385220232

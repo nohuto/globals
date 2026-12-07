@@ -1,0 +1,4 @@
+// Type: _BYTE[4]
+unsigned char Gray4To65Table[0x4] = {
+    0x00, 0x15, 0x2B, 0x40
+};

@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwQueryObject)(HANDLE Handle, OBJECT_INFORMATION_CLASS ObjectInformationClass, PVOID ObjectInformation, ULONG ObjectInformationLength, PULONG ReturnLength) = reinterpret_cast<decltype(pXdvZwQueryObject)>(0x0000000140150820); // 5370087456

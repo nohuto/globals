@@ -1,0 +1,1 @@
+int *Feature_Servicing_PteDeadLock__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_PteDeadLock__private_descriptor)>(0x000000014008CDF8); // 5369286136

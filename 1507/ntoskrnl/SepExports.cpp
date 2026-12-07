@@ -1,2 +1,0 @@
-// RVA 0x77F0F0, PAGEDATA
-__int64 SepExports = 0x0000000000000000; // 0

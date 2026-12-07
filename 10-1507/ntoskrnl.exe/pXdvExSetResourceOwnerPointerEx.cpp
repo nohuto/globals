@@ -1,0 +1,1 @@
+void (__stdcall *pXdvExSetResourceOwnerPointerEx)(PERESOURCE Resource, PVOID OwnerPointer, ULONG Flags) = reinterpret_cast<decltype(pXdvExSetResourceOwnerPointerEx)>(0x00000001400D6534); // 5369586996

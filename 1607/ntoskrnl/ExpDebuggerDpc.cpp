@@ -1,2 +1,0 @@
-// RVA 0x2FB420, .data
-ULONG_PTR ExpDebuggerDpc = 0x0000000000000000; // 0

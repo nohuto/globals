@@ -1,0 +1,1 @@
+int *Feature_Servicing_DbxRaceCondition__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_DbxRaceCondition__private_descriptor)>(0x0000000140FC4EF8); // 5385244408

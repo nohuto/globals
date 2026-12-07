@@ -1,2 +1,0 @@
-// RVA 0xC1A500, .data
-REGHANDLE WdipSemRegHandle = 0x0000000000000000; // 0

@@ -1,0 +1,1 @@
+unsigned char gbTOUCH_DRIVER_HW_STACK_TIMESTAMP = 0x00; // 0

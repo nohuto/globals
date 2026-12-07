@@ -1,0 +1,2 @@
+// Symbol: __@@_PchSym_@00@nrmxlivUxlivfrUwveUxzoormtUpvimvoUlyquivUznwGEUkivxlnkOlyq@CoreMessageCallK
+unsigned char _____PchSym__00_nrmxlivUxlivfrUwveUxzoormtUpvimvoUlyquivUznwGEUkivxlnkOlyq_CoreMessageCallK = 0x00; // 0

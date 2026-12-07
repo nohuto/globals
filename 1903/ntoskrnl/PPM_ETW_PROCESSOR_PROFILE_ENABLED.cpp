@@ -1,2 +1,0 @@
-// RVA 0x377DF8, .rdata
-unsigned char PPM_ETW_PROCESSOR_PROFILE_ENABLED = 0x6C; // 108

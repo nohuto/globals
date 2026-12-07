@@ -1,0 +1,1 @@
+NTSTATUS (*pXdvZwQueryLicenseValue)(PCUNICODE_STRING ValueName, PULONG Type, PVOID Data, ULONG DataSize, PULONG ResultDataSize) = reinterpret_cast<decltype(pXdvZwQueryLicenseValue)>(0x0000000140181730); // 5370287920

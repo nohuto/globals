@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_Servicing_LdrpResSearchResourceInsideDirectory_BoundCheck_Fix__private_requiresFeatures = reinterpret_cast<decltype(Feature_Servicing_LdrpResSearchResourceInsideDirectory_BoundCheck_Fix__private_requiresFeatures)>(0x00000001801AD320); // 6444208928

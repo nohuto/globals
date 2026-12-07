@@ -1,0 +1,1 @@
+int *Feature_IoMgr_FileObject_Process_FastRef__private_descriptor = reinterpret_cast<decltype(Feature_IoMgr_FileObject_Process_FastRef__private_descriptor)>(0x0000000140FBF068); // 5385220200

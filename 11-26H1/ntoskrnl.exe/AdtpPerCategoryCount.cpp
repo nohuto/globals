@@ -1,0 +1,1 @@
+__int64 AdtpPerCategoryCount = 0x0003000E000C0005; // 844485060460549

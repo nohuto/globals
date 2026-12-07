@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_Servicing_SyscallProviderWin32kMetadata__private_requiresFeatures = reinterpret_cast<decltype(Feature_Servicing_SyscallProviderWin32kMetadata__private_requiresFeatures)>(0x00000001400E3DE0); // 5369642464

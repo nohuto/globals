@@ -1,2 +1,0 @@
-// RVA 0xD70614, PAGEVRFD
-int VfTmSizeOfImage = 0x00000000; // 0

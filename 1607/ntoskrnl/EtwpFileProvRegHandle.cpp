@@ -1,2 +1,0 @@
-// RVA 0x2FD378, .data
-REGHANDLE EtwpFileProvRegHandle = 0x0000000000000000; // 0

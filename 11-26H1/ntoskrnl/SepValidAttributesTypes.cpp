@@ -1,2 +1,0 @@
-// RVA 0xBE1760, PAGE
-__int64 SepValidAttributesTypes = 0x00000000001E001C; // 1966108

@@ -1,0 +1,1 @@
+int *Feature_DoNotUsePhysDispAfterQDC__private_descriptor = reinterpret_cast<decltype(Feature_DoNotUsePhysDispAfterQDC__private_descriptor)>(0x00000001402B0B20); // 5371530016

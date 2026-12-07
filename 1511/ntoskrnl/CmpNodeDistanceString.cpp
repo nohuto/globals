@@ -1,2 +1,0 @@
-// RVA 0x78A570, INIT
-__int64 CmpNodeDistanceString = 0x00000000001C001A; // 1835034

@@ -1,2 +1,0 @@
-// RVA 0xD2DBF0, PAGEDATA
-__int64 PspQuotaDatabaseKey = 0x0000000000000000; // 0

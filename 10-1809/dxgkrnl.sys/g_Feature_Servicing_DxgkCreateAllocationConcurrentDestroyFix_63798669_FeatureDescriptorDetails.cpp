@@ -1,0 +1,1 @@
+const struct reg_FeatureDescriptor g_Feature_Servicing_DxgkCreateAllocationConcurrentDestroyFix_63798669_FeatureDescriptorDetails = 0x00000001C008FBBC; // 7516781500

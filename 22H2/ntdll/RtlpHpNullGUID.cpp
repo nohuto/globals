@@ -1,2 +1,0 @@
-// RVA 0x16D5C8, .data
-__int64 RtlpHpNullGUID = 0x0000000000000000; // 0

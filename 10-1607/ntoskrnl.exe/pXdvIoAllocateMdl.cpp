@@ -1,0 +1,1 @@
+__int64 (__fastcall *pXdvIoAllocateMdl)(__int64 a1, __int64 a2, __int64 a3, __int64 a4, int a5, int a6, __int64 (*a7)(void)) = reinterpret_cast<decltype(pXdvIoAllocateMdl)>(0x0000000140223CC4); // 5370952900

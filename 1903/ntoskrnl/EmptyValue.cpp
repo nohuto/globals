@@ -1,2 +1,0 @@
-// RVA 0xA420F0, INIT
-__int64 EmptyValue = 0x0000000000000000; // 0

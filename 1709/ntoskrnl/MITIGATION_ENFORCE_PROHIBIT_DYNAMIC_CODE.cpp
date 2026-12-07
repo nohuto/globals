@@ -1,2 +1,0 @@
-// RVA 0x2D54E8, .rdata
-unsigned char MITIGATION_ENFORCE_PROHIBIT_DYNAMIC_CODE = 0x02; // 2

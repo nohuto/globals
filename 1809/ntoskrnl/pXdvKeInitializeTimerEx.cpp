@@ -1,2 +1,0 @@
-// RVA 0x9872A8, PAGEVRFD
-__int64 pXdvKeInitializeTimerEx = 0x0000000000000000; // 0

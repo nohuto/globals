@@ -1,0 +1,1 @@
+__int64 (__fastcall *pXdvIopBuildAsynchronousFsdRequest)(int, int, int, int, int, int, int, __int64) = reinterpret_cast<decltype(pXdvIopBuildAsynchronousFsdRequest)>(0x0000000140223D6C); // 5370953068

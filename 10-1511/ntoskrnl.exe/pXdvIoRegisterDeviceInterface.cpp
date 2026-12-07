@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvIoRegisterDeviceInterface)(PDEVICE_OBJECT PhysicalDeviceObject, const GUID *InterfaceClassGuid, PUNICODE_STRING ReferenceString, PUNICODE_STRING SymbolicLinkName) = reinterpret_cast<decltype(pXdvIoRegisterDeviceInterface)>(0x000000014050927C); // 5373989500

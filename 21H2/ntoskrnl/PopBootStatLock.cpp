@@ -1,2 +1,0 @@
-// RVA 0xC207C8, .data
-ULONG_PTR PopBootStatLock = 0x0000000000000000; // 0

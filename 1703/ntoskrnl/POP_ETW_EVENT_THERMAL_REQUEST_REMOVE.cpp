@@ -1,2 +1,0 @@
-// RVA 0x29BC00, .rdata
-unsigned char POP_ETW_EVENT_THERMAL_REQUEST_REMOVE = 0x9E; // 158

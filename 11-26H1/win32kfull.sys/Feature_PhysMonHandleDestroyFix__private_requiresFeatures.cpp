@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_PhysMonHandleDestroyFix__private_requiresFeatures = reinterpret_cast<decltype(Feature_PhysMonHandleDestroyFix__private_requiresFeatures)>(0x00000001403AA830); // 5372553264

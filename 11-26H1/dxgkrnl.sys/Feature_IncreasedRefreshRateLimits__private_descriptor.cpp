@@ -1,0 +1,1 @@
+int *Feature_IncreasedRefreshRateLimits__private_descriptor = reinterpret_cast<decltype(Feature_IncreasedRefreshRateLimits__private_descriptor)>(0x000000014016BA50); // 5370198608

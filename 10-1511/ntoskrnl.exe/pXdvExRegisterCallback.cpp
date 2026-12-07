@@ -1,0 +1,1 @@
+PVOID (__stdcall *pXdvExRegisterCallback)(PCALLBACK_OBJECT CallbackObject, PCALLBACK_FUNCTION CallbackFunction, PVOID CallbackContext) = reinterpret_cast<decltype(pXdvExRegisterCallback)>(0x000000014012577C); // 5369911164

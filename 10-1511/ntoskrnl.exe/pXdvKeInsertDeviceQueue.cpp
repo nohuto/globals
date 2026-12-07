@@ -1,0 +1,1 @@
+BOOLEAN (__stdcall *pXdvKeInsertDeviceQueue)(PKDEVICE_QUEUE DeviceQueue, PKDEVICE_QUEUE_ENTRY DeviceQueueEntry) = reinterpret_cast<decltype(pXdvKeInsertDeviceQueue)>(0x000000014011B36C); // 5369869164

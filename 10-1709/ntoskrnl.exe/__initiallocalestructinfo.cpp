@@ -1,0 +1,4 @@
+// Type: _locale_tstruct
+unsigned char __initiallocalestructinfo[0x10] = {
+    0x10, 0x30, 0x35, 0x40, 0x01
+};

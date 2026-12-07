@@ -1,2 +1,0 @@
-// RVA 0x3756B0, .rdata
-unsigned char WNF_PO_INPUT_SUPPRESS_NOTIFICATION = 0x75; // 117

@@ -1,0 +1,1 @@
+int *Feature_NTUSER_WinEvent_AsyncNotify__private_descriptor = reinterpret_cast<decltype(Feature_NTUSER_WinEvent_AsyncNotify__private_descriptor)>(0x00000001403C0AD8); // 5372644056

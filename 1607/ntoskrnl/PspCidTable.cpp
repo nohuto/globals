@@ -1,2 +1,0 @@
-// RVA 0x3AA3A8, ALMOSTRO
-__int64 PspCidTable = 0x0000000000000000; // 0

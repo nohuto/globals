@@ -1,2 +1,0 @@
-// RVA 0xEF0C78, .data
-KSPIN_LOCK UcSpinLock = 0x0000000000000000; // 0

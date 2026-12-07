@@ -1,0 +1,1 @@
+int *Feature_AccessRegistryLockAcquireCount__private_descriptor = reinterpret_cast<decltype(Feature_AccessRegistryLockAcquireCount__private_descriptor)>(0x0000000140CF8058); // 5382307928

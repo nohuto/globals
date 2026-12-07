@@ -1,0 +1,1 @@
+int *Feature_Servicing_GraphicsKernel_StabilityImprovements__private_descriptor = reinterpret_cast<decltype(Feature_Servicing_GraphicsKernel_StabilityImprovements__private_descriptor)>(0x000000014008CD70); // 5369286000

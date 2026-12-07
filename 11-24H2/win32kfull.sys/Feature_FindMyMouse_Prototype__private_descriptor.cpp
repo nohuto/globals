@@ -1,0 +1,1 @@
+int *Feature_FindMyMouse_Prototype__private_descriptor = reinterpret_cast<decltype(Feature_FindMyMouse_Prototype__private_descriptor)>(0x00000001403BFC90); // 5372640400

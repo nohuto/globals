@@ -1,2 +1,0 @@
-// RVA 0xFF1080, PAGEVRFD
-__int64 VfWdIrpListHead = 0x0000000000000000; // 0

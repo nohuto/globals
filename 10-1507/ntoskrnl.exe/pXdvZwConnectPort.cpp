@@ -1,0 +1,1 @@
+NTSTATUS (__stdcall *pXdvZwConnectPort)(PHANDLE PortHandle, PUNICODE_STRING PortName, PSECURITY_QUALITY_OF_SERVICE SecurityQos, PPORT_VIEW ClientView, PREMOTE_PORT_VIEW ServerView, PULONG MaxMessageLength, PVOID ConnectionInformation, PULONG ConnectionInformationLength) = reinterpret_cast<decltype(pXdvZwConnectPort)>(0x0000000140180310); // 5370282768

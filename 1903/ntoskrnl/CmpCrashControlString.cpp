@@ -1,2 +1,0 @@
-// RVA 0xA43030, INIT
-__int64 CmpCrashControlString = 0x00000000001A0018; // 1703960

@@ -1,2 +1,0 @@
-// RVA 0x9C00D0, PAGEVRFD
-__int64 pXdvZwFlushBuffersFileEx = 0x0000000000000000; // 0

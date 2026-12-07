@@ -1,2 +1,0 @@
-// RVA 0xD2A20, .rdata
-unsigned char QueryPnPDeviceStateFailed = 0x57; // 87

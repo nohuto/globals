@@ -1,0 +1,1 @@
+_UNKNOWN **Feature_NI_EssentialsBundle_C__private_requiresFeatures = reinterpret_cast<decltype(Feature_NI_EssentialsBundle_C__private_requiresFeatures)>(0x00000001C0357EF0); // 7519698672
