@@ -1,1 +1,1 @@
-char ExPoolZeroingNativelySupported = 0x00; // 0
+BOOLEAN ExPoolZeroingNativelySupported = 0x00; // 0

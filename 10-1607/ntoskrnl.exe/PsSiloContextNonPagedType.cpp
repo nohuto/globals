@@ -1,1 +1,1 @@
-__int64 PsSiloContextNonPagedType = 0x0000000000000000; // 0
+POBJECT_TYPE *PsSiloContextNonPagedType = reinterpret_cast<decltype(PsSiloContextNonPagedType)>(0x0000000000000000); // 0

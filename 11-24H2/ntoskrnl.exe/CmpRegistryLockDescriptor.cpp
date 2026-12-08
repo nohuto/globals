@@ -1,2 +1,2 @@
-// Type: __int64[13]
+// Type: _ERESOURCE
 unsigned char CmpRegistryLockDescriptor[0x68] = {};

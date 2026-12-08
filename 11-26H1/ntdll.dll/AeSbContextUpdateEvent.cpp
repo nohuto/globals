@@ -1,1 +1,4 @@
-unsigned char AeSbContextUpdateEvent = 0x03; // 3
+// Type: EVENT_DESCRIPTOR
+unsigned char AeSbContextUpdateEvent[0x10] = {
+    0x03, 0x00, 0x00, 0x00, 0x04, 0x00, 0x03
+};

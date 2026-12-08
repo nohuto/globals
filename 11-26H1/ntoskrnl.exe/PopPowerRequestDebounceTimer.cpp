@@ -1,1 +1,2 @@
-unsigned char PopPowerRequestDebounceTimer = 0x00; // 0
+// Type: _KTIMER2
+unsigned char PopPowerRequestDebounceTimer[0x88] = {};

@@ -1,1 +1,4 @@
-unsigned char HeapSnapshotSnap = 0x64; // 100
+// Type: EVENT_DESCRIPTOR
+unsigned char HeapSnapshotSnap[0x10] = {
+    0x64, 0x00, 0x01
+};

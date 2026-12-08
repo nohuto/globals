@@ -1,4 +1,1 @@
-// Type: int[]
-unsigned char LdrpInvertedFunctionTable[0x4] = {
-    0x01
-};
+unsigned char LdrpInvertedFunctionTable = 0x01; // 1

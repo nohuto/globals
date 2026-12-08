@@ -1,1 +1,4 @@
-unsigned char SetLastWin32ErrorEvent = 0x01; // 1
+// Type: EVENT_DESCRIPTOR
+unsigned char SetLastWin32ErrorEvent[0x10] = {
+    0x01, 0x00, 0x00, 0x00, 0x03
+};

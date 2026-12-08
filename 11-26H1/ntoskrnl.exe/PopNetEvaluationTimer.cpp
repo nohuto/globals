@@ -1,1 +1,2 @@
-unsigned char PopNetEvaluationTimer = 0x00; // 0
+// Type: _KTIMER2
+unsigned char PopNetEvaluationTimer[0x88] = {};

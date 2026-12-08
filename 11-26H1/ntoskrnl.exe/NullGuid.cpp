@@ -1,2 +1,2 @@
-// Type: __int128
+// Type: const GUID
 unsigned char NullGuid[0x10] = {};

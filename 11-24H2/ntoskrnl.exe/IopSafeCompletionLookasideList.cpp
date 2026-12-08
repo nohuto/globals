@@ -1,1 +1,2 @@
-unsigned char IopSafeCompletionLookasideList = 0x00; // 0
+// Type: _NPAGED_LOOKASIDE_LIST
+unsigned char IopSafeCompletionLookasideList[0x80] = {};

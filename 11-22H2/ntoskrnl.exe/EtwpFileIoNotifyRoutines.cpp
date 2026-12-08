@@ -1,1 +1,1 @@
-__int64 (__fastcall *EtwpFileIoNotifyRoutines)(int, int, int, int, int, __int16) = reinterpret_cast<decltype(EtwpFileIoNotifyRoutines)>(0x0000000140213570); // 5370885488
+__int64 (__fastcall *EtwpFileIoNotifyRoutines)(int, int, int, int, unsigned int, __int16) = reinterpret_cast<decltype(EtwpFileIoNotifyRoutines)>(0x0000000140213570); // 5370885488

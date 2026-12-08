@@ -1,1 +1,1 @@
-int LdrpMrdataUnprotected = 0x00000001; // 1
+unsigned char LdrpMrdataUnprotected = 0x01; // 1

@@ -1,1 +1,1 @@
-char NlsMbCodePageTag = 0x00; // 0
+BOOLEAN NlsMbCodePageTag = 0x00; // 0
