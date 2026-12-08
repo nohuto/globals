@@ -1,2 +1,2 @@
-// Type: _OWORD
-unsigned char KdDebuggerDataBlock[0x10] = {};
+// Type: unsigned __int64[3]
+unsigned char KdDebuggerDataBlock[0x18] = {};

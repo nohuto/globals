@@ -1,1 +1,1 @@
-unsigned __int8 (*READ_UCHAR)(unsigned __int16, ...) = reinterpret_cast<decltype(READ_UCHAR)>(0x0000000140167044); // 5370179652
+unsigned __int8 (__fastcall *READ_UCHAR)(unsigned __int16 a1) = reinterpret_cast<decltype(READ_UCHAR)>(0x0000000140167044); // 5370179652
